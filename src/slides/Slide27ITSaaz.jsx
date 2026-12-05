@@ -6,7 +6,6 @@ export default function Slide27ITSaaz() {
   return (
     <section className="slide-27-itsaaz" dir="rtl">
       <div className="i27-container">
-        {/* Header */}
         <header className="i27-header">
           <div className="i27-eyebrow">
             <span className="i27-eyebrow-dot" />
@@ -24,9 +23,7 @@ export default function Slide27ITSaaz() {
           </p>
         </header>
 
-        {/* Main content */}
         <div className="i27-content">
-          {/* Metric */}
           <div className="i27-metric">
             <div className="i27-metric-number">
               <strong>۱۳,۰۰۰</strong>
@@ -39,7 +36,6 @@ export default function Slide27ITSaaz() {
             </div>
           </div>
 
-          {/* Network */}
           <div className="i27-network-section">
             <div className="i27-network-label">
               <span>CONNECTED SERVICE NETWORK</span>
@@ -47,7 +43,6 @@ export default function Slide27ITSaaz() {
             </div>
 
             <div className="i27-network">
-              {/* Connection lines */}
               <div className="i27-network-lines">
                 <i className="i27-line i27-line-1" />
                 <i className="i27-line i27-line-2" />
@@ -57,7 +52,6 @@ export default function Slide27ITSaaz() {
                 <i className="i27-line i27-line-6" />
               </div>
 
-              {/* Center */}
               <div className="i27-network-center">
                 <div className="i27-center-icon">
                   <i />
@@ -69,20 +63,18 @@ export default function Slide27ITSaaz() {
                 <small>مدیریت خدمات</small>
               </div>
 
-             
-                {/* Network nodes */}
+              <div className="i27-network-nodes">
                 {offices.map((office) => (
-                <div
+                  <div
                     className={`i27-node i27-node-${office}`}
                     key={office}
-                    aria-hidden="true"
-                >
+                    aria-hidden="true">
                     <i />
-                </div>
+                  </div>
                 ))}
+              </div>
+            </div>
 
-
-            {/* Caption */}
             <div className="i27-network-caption">
               <span>یک پنل</span>
               <i />
@@ -91,7 +83,6 @@ export default function Slide27ITSaaz() {
           </div>
         </div>
 
-        {/* Footer */}
         <footer className="i27-footer">
           <span>IT SAAZ</span>
           <span>۱۳,۰۰۰ نقطه اتصال به شبکه خدمات</span>
