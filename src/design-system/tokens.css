@@ -1,0 +1,41 @@
+:root {
+  /* Brand */
+  --color-primary: #4f669c;
+  --color-primary-dark: #394d7b;
+  --color-primary-light: #e9edf5;
+
+  /* Neutral */
+  --color-ink: #20232b;
+  --color-ink-soft: #535966;
+  --color-muted: #858b98;
+  --color-border: #e4e6eb;
+  --color-surface: #ffffff;
+  --color-canvas: #f7f7f5;
+
+  /* Accent */
+  --color-sage: #d9e3dc;
+  --color-soft-blue: #a9b5d0;
+  --color-warm: #eeeae3;
+
+  /* Typography */
+  --font-fa: 'IRANYekanX', sans-serif;
+  --font-en: 'IRANYekanX', sans-serif;
+
+  /* Layout */
+  --container-width: 1440px;
+  --page-padding: clamp(20px, 5vw, 88px);
+  --header-height: 76px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  /* Shadows */
+  --shadow-soft: 0 12px 40px rgba(32, 35, 43, 0.06);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 300ms var(--ease);
+}

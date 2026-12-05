@@ -1,0 +1,219 @@
+@import '../design-system/tokens.css';
+@import '../design-system/typography.css';
+@import '../design-system/layout.css';
+@import '../design-system/components.css';
+@import './slides/slide-01.css';
+@import './slides/slide-02.css';
+@import './slides/slide-03.css';
+@import './slides/slide-04.css';
+@import './slides/slide-05.css';
+@import './slides/slide-06.css';
+@import './slides/slide-07.css';
+@import './slides/slide-08.css';
+@import './slides/slide-09.css';
+@import './slides/slide-10.css';
+@import './slides/slide-11.css';
+@import './slides/slide-12.css';
+@import './slides/slide-13.css';
+@import './slides/slide-14.css';
+@import './slides/slide-15.css';
+@import './slides/slide-16.css';
+@import './slides/slide-17.css';
+@import './slides/slide-18.css';
+@import './slides/slide-19.css';
+@import './slides/slide-20.css';
+@import './slides/slide-21.css';
+@import './slides/slide-22.css';
+@import './slides/slide-23.css';
+@import './slides/slide-24.css';
+@import './slides/slide-25.css';
+@import './slides/slide-26.css';
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: white;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.site-header {
+  min-height: var(--header-height);
+  padding-inline: var(--page-padding);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-canvas);
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.brand-symbol {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--color-primary);
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  direction: ltr;
+}
+
+.brand-name {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  direction: ltr;
+}
+
+.header-role {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--color-muted);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  direction: ltr;
+}
+
+.availability-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #779783;
+}
+
+.header-contact {
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.header-contact span {
+  margin-right: 5px;
+}
+
+.site-footer {
+  padding-inline: var(--page-padding);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-canvas);
+}
+
+.footer-inner {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.footer-credit {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  direction: ltr;
+}
+
+.footer-credit span {
+  color: var(--color-muted);
+}
+
+.footer-credit strong {
+  font-weight: 700;
+}
+
+.footer-progress {
+  flex: 1;
+  max-width: 380px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--color-border);
+  direction: ltr;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-primary);
+  transition: width 400ms var(--ease);
+}
+
+.slide-navigation {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.slide-counter {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.slide-counter strong {
+  color: var(--color-ink);
+}
+
+.navigation-actions {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    min-height: 64px;
+  }
+
+  .brand-name,
+  .header-role,
+  .footer-credit,
+  .footer-progress {
+    display: none;
+  }
+
+  .footer-inner {
+    min-height: 68px;
+  }
+
+  .slide-navigation {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

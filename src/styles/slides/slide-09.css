@@ -1,0 +1,365 @@
+.slide-09 {
+  direction: rtl;
+  min-height: 100%;
+  width: 100%;
+  padding: clamp(28px, 4.5vw, 68px) clamp(20px, 5vw, 88px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+  color: #20232b;
+  overflow: hidden;
+  font-family: var(--font-fa);
+}
+
+.activation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: clamp(32px, 4vw, 58px);
+}
+
+.activation-eyebrow {
+  display: inline-block;
+  color: #4f669c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+}
+
+.activation-header h1 {
+  max-width: 850px;
+  margin: 0;
+  font-size: clamp(30px, 3.8vw, 56px);
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: -1.5px;
+}
+
+.activation-header h1 span {
+  color: #4f669c;
+}
+
+.activation-header p {
+  max-width: 650px;
+  margin: 12px 0 0;
+  color: #7d8490;
+  font-size: clamp(13px, 1.1vw, 16px);
+  line-height: 2;
+}
+
+.activation-side-note {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: #9a9faa;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+}
+
+.activation-side-note strong {
+  color: #4f669c;
+  font-size: clamp(26px, 3vw, 42px);
+  letter-spacing: -1px;
+}
+
+.activation-journey {
+  padding: clamp(22px, 3vw, 40px);
+  background: #f5f6f8;
+  border-radius: 4px 24px 4px 4px;
+}
+
+.journey-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+  color: #8d94a0;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+}
+
+.journey-topline span:last-child {
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+.journey-steps {
+  direction: rtl;
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+
+.journey-step {
+  flex: 1;
+  min-width: 0;
+  min-height: 260px;
+  padding: 22px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 3px 16px 3px 3px;
+}
+
+.journey-step-final {
+  color: #ffffff;
+  background: #4f669c;
+  border-color: #4f669c;
+}
+
+.journey-step-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.journey-number {
+  color: #4f669c;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.journey-step-final .journey-number {
+  color: #d9e3dc;
+}
+
+.journey-tag {
+  color: #a0a6b0;
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.journey-step-final .journey-tag {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.journey-step-body {
+  margin: 28px 0;
+}
+
+.journey-marker {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  color: #4f669c;
+  background: #e9edf5;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.journey-step-final .journey-marker {
+  color: #394d7b;
+  background: #d9e3dc;
+  font-size: 18px;
+}
+
+.journey-step h2 {
+  margin: 0;
+  font-size: clamp(16px, 1.5vw, 21px);
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.journey-step p {
+  margin: 8px 0 0;
+  color: #858b98;
+  font-size: clamp(11px, 0.95vw, 13px);
+  line-height: 2;
+}
+
+.journey-step-final p {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.journey-step-bottom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a0a6b0;
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.journey-step-final .journey-step-bottom {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.journey-step-line {
+  height: 1px;
+  flex: 1;
+  background: #e5e7eb;
+}
+
+.journey-step-final .journey-step-line {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.journey-connector {
+  flex: 0 0 34px;
+  display: grid;
+  place-items: center;
+  color: #4f669c;
+  font-size: 20px;
+}
+
+.activation-principles {
+  display: grid;
+  grid-template-columns: 1.1fr repeat(3, 1fr);
+  gap: 18px;
+  align-items: center;
+  padding: clamp(24px, 3vw, 38px) 0;
+}
+
+.principle-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.principle-heading span {
+  color: #9a9faa;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+}
+
+.principle-heading strong {
+  color: #4f669c;
+  font-size: 15px;
+}
+
+.principle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.principle span {
+  color: #a9b5d0;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.principle p {
+  margin: 0;
+  color: #535966;
+  font-size: clamp(11px, 0.95vw, 13px);
+  line-height: 1.8;
+}
+
+.activation-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e8e9ed;
+  color: #a0a6b0;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+}
+
+@media (max-width: 900px) {
+  .journey-step {
+    padding: 18px 12px;
+  }
+
+  .journey-connector {
+    flex-basis: 24px;
+  }
+
+  .activation-principles {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 640px) {
+  .slide-09 {
+    padding: 28px 20px 30px;
+  }
+
+  .activation-header {
+    align-items: flex-start;
+    margin-bottom: 26px;
+  }
+
+  .activation-header h1 {
+    font-size: clamp(27px, 7vw, 36px);
+    letter-spacing: -0.8px;
+  }
+
+  .activation-header p {
+    font-size: 13px;
+  }
+
+  .activation-side-note {
+    display: none;
+  }
+
+  .activation-journey {
+    padding: 20px 14px;
+  }
+
+  .journey-steps {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .journey-step {
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .journey-step-body {
+    margin: 20px 0;
+  }
+
+  .journey-step-body h2 {
+    font-size: 19px;
+  }
+
+  .journey-step p {
+    font-size: 13px;
+  }
+
+  .journey-connector {
+    flex: 0 0 32px;
+    transform: rotate(-90deg);
+  }
+
+  .activation-principles {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 26px 0;
+  }
+
+  .principle-heading {
+    margin-bottom: 4px;
+  }
+
+  .principle {
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eceef1;
+  }
+
+  .activation-footer {
+    font-size: 8px;
+  }
+}

@@ -1,0 +1,182 @@
+.slide-21 {
+  min-height: 100%;
+  padding: clamp(28px, 5vw, 76px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #f7f7f5;
+  color: #20232b;
+  font-family: var(--font-fa);
+  direction: rtl;
+  overflow: hidden;
+}
+
+.impact-topline {
+  display: flex;
+  justify-content: space-between;
+  direction: ltr;
+  color: #858b98;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+}
+
+.impact-heading {
+  margin: 40px 0 26px;
+}
+
+.impact-eyebrow {
+  color: #4f669c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.impact-heading h2 {
+  margin: 15px 0 0;
+  font-size: clamp(30px, 4vw, 52px);
+  line-height: 1.7;
+  font-weight: 800;
+}
+
+.impact-heading h2 em {
+  color: #4f669c;
+  font-style: normal;
+}
+
+.impact-highlight {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 28px;
+  padding: 24px 30px;
+  background: #e9edf5;
+  border-radius: 18px;
+}
+
+.impact-metric {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.impact-metric strong {
+  color: #4f669c;
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1;
+  font-weight: 800;
+}
+
+.impact-metric span {
+  max-width: 90px;
+  font-size: 11px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+.impact-metric-copy strong {
+  font-size: 14px;
+}
+
+.impact-metric-copy p {
+  margin: 6px 0 0;
+  color: #535966;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.impact-period {
+  color: #4f669c;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  direction: ltr;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 34px;
+  margin: 30px 0;
+}
+
+.impact-grid article {
+  padding: 20px 0;
+  border-bottom: 1px solid #e4e6eb;
+}
+
+.impact-grid article span {
+  color: #4f669c;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  direction: ltr;
+  display: block;
+}
+
+.impact-grid article h3 {
+  margin: 9px 0 5px;
+  font-size: 17px;
+}
+
+.impact-grid article p {
+  margin: 0;
+  color: #656b77;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.impact-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #e4e6eb;
+}
+
+.impact-bottom span {
+  color: #858b98;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  direction: ltr;
+}
+
+.impact-bottom strong {
+  color: #4f669c;
+  font-size: 9px;
+  letter-spacing: 0.7px;
+  direction: ltr;
+  text-align: left;
+}
+
+@media (max-width: 760px) {
+  .slide-21 {
+    padding: 28px 22px;
+  }
+
+  .impact-heading {
+    margin: 34px 0 22px;
+  }
+
+  .impact-heading h2 {
+    font-size: 29px;
+  }
+
+  .impact-highlight {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 22px;
+  }
+
+  .impact-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin: 20px 0;
+  }
+
+  .impact-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,249 @@
+.ewano-slide {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vh, 34px);
+  padding-bottom: 30px;
+}
+
+.ewano-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.ewano-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(250px, 0.8fr);
+  align-items: end;
+  gap: 48px;
+}
+
+.ewano-heading-main {
+  min-width: 0;
+}
+
+.ewano-heading h1 {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 14px 0 10px;
+  color: var(--color-ink);
+  font-size: clamp(44px, 5.4vw, 76px);
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.05em;
+}
+
+.ewano-english {
+  color: var(--color-primary);
+  font-size: 0.36em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  direction: ltr;
+}
+
+.ewano-lead {
+  max-width: 650px;
+  margin: 0;
+  color: var(--color-ink-soft);
+  font-size: clamp(14px, 1.2vw, 17px);
+  line-height: 2.1;
+}
+
+.ewano-project-meta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 13px;
+  padding-right: 22px;
+  border-right: 2px solid var(--color-primary-light);
+}
+
+.ewano-project-meta div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ewano-project-meta span {
+  color: var(--color-muted);
+  font-size: 10px;
+}
+
+.ewano-project-meta strong {
+  color: var(--color-ink);
+  font-size: 12px;
+  font-weight: 700;
+  direction: ltr;
+  text-align: right;
+}
+
+.ewano-visual {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 8.2;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: #e8ebf2;
+}
+
+.ewano-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ewano-visual-overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 26px;
+  color: #ffffff;
+  background: linear-gradient(
+    to top,
+    rgba(20, 26, 39, 0.66),
+    rgba(20, 26, 39, 0)
+  );
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.ewano-bottom {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.65fr) 1.35fr;
+  align-items: center;
+  gap: 28px;
+}
+
+.ewano-bottom-intro span {
+  color: var(--color-primary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.ewano-bottom-intro p {
+  max-width: 300px;
+  margin: 7px 0 0;
+  color: var(--color-ink-soft);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.ewano-scope-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.ewano-scope-list span {
+  padding: 10px 15px;
+  border: 1px solid var(--color-border);
+  border-radius: 30px;
+  color: var(--color-ink);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .ewano-heading {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .ewano-project-meta {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    padding: 16px 0 0;
+    border-right: 0;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .ewano-project-meta strong {
+    font-size: 11px;
+  }
+
+  .ewano-visual {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .ewano-slide {
+    gap: 22px;
+    padding-bottom: 24px;
+  }
+
+  .ewano-topline {
+    font-size: 8px;
+  }
+
+  .ewano-heading {
+    gap: 18px;
+  }
+
+  .ewano-heading h1 {
+    gap: 12px;
+    font-size: 46px;
+  }
+
+  .ewano-lead {
+    font-size: 13px;
+  }
+
+  .ewano-project-meta {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 10px;
+  }
+
+  .ewano-project-meta strong {
+    font-size: 10px;
+  }
+
+  .ewano-visual {
+    aspect-ratio: 4 / 3;
+    border-radius: var(--radius-lg);
+  }
+
+  .ewano-visual-overlay {
+    padding: 14px;
+    font-size: 8px;
+  }
+
+  .ewano-bottom {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .ewano-bottom-intro p {
+    max-width: none;
+  }
+
+  .ewano-scope-list {
+    gap: 7px;
+  }
+
+  .ewano-scope-list span {
+    padding: 8px 11px;
+    font-size: 10px;
+  }
+}
