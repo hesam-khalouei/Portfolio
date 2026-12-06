@@ -1,7 +1,16 @@
+/* =========================================
+   Design system imports
+   ========================================= */
+
 @import '../design-system/tokens.css';
 @import '../design-system/typography.css';
 @import '../design-system/layout.css';
 @import '../design-system/components.css';
+
+/* =========================================
+   Slide styles
+   ========================================= */
+
 @import './slides/slide-01.css';
 @import './slides/slide-02.css';
 @import './slides/slide-03.css';
@@ -23,7 +32,16 @@
 @import './slides/slide-19.css';
 @import './slides/slide-20.css';
 @import './slides/slide-21.css';
+
+/* =========================================
+   Unified visual system
+   ========================================= */
+
 @import '../design-system/unification.css';
+
+/* =========================================
+   Global rendering
+   ========================================= */
 
 :root {
   font-synthesis: none;
@@ -37,26 +55,21 @@
   color: white;
 }
 
-#root {
-  min-height: 100svh;
-}
+/* =========================================
+   Header
+   ========================================= */
 
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
-  }
-}
 .site-header {
+  height: var(--header-height);
   min-height: var(--header-height);
+
   padding-inline: var(--page-padding);
+
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
+
   border-bottom: 1px solid var(--color-border);
   background: var(--color-canvas);
 }
@@ -65,6 +78,7 @@
   display: flex;
   align-items: center;
   gap: 12px;
+
   color: var(--color-ink);
   text-decoration: none;
 }
@@ -72,11 +86,14 @@
 .brand-symbol {
   width: 38px;
   height: 38px;
+
   display: grid;
   place-items: center;
+
   border-radius: 11px;
   background: var(--color-primary);
   color: white;
+
   font-size: 16px;
   font-weight: 800;
   direction: ltr;
@@ -93,6 +110,7 @@
   display: flex;
   align-items: center;
   gap: 9px;
+
   color: var(--color-muted);
   font-size: 10px;
   letter-spacing: 0.12em;
@@ -102,6 +120,8 @@
 .availability-dot {
   width: 7px;
   height: 7px;
+  flex: 0 0 7px;
+
   border-radius: 50%;
   background: #779783;
 }
@@ -111,33 +131,53 @@
   font-size: 12px;
   font-weight: 600;
   text-decoration: none;
+
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
 }
 
 .header-contact span {
   margin-right: 5px;
 }
 
+/* =========================================
+   Footer
+   ========================================= */
+
 .site-footer {
+  height: var(--footer-height);
+  min-height: var(--footer-height);
+
   padding-inline: var(--page-padding);
+
   border-top: 1px solid var(--color-border);
   background: var(--color-canvas);
 }
 
 .footer-inner {
-  min-height: 78px;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+
+  direction: ltr;
 }
 
 .footer-credit {
   display: flex;
   flex-direction: column;
   gap: 2px;
+
   font-size: 9px;
   letter-spacing: 0.1em;
   direction: ltr;
+  text-align: left;
 }
 
 .footer-credit span {
@@ -151,11 +191,16 @@
 .footer-progress {
   flex: 1;
   max-width: 380px;
+  direction: ltr;
 }
 
 .progress-track {
+  display: flex;
+  justify-content: flex-end;
+
   width: 100%;
   height: 3px;
+
   overflow: hidden;
   border-radius: 10px;
   background: var(--color-border);
@@ -164,8 +209,11 @@
 
 .progress-fill {
   height: 100%;
+  flex: 0 0 auto;
+
   border-radius: inherit;
   background: var(--color-primary);
+
   transition: width 400ms var(--ease);
 }
 
@@ -173,12 +221,14 @@
   display: flex;
   align-items: center;
   gap: 16px;
+  direction: ltr;
 }
 
 .slide-counter {
   display: flex;
   align-items: center;
   gap: 7px;
+
   color: var(--color-muted);
   font-size: 11px;
 }
@@ -192,87 +242,39 @@
   gap: 8px;
 }
 
-@media (max-width: 640px) {
-  .site-header {
-    min-height: 64px;
-  }
+/* =========================================
+   Contact modal
+   ========================================= */
 
-  .brand-name,
-  .header-role,
-  .footer-credit,
-  .footer-progress {
-    display: none;
-  }
-
-  .footer-inner {
-    min-height: 68px;
-  }
-
-  .slide-navigation {
-    width: 100%;
-    justify-content: space-between;
-  }
-}
-
-/* Right-to-left progress bar */
-
-.progress-track {
-  display: flex;
-  justify-content: flex-end;
-}
-
-.progress-fill {
-  flex: 0 0 auto;
-}
-/* Footer alignment */
-
-.footer-inner {
-  direction: ltr;
-}
-
-.footer-credit {
-  direction: ltr;
-  text-align: left;
-}
-
-.footer-progress {
-  direction: ltr;
-}
-
-.slide-navigation {
-  direction: ltr;
-}
-
-/* Header contact button */
-.header-contact {
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-  font-family: inherit;
-}
-
-/* Contact modal */
 .contact-modal-backdrop {
   position: fixed;
   inset: 0;
   z-index: 1000;
+
   display: grid;
   place-items: center;
+
   padding: 20px;
+
   background: rgba(15, 20, 32, 0.55);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
+
   animation: contactFadeIn 200ms ease;
 }
 
 .contact-modal {
   position: relative;
+
   width: min(100%, 460px);
   padding: 38px;
+
   border: 1px solid var(--color-border);
   border-radius: 20px;
+
   background: var(--color-canvas);
   box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18);
+
   animation: contactModalIn 250ms ease;
 }
 
@@ -280,30 +282,38 @@
   position: absolute;
   top: 16px;
   left: 18px;
+
   width: 34px;
   height: 34px;
+
   display: grid;
   place-items: center;
+
   border: 1px solid var(--color-border);
   border-radius: 50%;
+
   background: transparent;
   color: var(--color-ink);
+
   font-size: 23px;
   cursor: pointer;
 }
 
 .contact-modal-eyebrow {
   margin-bottom: 14px;
+
   color: var(--color-primary);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.16em;
+
   direction: ltr;
   text-align: right;
 }
 
 .contact-modal h2 {
   margin: 0;
+
   color: var(--color-ink);
   font-size: clamp(23px, 4vw, 30px);
   font-weight: 800;
@@ -312,6 +322,7 @@
 
 .contact-modal-description {
   margin: 10px 0 26px;
+
   color: var(--color-muted);
   font-size: 13px;
   line-height: 2;
@@ -327,12 +338,16 @@
   display: flex;
   align-items: center;
   gap: 14px;
+
   min-width: 0;
   padding: 14px;
+
   border: 1px solid var(--color-border);
   border-radius: 12px;
+
   color: var(--color-ink);
   text-decoration: none;
+
   transition:
     border-color 180ms ease,
     background 180ms ease,
@@ -349,11 +364,14 @@
   width: 38px;
   height: 38px;
   flex: 0 0 38px;
+
   display: grid;
   place-items: center;
+
   border-radius: 10px;
   background: color-mix(in srgb, var(--color-primary) 10%, transparent);
   color: var(--color-primary);
+
   font-size: 18px;
 }
 
@@ -362,6 +380,7 @@
   flex: 1;
   flex-direction: column;
   gap: 4px;
+
   min-width: 0;
 }
 
@@ -372,8 +391,10 @@
 
 .contact-method-info small {
   overflow-wrap: anywhere;
+
   color: var(--color-muted);
   font-size: 11px;
+
   direction: ltr;
   text-align: right;
 }
@@ -387,18 +408,26 @@
 .contact-modal-footer {
   margin-top: 24px;
   padding-top: 16px;
+
   border-top: 1px solid var(--color-border);
+
   color: var(--color-muted);
   font-size: 9px;
   letter-spacing: 0.1em;
+
   direction: ltr;
   text-align: center;
 }
+
+/* =========================================
+   Animations
+   ========================================= */
 
 @keyframes contactFadeIn {
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
@@ -409,9 +438,38 @@
     opacity: 0;
     transform: translateY(12px) scale(0.98);
   }
+
   to {
     opacity: 1;
     transform: translateY(0) scale(1);
+  }
+}
+
+/* =========================================
+   Mobile
+   ========================================= */
+
+@media (max-width: 640px) {
+  .site-header {
+    height: var(--header-height);
+    min-height: var(--header-height);
+  }
+
+  .brand-name,
+  .header-role,
+  .footer-credit,
+  .footer-progress {
+    display: none;
+  }
+
+  .footer-inner {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .slide-navigation {
+    width: 100%;
+    justify-content: space-between;
   }
 }
 
@@ -423,5 +481,19 @@
 
   .contact-modal-description {
     font-size: 12px;
+  }
+}
+
+/* =========================================
+   Reduced motion
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }
