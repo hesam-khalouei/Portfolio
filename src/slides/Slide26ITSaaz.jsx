@@ -45,7 +45,7 @@ export default function Slide26ITSaazHub() {
         <div className="itsaaz-hub-visual">
           <div className="itsaaz-hub-screen">
             <img
-              src="/images/itsaaz/it-hub/dashboard.webp"
+              src="/images/itsaaz/ithub.png"
               alt="نمای واقعی داشبورد IT Hub"
               loading="lazy"
             />
@@ -53,7 +53,7 @@ export default function Slide26ITSaazHub() {
 
           <div className="itsaaz-hub-detail">
             <img
-              src="/images/itsaaz/it-hub/api-list.webp"
+              src="/images/itsaaz/ithub01.png"
               alt="نمای واقعی فهرست APIها در IT Hub"
               loading="lazy"
             />
