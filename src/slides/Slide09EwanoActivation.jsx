@@ -3,14 +3,14 @@ const activationSteps = [
     number: '01',
     title: 'آشنایی با اعتبار',
     description: 'نمایش اطلاعات اولیه و معرفی امکان دریافت اعتبار.',
-    image: './public/images/ewano/credit.png',
+    image: '/images/ewano/credit.png',
     alt: 'صفحه معرفی اعتبار در اپلیکیشن اوانو',
   },
   {
     number: '02',
     title: 'بررسی شرایط',
     description: 'مشاهده اطلاعات و شرایط مرتبط با دریافت اعتبار.',
-    image: '/public/images/ewano/moarefi.png',
+    image: '/images/ewano/moarefi.png',
     alt: 'صفحه شرایط دریافت اعتبار در اوانو',
   },
   {
