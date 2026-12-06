@@ -1,110 +1,137 @@
-const challenges = [
+const designChallenges = [
   {
     number: '01',
     title: 'تنوع محصولات اعتباری',
     description:
-      'هر محصول اعتبار، شرایط و مسیر استفاده متفاوتی دارد. کاربر باید بتواند تفاوت‌ها را بفهمد و مسیر مناسب خود را پیدا کند.',
-    label: 'CREDIT VARIATIONS',
-    keyword: 'PRODUCTS',
+      'محصولات اعتباری با شرایط و کاربردهای متفاوت؛ تجربه‌ای که باید تفاوت مسیرها را برای کاربر روشن کند.',
+    tag: 'CREDIT PRODUCTS',
+    visual: '01',
   },
   {
     number: '02',
-    title: 'پیچیدگی فرایندها',
+    title: 'پیچیدگی مسیر استفاده',
     description:
-      'فعال‌سازی اعتبار، مدیریت آن و استفاده از خدمات مرتبط، بخش‌های مختلفی از یک تجربه هستند که باید برای کاربر قابل فهم باشند.',
-    label: 'COMPLEX JOURNEYS',
-    keyword: 'JOURNEYS',
+      'از فعال‌سازی تا مدیریت و بازپرداخت؛ بخش‌های مختلف تجربه باید قابل فهم و قابل دنبال‌کردن باشند.',
+    tag: 'USER JOURNEYS',
+    visual: '02',
   },
   {
     number: '03',
-    title: 'اتصال خدمات مختلف',
+    title: 'پیوستگی خدمات',
     description:
-      'اعتبار، پرداخت، قبوض و سایر خدمات باید در کنار یکدیگر تجربه‌ای منسجم و قابل دنبال‌کردن ایجاد کنند.',
-    label: 'CONNECTED SERVICES',
-    keyword: 'ECOSYSTEM',
+      'اعتبار، پرداخت و قبوض در کنار هم قرار می‌گیرند؛ بدون اینکه تجربه کاربر پراکنده و گسسته شود.',
+    tag: 'CONNECTED SERVICES',
+    visual: '03',
   },
 ];
 
 export default function Slide06EwanoChallenge() {
   return (
-    <section className="challenge-slide">
-      <header className="challenge-header">
-        <div className="challenge-heading">
-          <div className="eyebrow">EWANO CASE STUDY · THE CHALLENGE</div>
+    <section
+      className="ewano-challenge"
+      aria-labelledby="ewano-challenge-title">
+      <header className="ewano-challenge-header">
+        <div>
+          <div className="ewano-challenge-eyebrow">
+            <span />
+            EWANO / DESIGN CHALLENGE
+          </div>
 
-          <h1 className="challenge-title">
-            مسئله فقط طراحی رابط نبود؛
+          <h1 id="ewano-challenge-title">
+            چالش طراحی،
             <br />
-            <span>ساختن یک تجربه منسجم بود.</span>
+            <span>ساختن تجربه‌ای منسجم</span>
           </h1>
         </div>
 
-        <div className="challenge-index">
-          <span>01</span>
-          <small>THE PROBLEM</small>
+        <div className="ewano-challenge-side-note">
+          <span>02 / 04</span>
+          <p>DESIGN CONTEXT</p>
         </div>
       </header>
 
-      <div className="challenge-statement">
-        <div className="challenge-statement-top">
-          <span>THE CORE DESIGN QUESTION</span>
-          <span>DESIGN CHALLENGE / 01</span>
+      <div className="ewano-challenge-feature">
+        <div className="ewano-challenge-feature-copy">
+          <span className="ewano-challenge-feature-kicker">
+            THE DESIGN QUESTION
+          </span>
+
+          <h2>
+            چطور می‌توان تجربه استفاده از محصولات اعتباری و خدمات متنوع را
+            ساده‌تر و قابل‌فهم‌تر کرد؟
+          </h2>
+
+          <p>
+            تمرکز طراحی بر روشن‌کردن مسیرهای استفاده، قابل‌درک کردن تفاوت
+            محصولات و ایجاد پیوستگی میان خدمات مختلف بود.
+          </p>
+
+          <div className="ewano-challenge-principles">
+            <span>SIMPLIFY</span>
+            <i />
+            <span>CLARIFY</span>
+            <i />
+            <span>CONNECT</span>
+          </div>
         </div>
 
-        <p>
-          چطور می‌توان تجربه استفاده از محصولات اعتباری و خدمات متنوع را برای
-          کاربر ساده، قابل فهم و یکپارچه کرد؟
-        </p>
+        <div className="ewano-challenge-feature-visual">
+          <div className="ewano-challenge-image-frame">
+            <img
+              src="/images/ewano/activation.png"
+              alt="نمایی از تجربه واقعی فعال‌سازی اعتبار در اپلیکیشن اوانو"
+            />
+          </div>
 
-        <div className="challenge-statement-bottom">
-          <span>SIMPLIFY</span>
-          <span className="challenge-statement-line" />
-          <span>CONNECT</span>
-          <span className="challenge-statement-line" />
-          <span>CLARIFY</span>
+          <div className="ewano-challenge-image-label">
+            <span>PRODUCT SCREEN</span>
+            <span>EWANO APP</span>
+          </div>
+
+          <span className="ewano-challenge-visual-orbit" />
         </div>
 
-        <span className="challenge-statement-mark" aria-hidden="true">
+        <span className="ewano-challenge-feature-index" aria-hidden="true">
           ?
         </span>
       </div>
 
-      <div className="challenge-section-heading">
+      <div className="ewano-challenge-list-heading">
         <div>
-          <span>THREE KEY CHALLENGES</span>
-          <h2>سه مسئله در تجربه محصول</h2>
+          <span>DESIGN CONSIDERATIONS</span>
+          <h2>سه محور اصلی در طراحی تجربه</h2>
         </div>
 
         <p>
-          نقاطی که در شکل‌دادن به تجربه محصولات و خدمات باید به آن‌ها توجه
-          می‌شد.
+          ملاحظاتی که در طراحی محصولات و خدمات اوانو باید در کنار هم دیده
+          می‌شدند.
         </p>
       </div>
 
-      <div className="challenge-list">
-        {challenges.map((item) => (
-          <article className="challenge-item" key={item.number}>
-            <div className="challenge-item-top">
-              <span className="challenge-item-number">{item.number}</span>
-              <span className="challenge-item-label">{item.label}</span>
+      <div className="ewano-challenge-grid">
+        {designChallenges.map((item) => (
+          <article className="ewano-challenge-card" key={item.number}>
+            <div className="ewano-challenge-card-top">
+              <span className="ewano-challenge-card-number">{item.number}</span>
+              <span className="ewano-challenge-card-tag">{item.tag}</span>
             </div>
 
-            <div className="challenge-item-content">
+            <div className="ewano-challenge-card-content">
               <h3>{item.title}</h3>
               <p>{item.description}</p>
             </div>
 
-            <div className="challenge-item-bottom">
-              <span>{item.keyword}</span>
-              <span className="challenge-item-arrow">↙</span>
+            <div className="ewano-challenge-card-bottom">
+              <span>EWANO / EXPERIENCE</span>
+              <span className="ewano-challenge-card-symbol">{item.visual}</span>
             </div>
           </article>
         ))}
       </div>
 
-      <footer className="challenge-footer">
-        <span>EWANO · PRODUCT EXPERIENCE</span>
-        <span>UNDERSTAND THE PROBLEM BEFORE DESIGNING THE SOLUTION</span>
+      <footer className="ewano-challenge-footer">
+        <span>PRODUCT DESIGN</span>
+        <span>FROM PRODUCT COMPLEXITY TO CLEARER EXPERIENCES</span>
       </footer>
     </section>
   );

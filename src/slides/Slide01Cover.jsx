@@ -35,7 +35,7 @@ export default function Slide01Cover() {
       <div className="cover-visual">
         <div className="visual-topline">
           <span>SELECTED WORK</span>
-          <span>01 — 27</span>
+          <span>01 — 20</span>
         </div>
 
         <div className="cover-artwork">

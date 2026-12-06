@@ -34,130 +34,93 @@ const slideDefinitions = [
     id: 'ewano-approach',
     number: '07',
     title: 'رویکرد و راهکار طراحی',
-    file: 'Slide07EwanoApproach',
+    file: 'Slide07EwanoSolution',
   },
   {
     id: 'ewano-products',
     number: '08',
     title: 'معرفی محصولات اعتباری',
-    file: 'Slide08EwanoProducts',
+    file: 'Slide08EwanoImpact',
   },
   {
     id: 'ewano-activation',
     number: '09',
     title: 'طراحی فرایند فعال‌سازی اعتبار',
-    file: 'Slide09EwanoActivation',
+    file: 'Slide09Postex',
   },
   {
     id: 'ewano-installments',
     number: '10',
     title: 'بهبود تجربه اعتبار شش‌قسطه',
-    file: 'Slide10EwanoInstallments',
+    file: 'Slide10PostexShipito',
   },
   {
     id: 'ewano-results',
     number: '11',
     title: 'نتایج و تأثیر طراحی',
-    file: 'Slide11EwanoResults',
+    file: 'Slide11PostexServices',
   },
   {
     id: 'ewano-campaign',
     number: '12',
     title: 'طراحی تجربه کمپین‌های اعتباری',
-    file: 'Slide12EwanoCampaign',
+    file: 'Slide12PostexDesignSystem',
   },
   {
     id: 'ewano-repayment',
     number: '13',
     title: 'بهبود تجربه بازپرداخت',
-    file: 'Slide13EwanoRepayment',
+    file: 'Slide13Vardast',
   },
   {
     id: 'ewano-design-system',
     number: '14',
     title: 'سیستم طراحی اوانو',
-    file: 'Slide14EwanoDesignSystem',
+    file: 'Slide14VardastResearch',
   },
   {
     id: 'ewano-services',
     number: '15',
     title: 'تجربه خدمات و سرویس‌های اوانو',
-    file: 'Slide15EwanoServices',
+    file: 'Slide15VardastImpact',
   },
 
   {
     id: 'postex-intro',
     number: '16',
     title: 'معرفی پستکس و نقش من',
-    file: 'Slide16Postex',
+    file: 'Slide16ITSaaz',
   },
   {
     id: 'postex-shipito',
     number: '17',
-    title: 'احیای محصول Shipito',
-    file: 'Slide17PostexChallenge',
+    title: 'همراه هوشمند',
+    file: 'Slide17HamrahHushmand',
   },
   {
     id: 'postex-growth',
     number: '18',
-    title: 'خلق سرویس و رشد کسب‌وکار',
-    file: 'Slide18PostexSolution',
+    title: 'پنل دفاتر پیشخوان',
+    file: 'Slide18ITSaazPlatforms',
   },
 
   {
     id: 'postex-website',
     number: '19',
-    title: 'ریدیزاین وب‌سایت پستکس',
-    file: 'Slide19PostexWebsite',
+    title: 'پروژه‌های منتخب',
+    file: 'Slide19SelectedProjects',
   },
   {
     id: 'postex-design-system',
     number: '20',
-    title: 'ساخت و مدیریت Design System',
-    file: 'Slide20PostexDesignSystem',
+    title: 'بنیاد وکلا و هدهد',
+    file: 'Slide20MoreProjects',
   },
   {
     id: 'postex-impact',
     number: '21',
-    title: 'جمع‌بندی دستاوردهای پستکس',
-    file: 'Slide21PostexImpact',
-  },
-
-  {
-    id: 'vardast-intro',
-    number: '22',
-    title: 'معرفی وردست و نقش من',
-    file: 'Slide22Vardast',
-  },
-  {
-    id: 'vardast-process',
-    number: '23',
-    title: 'طراحی مبتنی بر رفتار کاربران',
-    file: 'Slide23VardastGrowth',
-  },
-  {
-    id: 'vardast-impact',
-    number: '24',
-    title: 'دستاوردها و رشد وردست',
-    file: 'Slide24VardastImpact',
-  },
-  {
-    id: 'itsaaz-intro',
-    number: '25',
-    title: 'معرفی آی‌تی‌ساز و همراه هوشمند',
-    file: 'Slide25ITSaaz',
-  },
-  {
-    id: 'itsaaz-ithub',
-    number: '26',
-    title: 'طراحی پنل IT Hub',
-    file: 'Slide26ITSaaz',
-  },
-  {
-    id: 'itsaaz-branches',
-    number: '27',
-    title: 'پنل دفاتر پیشخوان',
-    file: 'Slide27ITSaaz',
+    title: 'پایان و راه ارتباطی',
+    file: 'Slide21Closing',
   },
 ];
 
@@ -166,12 +129,13 @@ export const slides = slideDefinitions.map((slide) => {
   const component = slideModules[`../slides/${fileName}.jsx`];
 
   if (typeof component !== 'function') {
-    console.warn(`Slide component not found: ${fileName}.jsx`);
+    console.error(`[Portfolio] Slide component not found: ${fileName}.jsx`);
   }
 
   return {
     id: slide.id,
+    number: slide.number,
     title: slide.title,
-    component: component || (() => null),
+    component,
   };
 });

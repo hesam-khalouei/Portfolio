@@ -1,108 +1,179 @@
-.ewano-repayment-slide {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(24px, 3vh, 36px);
+.vardast-intro {
+  --vardast-accent: #f15b22;
+  --vardast-dark: #c94717;
+  --vardast-soft: #fff0e9;
+
   width: 100%;
   min-height: 100%;
-  padding-bottom: 22px;
-}
-
-/* Header */
-
-.ewano-repayment-header {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.ewano-repayment-title {
-  margin: 15px 0 0;
-  color: var(--color-ink);
-  font-size: clamp(36px, 4vw, 58px);
-  font-weight: 800;
-  line-height: 1.65;
-  letter-spacing: -0.05em;
-}
-
-.ewano-repayment-title span {
-  color: var(--color-primary);
-}
-
-.ewano-repayment-intro {
-  max-width: 650px;
-  margin: 10px 0 0;
-  color: var(--color-muted);
-  font-size: 13px;
-  line-height: 2;
-}
-
-.ewano-repayment-index {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  flex: 0 0 auto;
-  padding-bottom: 8px;
-}
-
-.ewano-repayment-index strong {
-  color: var(--color-primary);
-  font-size: 54px;
-  line-height: 1;
-  direction: ltr;
-}
-
-.ewano-repayment-index span {
-  margin-top: 8px;
-  color: var(--color-muted);
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  direction: ltr;
-}
-
-/* Main */
-
-.ewano-repayment-main {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
-  gap: 28px;
-  align-items: stretch;
-}
-
-/* Visual */
-
-.ewano-repayment-visual {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  padding: 16px;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  background: var(--color-surface);
-}
-
-.ewano-repayment-visual-heading {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  color: var(--color-muted);
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  direction: ltr;
-}
-
-.ewano-repayment-image {
-  width: 100%;
-  height: clamp(320px, 36vw, 470px);
-  margin-top: 16px;
+  padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
-  border-radius: var(--radius-md);
-  background: #edf0f7;
+  background: #fcf9f7;
+  color: var(--color-ink, #20242b);
 }
 
-.ewano-repayment-image img {
+.vardast-intro *,
+.vardast-intro *::before,
+.vardast-intro *::after {
+  box-sizing: border-box;
+}
+
+.vardast-intro__container {
+  width: 100%;
+  max-width: 1240px;
+  min-height: 100%;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.vardast-intro__topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eee5df;
+}
+
+.vardast-intro__eyebrow {
+  color: var(--vardast-dark);
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+}
+
+.vardast-intro__period {
+  color: #8e827c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.vardast-intro__main {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 76px);
+  padding-block: clamp(36px, 5vw, 64px);
+}
+
+.vardast-intro__content {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+}
+
+.vardast-intro__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: clamp(22px, 3vw, 34px);
+  color: var(--vardast-dark);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+}
+
+.vardast-intro__brand-mark {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  background: var(--vardast-accent);
+  transform: rotate(45deg);
+}
+
+.vardast-intro__title {
+  margin: 0;
+  font-size: clamp(34px, 4.2vw, 58px);
+  line-height: 1.55;
+  font-weight: 850;
+  letter-spacing: -0.045em;
+}
+
+.vardast-intro__description {
+  max-width: 450px;
+  margin: 20px 0 0;
+  color: #796f69;
+  font-size: clamp(14px, 1.25vw, 17px);
+  line-height: 2.1;
+}
+
+.vardast-intro__role {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: clamp(26px, 3vw, 38px);
+  padding-right: 15px;
+  border-right: 3px solid var(--vardast-accent);
+}
+
+.vardast-intro__role-label {
+  color: #a09690;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.vardast-intro__role strong {
+  color: #302a27;
+  font-size: 16px;
+  font-weight: 800;
+  direction: ltr;
+  text-align: right;
+}
+
+.vardast-intro__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 26px;
+}
+
+.vardast-intro__tags span {
+  padding: 8px 12px;
+  border: 1px solid #f0e1d9;
+  border-radius: 999px;
+  background: #fff;
+  color: #766b65;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.vardast-intro__visual {
+  position: relative;
+  min-width: 0;
+  min-height: clamp(360px, 39vw, 520px);
+  isolation: isolate;
+}
+
+.vardast-intro__visual-glow {
+  position: absolute;
+  z-index: -1;
+  width: 80%;
+  aspect-ratio: 1;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(241, 91, 34, 0.15) 0%,
+    rgba(241, 91, 34, 0.06) 48%,
+    rgba(241, 91, 34, 0) 72%
+  );
+  transform: translate(-50%, -50%);
+}
+
+.vardast-intro__panel {
+  position: absolute;
+  overflow: hidden;
+  border: 1px solid rgba(235, 220, 211, 0.95);
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 24px 65px rgba(85, 47, 27, 0.12);
+}
+
+.vardast-intro__panel img {
   display: block;
   width: 100%;
   height: 100%;
@@ -110,194 +181,185 @@
   object-position: center;
 }
 
-.ewano-repayment-image-caption {
-  margin-top: 12px;
-  color: var(--color-muted);
-  font-size: 10px;
-  line-height: 1.8;
-}
-
-/* Details */
-
-.ewano-repayment-details {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-width: 0;
-  padding: 8px 0;
-}
-
-.ewano-repayment-section-heading > span {
-  color: var(--color-primary);
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  direction: ltr;
-}
-
-.ewano-repayment-section-heading h2 {
-  margin: 9px 0 0;
-  color: var(--color-ink);
-  font-size: clamp(21px, 2vw, 28px);
-  font-weight: 800;
-  line-height: 1.8;
-}
-
-/* Steps */
-
-.ewano-repayment-steps {
-  display: flex;
-  flex-direction: column;
-  margin-top: 18px;
-}
-
-.ewano-repayment-step {
-  display: grid;
-  grid-template-columns: 34px minmax(0, 1fr);
-  gap: 13px;
-  padding: 18px 0;
-  border-bottom: 1px solid var(--color-border);
-}
-
-.ewano-repayment-step-number {
-  color: var(--color-primary);
-  font-size: 13px;
-  font-weight: 800;
-  direction: ltr;
-}
-
-.ewano-repayment-step h3 {
-  margin: 0 0 7px;
-  color: var(--color-ink);
-  font-size: 15px;
-  font-weight: 800;
-  line-height: 1.8;
-}
-
-.ewano-repayment-step p {
-  margin: 0;
-  color: var(--color-muted);
-  font-size: 11px;
-  line-height: 2;
-}
-
-/* Outcome */
-
-.ewano-repayment-outcome {
-  margin-top: 22px;
-  padding: 20px;
-  border-radius: var(--radius-md);
-  background: var(--color-primary);
-  color: #fff;
-}
-
-.ewano-repayment-outcome > span {
-  color: rgba(255, 255, 255, 0.7);
+.vardast-intro__panel-label {
+  position: absolute;
+  z-index: 2;
+  top: 9px;
+  right: 12px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--vardast-dark);
   font-size: 8px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  direction: ltr;
+  font-weight: 850;
+  letter-spacing: 0.08em;
 }
 
-.ewano-repayment-outcome strong {
-  display: block;
-  margin-top: 12px;
-  font-size: 22px;
-  font-weight: 800;
-  line-height: 1.8;
+.vardast-intro__panel--client {
+  z-index: 1;
+  width: 68%;
+  height: 62%;
+  top: 13%;
+  right: 15%;
+  padding: 10px;
 }
 
-.ewano-repayment-outcome p {
-  margin: 6px 0 0;
-  color: rgba(255, 255, 255, 0.82);
-  font-size: 11px;
-  line-height: 2;
+.vardast-intro__panel--seller {
+  z-index: 2;
+  width: 48%;
+  height: 37%;
+  bottom: 4%;
+  right: 0;
+  padding: 9px;
 }
 
-/* Footer */
+.vardast-intro__panel--admin {
+  z-index: 2;
+  width: 43%;
+  height: 34%;
+  top: 0;
+  left: 0;
+  padding: 9px;
+}
 
-.ewano-repayment-footer {
+.vardast-intro__visual-index {
+  position: absolute;
+  z-index: -1;
+  left: 3%;
+  bottom: -5%;
+  color: rgba(241, 91, 34, 0.09);
+  font-size: clamp(100px, 14vw, 190px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.08em;
+}
+
+.vardast-intro__bottom {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding-top: 14px;
-  border-top: 1px solid var(--color-border);
-  color: var(--color-muted);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  direction: ltr;
+  padding-top: 16px;
+  border-top: 1px solid #eee5df;
+  color: #a09690;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
 }
 
 /* Tablet */
 
 @media (max-width: 900px) {
-  .ewano-repayment-main {
-    grid-template-columns: 1fr;
+  .vardast-intro {
+    padding: 30px 24px;
   }
 
-  .ewano-repayment-image {
-    height: 420px;
+  .vardast-intro__main {
+    gap: 24px;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  }
+
+  .vardast-intro__visual {
+    min-height: 370px;
+  }
+
+  .vardast-intro__panel {
+    border-radius: 15px;
+  }
+
+  .vardast-intro__title {
+    font-size: clamp(30px, 4vw, 42px);
   }
 }
 
 /* Mobile */
 
-@media (max-width: 600px) {
-  .ewano-repayment-slide {
-    gap: 22px;
+@media (max-width: 640px) {
+  .vardast-intro {
+    padding: 24px 16px 28px;
   }
 
-  .ewano-repayment-header {
+  .vardast-intro__topline {
     align-items: flex-start;
-    gap: 12px;
-  }
-
-  .ewano-repayment-title {
-    margin-top: 13px;
-    font-size: clamp(29px, 7.5vw, 37px);
-    line-height: 1.7;
-  }
-
-  .ewano-repayment-intro {
-    font-size: 11px;
-  }
-
-  .ewano-repayment-index strong {
-    font-size: 36px;
-  }
-
-  .ewano-repayment-index span {
-    font-size: 7px;
-  }
-
-  .ewano-repayment-visual {
-    padding: 10px;
-  }
-
-  .ewano-repayment-image {
-    height: 320px;
-  }
-
-  .ewano-repayment-section-heading h2 {
-    font-size: 21px;
-  }
-
-  .ewano-repayment-step {
-    padding: 15px 0;
-  }
-
-  .ewano-repayment-outcome {
-    padding: 16px;
-  }
-
-  .ewano-repayment-outcome strong {
-    font-size: 19px;
-  }
-
-  .ewano-repayment-footer {
     flex-direction: column;
+    gap: 8px;
+  }
+
+  .vardast-intro__main {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    padding-block: 28px;
+  }
+
+  .vardast-intro__content {
+    max-width: none;
+  }
+
+  .vardast-intro__brand {
+    margin-bottom: 18px;
+  }
+
+  .vardast-intro__title {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+
+  .vardast-intro__description {
+    margin-top: 12px;
+    font-size: 13px;
+  }
+
+  .vardast-intro__role {
+    margin-top: 20px;
+  }
+
+  .vardast-intro__tags {
+    margin-top: 18px;
     gap: 6px;
-    font-size: 8px;
+  }
+
+  .vardast-intro__tags span {
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .vardast-intro__visual {
+    width: 100%;
+    min-height: 330px;
+  }
+
+  .vardast-intro__panel--client {
+    width: 70%;
+    height: 62%;
+    right: 13%;
+    top: 13%;
+  }
+
+  .vardast-intro__panel--seller {
+    width: 48%;
+    height: 38%;
+    bottom: 3%;
+  }
+
+  .vardast-intro__panel--admin {
+    width: 43%;
+    height: 34%;
+  }
+
+  .vardast-intro__bottom {
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 380px) {
+  .vardast-intro__visual {
+    min-height: 280px;
+  }
+
+  .vardast-intro__panel {
+    border-radius: 12px;
   }
 }

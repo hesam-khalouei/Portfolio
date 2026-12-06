@@ -1,27 +1,63 @@
 .experience-slide {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(280px, 0.82fr) minmax(0, 1.18fr);
+  grid-template-columns: minmax(280px, 0.78fr) minmax(0, 1.22fr);
   align-items: start;
-  gap: clamp(36px, 6vw, 100px);
+  gap: clamp(40px, 6vw, 88px);
   width: 100%;
   min-height: 100%;
-  padding-bottom: 26px;
+  padding: clamp(8px, 1.2vw, 18px) 0 30px;
 }
+
+/* Intro column */
 
 .experience-intro {
   position: sticky;
   top: 0;
   align-self: start;
-  padding-top: 12px;
+  min-width: 0;
+  padding-top: 10px;
+}
+
+.experience-eyebrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  color: var(--color-muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  direction: ltr;
+}
+
+.experience-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.experience-eyebrow-divider {
+  width: 22px;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.experience-eyebrow > span:last-child {
+  color: var(--color-ink-soft);
+  font-size: 11px;
+  letter-spacing: 0;
+  direction: rtl;
 }
 
 .experience-title {
-  margin: 26px 0 20px;
+  margin: clamp(22px, 2.5vw, 34px) 0 18px;
   color: var(--color-ink);
-  font-size: clamp(36px, 4.2vw, 62px);
+  font-size: clamp(38px, 4.1vw, 62px);
   font-weight: 800;
-  line-height: 1.55;
+  line-height: 1.48;
   letter-spacing: -0.055em;
 }
 
@@ -30,17 +66,19 @@
 }
 
 .experience-description {
-  max-width: 440px;
+  max-width: 470px;
+  margin: 0;
   color: var(--color-ink-soft);
-  font-size: clamp(14px, 1.1vw, 16px);
-  line-height: 2.2;
+  font-size: clamp(14px, 1.12vw, 16px);
+  line-height: 2.15;
 }
 
 .experience-summary {
   display: flex;
   align-items: center;
   gap: 20px;
-  margin-top: 36px;
+  max-width: 360px;
+  margin-top: clamp(26px, 3vw, 42px);
   padding: 22px 0;
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
@@ -48,23 +86,23 @@
 
 .experience-summary > strong {
   color: var(--color-primary);
-  font-size: clamp(48px, 5vw, 72px);
+  font-size: clamp(54px, 5.4vw, 76px);
   font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.06em;
+  line-height: 0.95;
+  letter-spacing: -0.07em;
   direction: ltr;
 }
 
 .experience-summary div {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
 }
 
 .experience-summary div span {
   color: var(--color-ink);
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .experience-summary div small {
@@ -74,27 +112,27 @@
 
 .experience-note {
   display: flex;
-  align-items: flex-start;
+  align-items: stretch;
   gap: 14px;
+  max-width: 390px;
   margin-top: 28px;
 }
 
 .experience-note-line {
+  width: 3px;
   flex: 0 0 3px;
-  height: 48px;
   border-radius: 4px;
   background: var(--color-sage);
 }
 
 .experience-note p {
-  max-width: 320px;
   margin: 0;
   color: var(--color-muted);
   font-size: 13px;
   line-height: 2;
 }
 
-/* Timeline */
+/* Timeline column */
 
 .experience-timeline {
   min-width: 0;
@@ -102,18 +140,39 @@
 
 .timeline-heading {
   display: flex;
+  align-items: end;
   justify-content: space-between;
-  align-items: center;
-  padding: 12px 0 20px;
+  gap: 16px;
+  padding: 0 0 20px;
   border-bottom: 1px solid var(--color-border);
-  color: var(--color-muted);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
 }
 
-.timeline-heading span:last-child {
-  letter-spacing: 0;
+.timeline-heading > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.timeline-heading-kicker {
+  color: var(--color-muted);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  direction: ltr;
+}
+
+.timeline-heading h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: clamp(20px, 1.8vw, 25px);
+  font-weight: 800;
+}
+
+.timeline-range {
+  padding-bottom: 3px;
+  color: var(--color-muted);
+  font-size: 11px;
+  white-space: nowrap;
 }
 
 .timeline-list {
@@ -123,9 +182,9 @@
 .timeline-list::before {
   content: '';
   position: absolute;
-  top: 18px;
-  bottom: 28px;
-  right: 5px;
+  top: 25px;
+  bottom: 26px;
+  right: 6px;
   width: 1px;
   background: var(--color-border);
 }
@@ -133,8 +192,8 @@
 .timeline-item {
   position: relative;
   display: grid;
-  grid-template-columns: 12px minmax(0, 1fr);
-  gap: 22px;
+  grid-template-columns: 14px minmax(0, 1fr);
+  gap: clamp(15px, 1.7vw, 23px);
   padding: 22px 0 23px;
   border-bottom: 1px solid var(--color-border);
 }
@@ -144,13 +203,13 @@
   z-index: 1;
   display: flex;
   justify-content: center;
-  padding-top: 5px;
+  padding-top: 6px;
 }
 
 .timeline-marker span {
-  width: 11px;
-  height: 11px;
-  border: 2px solid var(--color-muted);
+  width: 13px;
+  height: 13px;
+  border: 2px solid #b9bec8;
   border-radius: 50%;
   background: var(--color-canvas);
 }
@@ -164,7 +223,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 10px;
+  margin-bottom: 9px;
 }
 
 .timeline-period {
@@ -173,19 +232,35 @@
   line-height: 1.8;
 }
 
+.timeline-current {
+  flex: 0 0 auto;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  direction: ltr;
+}
+
 .timeline-main {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 16px;
 }
 
-.timeline-main h2 {
+.timeline-company-block {
+  min-width: 0;
+}
+
+.timeline-main h3 {
   margin: 0;
   color: var(--color-ink);
-  font-size: clamp(20px, 1.8vw, 26px);
+  font-size: clamp(21px, 1.9vw, 27px);
   font-weight: 800;
-  line-height: 1.5;
+  line-height: 1.4;
   direction: ltr;
   text-align: right;
 }
@@ -195,25 +270,33 @@
   margin-top: 4px;
   color: var(--color-primary);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 700;
   direction: ltr;
   text-align: right;
 }
 
 .timeline-index {
+  flex: 0 0 auto;
   color: #d7dae1;
-  font-size: 28px;
-  font-weight: 700;
+  font-size: 27px;
+  font-weight: 800;
   direction: ltr;
 }
 
-/* Current experience */
+.timeline-description {
+  margin: 9px 0 0;
+  color: var(--color-ink-soft);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* Current role emphasis */
 
 .timeline-item.is-current {
   margin: 12px -18px 0;
   padding: 22px 18px 24px;
   border: 1px solid rgba(79, 102, 156, 0.22);
-  border-radius: 14px;
+  border-radius: var(--radius-md);
   background: linear-gradient(
     135deg,
     rgba(79, 102, 156, 0.09),
@@ -227,7 +310,7 @@
   box-shadow: 0 0 0 5px var(--color-primary-light);
 }
 
-.timeline-item.is-current .timeline-main h2 {
+.timeline-item.is-current .timeline-main h3 {
   color: var(--color-primary-dark);
   font-size: clamp(23px, 2vw, 29px);
 }
@@ -236,36 +319,17 @@
   color: var(--color-primary);
 }
 
-.timeline-current {
-  flex: 0 0 auto;
-  padding: 6px 10px;
-  border-radius: 20px;
-  background: var(--color-primary-light);
-  color: var(--color-primary);
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  direction: ltr;
-}
-
-.timeline-description {
-  margin: 10px 0 0;
-  color: var(--color-ink-soft);
-  font-size: 12px;
-  line-height: 1.9;
-}
-
-/* Footer */
+/* Timeline footer */
 
 .experience-footer {
   display: flex;
   justify-content: space-between;
-  gap: 16px;
-  padding-top: 16px;
-  border-top: 1px solid var(--color-border);
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 17px;
   color: var(--color-muted);
   font-size: 9px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.12em;
   direction: ltr;
 }
@@ -275,7 +339,7 @@
 @media (max-width: 900px) {
   .experience-slide {
     grid-template-columns: 1fr;
-    gap: 34px;
+    gap: 36px;
   }
 
   .experience-intro {
@@ -288,12 +352,12 @@
   }
 
   .experience-description {
-    max-width: 620px;
+    max-width: 680px;
   }
 
   .experience-summary {
-    max-width: 320px;
-    margin-top: 26px;
+    max-width: 340px;
+    margin-top: 24px;
   }
 
   .experience-note {
@@ -305,53 +369,77 @@
 
 @media (max-width: 600px) {
   .experience-slide {
-    gap: 26px;
-    padding-bottom: 20px;
+    gap: 28px;
+    padding: 2px 0 22px;
+  }
+
+  .experience-eyebrow {
+    font-size: 9px;
   }
 
   .experience-title {
-    font-size: clamp(32px, 9vw, 44px);
+    margin: 18px 0 14px;
+    font-size: clamp(32px, 9vw, 43px);
     line-height: 1.55;
   }
 
   .experience-description {
     font-size: 13px;
+    line-height: 2;
   }
 
   .experience-summary {
+    gap: 16px;
     margin-top: 20px;
     padding: 16px 0;
   }
 
   .experience-summary > strong {
-    font-size: 48px;
+    font-size: 50px;
+  }
+
+  .experience-summary div span {
+    font-size: 14px;
   }
 
   .timeline-heading {
     padding-bottom: 14px;
-    font-size: 9px;
+  }
+
+  .timeline-heading h2 {
+    font-size: 19px;
+  }
+
+  .timeline-range {
+    font-size: 10px;
   }
 
   .timeline-item {
-    gap: 16px;
+    grid-template-columns: 12px minmax(0, 1fr);
+    gap: 15px;
     padding: 18px 0;
   }
 
   .timeline-item.is-current {
-    margin-inline: -10px;
-    padding: 18px 10px;
+    margin-inline: -9px;
+    padding: 18px 9px;
   }
 
   .timeline-period {
     font-size: 10px;
   }
 
-  .timeline-main h2 {
+  .timeline-current {
+    padding: 4px 7px;
+    font-size: 8px;
+  }
+
+  .timeline-main h3 {
     font-size: 20px;
   }
 
-  .timeline-item.is-current .timeline-main h2 {
-    font-size: 23px;
+  .timeline-item.is-current .timeline-main h3 {
+    font-size: 22px;
   }
 
   .timeline-role {
@@ -360,19 +448,33 @@
 
   .timeline-description {
     font-size: 11px;
+    line-height: 1.9;
   }
 
   .timeline-index {
-    font-size: 22px;
-  }
-
-  .timeline-current {
-    padding: 5px 7px;
-    font-size: 8px;
+    font-size: 21px;
   }
 
   .experience-footer {
-    flex-wrap: wrap;
     font-size: 8px;
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (max-width: 360px) {
+  .timeline-meta {
+    align-items: flex-start;
+  }
+
+  .timeline-period {
+    max-width: 175px;
+  }
+
+  .timeline-current {
+    font-size: 7px;
+  }
+
+  .timeline-index {
+    font-size: 18px;
   }
 }

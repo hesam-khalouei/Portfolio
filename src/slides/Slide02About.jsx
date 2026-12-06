@@ -1,78 +1,86 @@
 export default function Slide02About() {
   return (
-    <section className="about-slide">
-      <div className="about-main">
-        <div className="eyebrow">ABOUT ME · WHO I AM</div>
+    <section className="about-slide" aria-labelledby="about-title">
+      <div className="about-copy">
+        <div className="about-eyebrow">
+          <span className="about-eyebrow-dot" />
+          ABOUT ME
+          <span className="about-eyebrow-divider" />
+          <span className="about-eyebrow-fa">درباره من</span>
+        </div>
 
-        <h1 className="about-title">
-          من طراحی می‌کنم
+        <h1 className="about-title" id="about-title">
+          طراحی محصول،
           <br />
-          تا مسائل پیچیده
-          <br />
-          <span>ساده‌تر حل شوند.</span>
+          <span>فراتر از رابط کاربری.</span>
         </h1>
 
-        <p className="about-description">
+        <p className="about-lead">
           من امیرحسام خالویی هستم؛ طراح محصول با بیش از ۸ سال تجربه در طراحی
-          محصولات دیجیتال. در این مسیر روی محصولاتی در حوزه‌های فین‌تک، لجستیک،
-          تجارت الکترونیک و خدمات دیجیتال کار کرده‌ام.
+          محصولات دیجیتال.
         </p>
 
         <p className="about-description">
-          تمرکز من فقط طراحی رابط نیست؛ تلاش می‌کنم مسئله را از نگاه کاربر،
-          کسب‌وکار و تیم فنی ببینم و از دل این سه نگاه، تجربه‌ای روشن و قابل
-          استفاده بسازم. در سال‌های اخیر، توسعه سیستم‌های طراحی و هدایت تیم
-          طراحی هم بخشی از مسیر حرفه‌ای من بوده است.
+          در پروژه‌های مختلف، از فین‌تک و تجارت الکترونیک تا لجستیک و خدمات
+          دیجیتال، روی تبدیل مسئله‌های پیچیده به تجربه‌هایی روشن و قابل استفاده
+          کار کرده‌ام. رویکردم ترکیبی از نگاه کاربر، اهداف کسب‌وکار و واقعیت‌های
+          فنی است.
         </p>
 
-        <div className="about-specialties">
-          <span>Product Thinking</span>
-          <span>UX Strategy</span>
-          <span>Interaction Design</span>
-          <span>Design Systems</span>
+        <div className="about-focus">
+          <span className="about-focus-label">AREAS OF FOCUS</span>
+          <div className="about-focus-list">
+            <span>Product Thinking</span>
+            <span>UX Strategy</span>
+            <span>Interaction Design</span>
+            <span>Design Systems</span>
+            <span>Design Leadership</span>
+          </div>
         </div>
       </div>
 
-      <div className="about-side">
-        <div className="about-image-wrap about-visual-panel">
-          <span className="about-visual-index">8+</span>
-          <span className="about-visual-label">YEARS OF EXPERIENCE</span>
-
-          <div className="about-visual-statement">
-            <span>THINK</span>
-            <span>DESIGN</span>
-            <span>BUILD</span>
-          </div>
-
-          <div className="about-visual-caption">
-            <span>PRODUCT DESIGN</span>
-            <strong>From complexity to clarity.</strong>
-          </div>
+      <aside className="about-visual" aria-label="نمایی از رویکرد طراحی محصول">
+        <div className="about-visual-head">
+          <span>MY DESIGN APPROACH</span>
+          <span>01 / 03</span>
         </div>
 
-        <div className="about-facts">
-          <div className="about-fact">
+        <div className="about-visual-core">
+          <div className="about-orbit about-orbit-outer" />
+          <div className="about-orbit about-orbit-middle" />
+          <div className="about-orbit about-orbit-inner" />
+
+          <div className="about-core-mark">
+            <span>PRODUCT</span>
+            <strong>DESIGN</strong>
+          </div>
+
+          <span className="about-orbit-label orbit-label-top">PEOPLE</span>
+          <span className="about-orbit-label orbit-label-right">BUSINESS</span>
+          <span className="about-orbit-label orbit-label-bottom">TECHNOLOGY</span>
+        </div>
+
+        <div className="about-visual-footer">
+          <div className="about-years">
             <strong>8+</strong>
-            <span>سال تجربه حرفه‌ای</span>
+            <span>YEARS OF EXPERIENCE</span>
           </div>
-
-          <div className="about-fact">
-            <strong>4</strong>
-            <span>حوزه کاری</span>
-          </div>
-
-          <div className="about-fact">
-            <strong>1</strong>
-            <span>نگاه محصول‌محور</span>
+          <div className="about-visual-note">
+            <span>FROM COMPLEXITY</span>
+            <strong>TO CLARITY.</strong>
           </div>
         </div>
-      </div>
+      </aside>
 
-      <div className="about-bottom">
+      <div className="about-domains" aria-label="حوزه‌های تجربه">
+        <span className="about-domains-label">INDUSTRIES</span>
         <span>FINTECH</span>
-        <span>SAAS</span>
+        <i />
         <span>LOGISTICS</span>
+        <i />
         <span>E-COMMERCE</span>
+        <i />
+        <span>DIGITAL SERVICES</span>
       </div>
     </section>
   );

@@ -40,11 +40,16 @@ const experiences = [
 
 export default function Slide03Experience() {
   return (
-    <section className="experience-slide">
-      <div className="experience-intro">
-        <div className="eyebrow">EXPERIENCE · PROFESSIONAL JOURNEY</div>
+    <section className="experience-slide" aria-labelledby="experience-title">
+      <header className="experience-intro">
+        <div className="experience-eyebrow">
+          <span className="experience-eyebrow-dot" />
+          PROFESSIONAL JOURNEY
+          <span className="experience-eyebrow-divider" />
+          <span>سوابق کاری</span>
+        </div>
 
-        <h1 className="experience-title">
+        <h1 className="experience-title" id="experience-title">
           مسیر حرفه‌ای
           <br />
           <span>از طراحی تا رهبری</span>
@@ -52,8 +57,7 @@ export default function Slide03Experience() {
 
         <p className="experience-description">
           بیش از هشت سال فعالیت در طراحی محصولات دیجیتال؛ از طراحی رابط و تجربه
-          کاربری تا مدیریت تیم طراحی، توسعه سیستم‌های طراحی و مشارکت در
-          تصمیم‌های محصول.
+          کاربری تا هدایت تیم طراحی و مشارکت در تصمیم‌های محصول.
         </p>
 
         <div className="experience-summary">
@@ -67,44 +71,45 @@ export default function Slide03Experience() {
         <div className="experience-note">
           <span className="experience-note-line" />
           <p>
-            در هر مرحله، دامنه مسئولیت‌ها گسترده‌تر شده؛ از طراحی جزئیات تجربه
-            تا نگاه کلان به محصول و تیم.
+            در طول این مسیر، مسئولیت‌ها از طراحی جزئیات تجربه به نگاه جامع‌تر
+            نسبت به محصول و تیم گسترش پیدا کرده‌اند.
           </p>
         </div>
-      </div>
+      </header>
 
       <div className="experience-timeline">
         <div className="timeline-heading">
-          <span>CAREER TIMELINE</span>
-          <span>۱۳۹۶ — اکنون</span>
+          <div>
+            <span className="timeline-heading-kicker">CAREER TIMELINE</span>
+            <h2>تجربه‌های کاری</h2>
+          </div>
+          <span className="timeline-range">۱۳۹۶ — اکنون</span>
         </div>
 
         <div className="timeline-list">
           {experiences.map((item, index) => (
             <article
               className={`timeline-item ${item.current ? 'is-current' : ''}`}
-              key={item.company}
+              key={`${item.company}-${item.period}`}
             >
-              <div className="timeline-marker">
+              <div className="timeline-marker" aria-hidden="true">
                 <span />
               </div>
 
               <div className="timeline-content">
                 <div className="timeline-meta">
                   <span className="timeline-period">{item.period}</span>
-
                   {item.current && (
-                    <span className="timeline-current">CURRENT POSITION</span>
+                    <span className="timeline-current">CURRENT</span>
                   )}
                 </div>
 
                 <div className="timeline-main">
-                  <div>
-                    <h2>{item.company}</h2>
+                  <div className="timeline-company-block">
+                    <h3>{item.company}</h3>
                     <span className="timeline-role">{item.role}</span>
                   </div>
-
-                  <span className="timeline-index">
+                  <span className="timeline-index" aria-hidden="true">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                 </div>
@@ -114,11 +119,11 @@ export default function Slide03Experience() {
             </article>
           ))}
         </div>
-      </div>
 
-      <div className="experience-footer">
-        <span>PROFESSIONAL JOURNEY</span>
-        <span>PRODUCT · EXPERIENCE · LEADERSHIP</span>
+        <div className="experience-footer">
+          <span>PRODUCT DESIGN</span>
+          <span>UX · INTERACTION · LEADERSHIP</span>
+        </div>
       </div>
     </section>
   );
