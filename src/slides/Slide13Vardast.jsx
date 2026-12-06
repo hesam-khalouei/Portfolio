@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/slides/slide-13.css';
 
 export default function Slide13Vardast() {
   return (

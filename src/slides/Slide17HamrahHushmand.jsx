@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/slides/slide-17.css';
 
 export default function Slide17HamrahHushmand() {
   return (

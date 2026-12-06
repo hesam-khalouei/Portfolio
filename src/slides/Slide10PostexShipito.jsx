@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/slides/slide-10.css';
 
 export default function Slide10PostexShipito() {
   return (

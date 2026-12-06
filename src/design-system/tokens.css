@@ -1,55 +1,80 @@
+/* Portfolio Design System — foundational tokens */
 :root {
-  /* Brand */
+  /* Core brand */
   --color-primary: #4f669c;
-  --color-primary-dark: #394d7b;
-  --color-primary-light: #e9edf5;
+  --color-primary-strong: #394d7b;
+  --color-primary-soft: #e9edf5;
 
-  /* Neutral */
+  /* Neutral palette */
   --color-ink: #20232b;
   --color-ink-soft: #535966;
   --color-muted: #858b98;
   --color-border: #e4e6eb;
+  --color-border-strong: #d6dae2;
   --color-surface: #ffffff;
   --color-canvas: #f7f7f5;
+  --color-surface-soft: #f1f2f4;
 
-  /* Accent */
-  --color-sage: #d9e3dc;
-  --color-soft-blue: #a9b5d0;
-  --color-warm: #eeeae3;
+  /* Brand accents — used only as accents, never as page backgrounds */
+  --brand-ewano: #00a693;
+  --brand-postex: #01a0e1;
+  --brand-vardast: #f15b22;
+  --brand-itsaaz: #3f51b5;
 
   /* Typography */
   --font-fa: 'IRANYekanX', sans-serif;
   --font-en: 'IRANYekanX', sans-serif;
+  --font-size-display: clamp(2.75rem, 5.2vw, 5.25rem);
+  --font-size-h1: clamp(2rem, 3.4vw, 3rem);
+  --font-size-h2: clamp(1.375rem, 2.2vw, 2rem);
+  --font-size-h3: clamp(1.125rem, 1.45vw, 1.375rem);
+  --font-size-body: clamp(0.875rem, 1.05vw, 1rem);
+  --font-size-small: 0.8125rem;
+  --font-size-caption: 0.6875rem;
 
   /* Layout */
-  --container-width: 1320px;
-
-  /*
-    فاصله‌ی هدر و فوتر در نمایشگرهای بزرگ
-    با عرض کانتینر هماهنگ می‌شود.
-  */
-  --page-padding: max(
-    clamp(20px, 4vw, 64px),
-    calc((100vw - var(--container-width)) / 2)
-  );
-
-  --content-gutter: clamp(20px, 4vw, 64px);
-
+  --container-width: 1440px;
+  --content-gutter: clamp(20px, 4vw, 56px);
+  --page-padding: max(var(--content-gutter), calc((100vw - var(--container-width)) / 2));
+  --slide-padding-block: clamp(24px, 3vw, 44px);
   --header-height: 76px;
-  --footer-height: 78px;
+  --footer-height: 76px;
 
-  /* Radius */
-  --radius-sm: 8px;
-  --radius-md: 16px;
-  --radius-lg: 24px;
-  --radius-xl: 32px;
+  /* Shared shape scale */
+  --radius-control: 12px;
+  --radius-media: 16px;
+  --radius-card: 24px;
+  --radius-panel: 32px;
+  --radius-pill: 999px;
 
-  /* Shadows */
-  --shadow-soft: 0 12px 40px rgba(32, 35, 43, 0.06);
+  /* Shared elevation */
+  --shadow-card: 0 12px 36px rgba(32, 35, 43, 0.055);
+  --shadow-panel: 0 20px 56px rgba(32, 35, 43, 0.09);
 
   /* Motion */
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --transition: 300ms var(--ease);
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-standard: 240ms var(--ease-standard);
+
+  /* Backward-compatible aliases for existing slide styles during migration */
+  --color-primary-dark: var(--color-primary-strong);
+  --color-primary-light: var(--color-primary-soft);
+  --color-sage: #d9e3dc;
+  --color-soft-blue: #a9b5d0;
+  --color-warm: #eeeae3;
+  --radius-sm: var(--radius-control);
+  --radius-md: var(--radius-media);
+  --radius-lg: var(--radius-card);
+  --radius-xl: var(--radius-card);
+  --shadow-soft: var(--shadow-card);
+  --ease: var(--ease-standard);
+  --transition: var(--transition-standard);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --content-gutter: 28px;
+    --slide-padding-block: 28px;
+  }
 }
 
 @media (max-width: 640px) {
@@ -57,5 +82,13 @@
     --header-height: 64px;
     --footer-height: 68px;
     --content-gutter: 20px;
+    --slide-padding-block: 22px;
+  }
+}
+
+@media (max-width: 380px) {
+  :root {
+    --content-gutter: 16px;
+    --slide-padding-block: 18px;
   }
 }

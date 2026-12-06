@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/slides/slide-18.css';
 
 export default function Slide18ITSaazPlatforms() {
   return (

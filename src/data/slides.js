@@ -1,3 +1,5 @@
+import React from 'react';
+
 const slideModules = import.meta.glob('../slides/Slide*.jsx', {
   eager: true,
   import: 'default',
@@ -19,7 +21,7 @@ const slideDefinitions = [
     file: 'Slide04Expertise',
   },
   {
-    id: 'ewano',
+    id: 'ewano-intro',
     number: '05',
     title: 'معرفی پروژه اوانو',
     file: 'Slide05Ewano',
@@ -27,115 +29,122 @@ const slideDefinitions = [
   {
     id: 'ewano-challenge',
     number: '06',
-    title: 'چالش‌های پروژه اوانو',
+    title: 'چالش طراحی اوانو',
     file: 'Slide06EwanoChallenge',
   },
   {
     id: 'ewano-approach',
     number: '07',
-    title: 'رویکرد و راهکار طراحی',
+    title: 'رویکرد طراحی اوانو',
     file: 'Slide07EwanoSolution',
   },
   {
-    id: 'ewano-products',
+    id: 'ewano-impact',
     number: '08',
-    title: 'معرفی محصولات اعتباری',
+    title: 'نتایج تجربه اعتباری اوانو',
     file: 'Slide08EwanoImpact',
   },
   {
-    id: 'ewano-activation',
+    id: 'postex-intro',
     number: '09',
-    title: 'طراحی فرایند فعال‌سازی اعتبار',
+    title: 'معرفی پستکس',
     file: 'Slide09Postex',
   },
   {
-    id: 'ewano-installments',
+    id: 'postex-shipito',
     number: '10',
-    title: 'بهبود تجربه اعتبار شش‌قسطه',
+    title: 'بازطراحی Shipito',
     file: 'Slide10PostexShipito',
   },
   {
-    id: 'ewano-results',
+    id: 'postex-services',
     number: '11',
-    title: 'نتایج و تأثیر طراحی',
+    title: 'Ship by Seller و Bulk',
     file: 'Slide11PostexServices',
   },
   {
-    id: 'ewano-campaign',
+    id: 'postex-design-system',
     number: '12',
-    title: 'طراحی تجربه کمپین‌های اعتباری',
+    title: 'Design System و وب‌سایت پستکس',
     file: 'Slide12PostexDesignSystem',
   },
   {
-    id: 'ewano-repayment',
+    id: 'vardast-intro',
     number: '13',
-    title: 'بهبود تجربه بازپرداخت',
+    title: 'معرفی وردست',
     file: 'Slide13Vardast',
   },
   {
-    id: 'ewano-design-system',
+    id: 'vardast-research',
     number: '14',
-    title: 'سیستم طراحی اوانو',
+    title: 'فرایند طراحی وردست',
     file: 'Slide14VardastResearch',
   },
   {
-    id: 'ewano-services',
+    id: 'vardast-impact',
     number: '15',
-    title: 'تجربه خدمات و سرویس‌های اوانو',
+    title: 'دستاوردهای وردست',
     file: 'Slide15VardastImpact',
   },
-
   {
-    id: 'postex-intro',
+    id: 'itsaaz-intro',
     number: '16',
-    title: 'معرفی پستکس و نقش من',
+    title: 'معرفی ITSaaz',
     file: 'Slide16ITSaaz',
   },
   {
-    id: 'postex-shipito',
+    id: 'itsaaz-app',
     number: '17',
-    title: 'همراه هوشمند',
+    title: 'اپلیکیشن همراه هوشمند',
     file: 'Slide17HamrahHushmand',
   },
   {
-    id: 'postex-growth',
+    id: 'itsaaz-platforms',
     number: '18',
-    title: 'پنل دفاتر پیشخوان',
+    title: 'پنل‌های سازمانی ITSaaz',
     file: 'Slide18ITSaazPlatforms',
   },
-
   {
-    id: 'postex-website',
+    id: 'selected-projects',
     number: '19',
     title: 'پروژه‌های منتخب',
     file: 'Slide19SelectedProjects',
   },
   {
-    id: 'postex-design-system',
+    id: 'other-projects',
     number: '20',
     title: 'بنیاد وکلا و هدهد',
     file: 'Slide20MoreProjects',
   },
   {
-    id: 'postex-impact',
+    id: 'closing',
     number: '21',
-    title: 'پایان و راه ارتباطی',
+    title: 'جمع‌بندی و راه ارتباطی',
     file: 'Slide21Closing',
   },
 ];
 
+function MissingSlide({ fileName }) {
+  return React.createElement(
+    'section',
+    { role: 'alert', style: { padding: 32, color: '#a12626' } },
+    `فایل اسلاید پیدا نشد: ${fileName}.jsx`,
+  );
+}
+
 export const slides = slideDefinitions.map((slide) => {
-  const fileName = slide.file || `Slide${slide.number}`;
-  const component = slideModules[`../slides/${fileName}.jsx`];
+  const component = slideModules[`../slides/${slide.file}.jsx`];
 
   if (typeof component !== 'function') {
-    console.error(`[Portfolio] Slide component not found: ${fileName}.jsx`);
+    console.error(`[Portfolio] Slide component not found: ${slide.file}.jsx`);
   }
 
   return {
     id: slide.id,
     number: slide.number,
     title: slide.title,
-    component,
+    component:
+      component ||
+      (() => React.createElement(MissingSlide, { fileName: slide.file })),
   };
 });

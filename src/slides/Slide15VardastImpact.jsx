@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/slides/slide-15.css';
 
 export default function Slide15VardastImpact() {
   return (

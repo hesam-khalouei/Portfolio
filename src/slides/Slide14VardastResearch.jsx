@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/slides/slide-14.css';
 
 export default function Slide14VardastResearch() {
   return (

@@ -1,9 +1,7 @@
 import React from 'react';
-import '../styles/slides/slide-21.css';
-
-export default function Slide22FinalPage() {
+export default function Slide21Closing() {
   return (
-    <section className="slide-22 final-page" dir="rtl">
+    <section className="slide-21 final-page" dir="rtl">
       <div className="final-page__container">
         <header className="final-page__header">
           <span>AMIRHOSSEIN KHALOUEI</span>

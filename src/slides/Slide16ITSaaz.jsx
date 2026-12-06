@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/slides/slide-16.css';
 
 export default function Slide16ITSaaz() {
   return (

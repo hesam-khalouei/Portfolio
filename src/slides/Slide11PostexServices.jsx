@@ -1,5 +1,4 @@
 import React from 'react';
-import '../styles/slides/slide-11.css';
 
 export default function Slide11PostexServices() {
   return (
