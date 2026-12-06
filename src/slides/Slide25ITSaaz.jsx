@@ -58,7 +58,7 @@ export default function Slide25ITSaaz() {
         <div className="itsaaz-intro-visual">
           <div className="itsaaz-app-image">
             <img
-              src="/public/images/itsaaz/hamrahehushmand.png"
+              src="/images/itsaaz/hamrahehushmand.png"
               alt="نمای واقعی اپلیکیشن همراه هوشمند"
               loading="lazy"
             />
@@ -66,7 +66,7 @@ export default function Slide25ITSaaz() {
 
           <div className="itsaaz-app-detail">
             <img
-              src="/public/images/itsaaz/1.png"
+              src="/images/itsaaz/1.png"
               alt="صفحه‌ای از اپلیکیشن همراه هوشمند"
               loading="lazy"
             />

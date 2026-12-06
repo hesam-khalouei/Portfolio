@@ -46,7 +46,7 @@ export default function Slide24VardastImpact() {
       <div className="vardast-impact-hero">
         <div className="vardast-impact-hero-image">
           <img
-            src="/public/images/vardast/3.png"
+            src="/images/vardast/3.png"
             alt="نمای واقعی پلتفرم وردست"
             loading="lazy"
           />

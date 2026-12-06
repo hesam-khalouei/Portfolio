@@ -53,7 +53,7 @@ export default function Slide23VardastProcess() {
       <div className="vardast-process-evidence">
         <figure className="vardast-process-hotjar">
           <img
-            src="/public/images/vardast/behavior.png"
+            src="/images/vardast/behavior.png"
             alt="نمونه واقعی تحلیل رفتار کاربران در Hotjar"
             loading="lazy"
           />
@@ -65,7 +65,7 @@ export default function Slide23VardastProcess() {
 
         <figure className="vardast-process-ab">
           <img
-            src="/public/images/vardast/competitive.png"
+            src="/images/vardast/competitive.png"
             alt="نمونه واقعی تست A/B در پروژه وردست"
             loading="lazy"
           />
