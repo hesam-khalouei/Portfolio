@@ -50,7 +50,7 @@ export default function Slide13EwanoRepayment() {
 
           <div className="ewano-repayment-image">
             <img
-              src="/images/ewano/repayment/repayment-overview.webp"
+              src="/images/ewano/13.png"
               alt="نمای واقعی تجربه بازپرداخت اعتبار در اپلیکیشن اوانو"
               loading="lazy"
             />

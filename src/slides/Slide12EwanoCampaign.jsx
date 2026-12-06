@@ -51,7 +51,7 @@ export default function Slide12EwanoCampaign() {
 
           <div className="ewano-campaign-main-image">
             <img
-              src="/images/ewano/campaign/campaign-desktop.webp"
+              src="/images/ewano/10bilion.png"
               alt="نمای کامل لندینگ‌پیج کمپین اوانو در دسکتاپ"
               loading="lazy"
             />
@@ -60,7 +60,7 @@ export default function Slide12EwanoCampaign() {
           <div className="ewano-campaign-secondary-images">
             <div className="ewano-campaign-secondary-image">
               <img
-                src="/images/ewano/campaign/campaign-mobile.webp"
+                src="/images/ewano/Mobile-10.png"
                 alt="نمای موبایل لندینگ‌پیج کمپین اوانو"
                 loading="lazy"
               />
@@ -69,7 +69,7 @@ export default function Slide12EwanoCampaign() {
 
             <div className="ewano-campaign-secondary-image">
               <img
-                src="/images/ewano/campaign/campaign-detail.webp"
+                src="/images/ewano/10.png"
                 alt="جزئیات طراحی و بخش‌های لندینگ‌پیج کمپین اوانو"
                 loading="lazy"
               />
