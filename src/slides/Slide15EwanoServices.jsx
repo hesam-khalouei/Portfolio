@@ -3,7 +3,7 @@ const services = [
     number: '01',
     title: 'مدیریت اعتبار',
     description: 'تجربه مشاهده و مدیریت اطلاعات اعتبار کاربران.',
-    image: '/images/ewano/credit-management.png',
+    image: '/images/ewano/managemnet.png',
     imageAlt: 'نمای واقعی سرویس مدیریت اعتبار اوانو',
   },
   {
@@ -17,7 +17,7 @@ const services = [
     number: '03',
     title: 'فعال‌سازی اعتبار',
     description: 'بهبود مسیر دسترسی کاربران به محصولات اعتباری.',
-    image: '/images/ewano/activated01.png',
+    image: '/images/ewano/activated02.png',
     imageAlt: 'نمای واقعی فرایند فعال‌سازی اعتبار اوانو',
   },
 ];

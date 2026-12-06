@@ -51,8 +51,7 @@ export default function Slide11EwanoResults() {
               className={`ewano-result-metric ${
                 result.featured ? 'ewano-result-featured' : ''
               }`}
-              key={result.type}
-            >
+              key={result.type}>
               <div className="ewano-result-top">
                 <span>{result.type}</span>
                 <span className="ewano-result-dot" />
@@ -79,7 +78,7 @@ export default function Slide11EwanoResults() {
 
           <div className="ewano-results-image">
             <img
-              src="/images/ewano/results/credit-results.webp"
+              src="/images/ewano/6pay01.png"
               alt="تصویر واقعی از تجربه اعتبار ۶ قسطه اوانو"
               loading="lazy"
             />
