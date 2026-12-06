@@ -55,7 +55,7 @@ export default function Slide14EwanoDesignSystem() {
 
           <div className="ewano-system-image">
             <img
-              src="/images/ewano/design-system/system-overview.webp"
+              src="/images/ewano/design-system.png"
               alt="نمای واقعی فایل Design System اوانو در فیگما"
               loading="lazy"
             />
