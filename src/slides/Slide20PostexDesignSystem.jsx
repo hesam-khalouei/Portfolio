@@ -44,7 +44,7 @@ export default function Slide20PostexDesignSystem() {
       <div className="postex-ds-visual">
         <div className="postex-ds-main-image">
           <img
-            src="/images/postex/design-system/system-overview.webp"
+            src="/images/postex/design-system.png"
             alt="نمای واقعی فایل Design System پستکس"
             loading="lazy"
           />
@@ -54,7 +54,7 @@ export default function Slide20PostexDesignSystem() {
         <div className="postex-ds-side">
           <div className="postex-ds-side-image">
             <img
-              src="/images/postex/design-system/components.webp"
+              src="/images/postex/components-Overview.png"
               alt="نمونه کامپوننت‌های Design System پستکس"
               loading="lazy"
             />
@@ -62,7 +62,7 @@ export default function Slide20PostexDesignSystem() {
 
           <div className="postex-ds-side-image">
             <img
-              src="/images/postex/design-system/foundations.webp"
+              src="/images/postex/components.png"
               alt="نمونه اصول پایه طراحی در Design System پستکس"
               loading="lazy"
             />

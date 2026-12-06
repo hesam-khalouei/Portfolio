@@ -26,7 +26,7 @@ export default function Slide19PostexWebsite() {
       <div className="postex-website-hero">
         <div className="postex-website-main-image">
           <img
-            src="/images/postex/website/website-overview.webp"
+            src="/images/postex/home.png"
             alt="نمای کلی نسخه بازطراحی‌شده وب‌سایت پستکس"
             loading="lazy"
           />
@@ -36,7 +36,7 @@ export default function Slide19PostexWebsite() {
         <div className="postex-website-side">
           <div className="postex-website-side-image">
             <img
-              src="/images/postex/website/website-desktop.webp"
+              src="/images/postex/website.png"
               alt="نمای دسکتاپ وب‌سایت پستکس"
               loading="lazy"
             />
@@ -44,7 +44,7 @@ export default function Slide19PostexWebsite() {
 
           <div className="postex-website-side-image postex-website-mobile-image">
             <img
-              src="/images/postex/website/website-mobile.webp"
+              src="/images/postex/postex.png"
               alt="نمای موبایل وب‌سایت پستکس"
               loading="lazy"
             />

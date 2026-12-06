@@ -119,6 +119,9 @@
   height: 100%;
   object-fit: contain;
   object-position: center;
+  background-color: #dddddd;
+  padding-top: 16px;
+  padding-bottom: 16px;
 }
 
 .postex-growth-service-copy {

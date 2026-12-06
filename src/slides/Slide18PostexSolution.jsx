@@ -5,7 +5,7 @@ const services = [
     title: 'ارسال مستقیم توسط فروشنده',
     description:
       'پیشنهاد و راه‌اندازی سرویسی برای فروشندگان دیجی‌کالا با امکان مدیریت فرایند ارسال مرسوله‌ها.',
-    image: '/images/postex/growth/ship-by-seller.webp',
+    image: '/images/postex/sbs.png',
     alt: 'نمای واقعی سرویس Ship by Seller',
   },
   {
@@ -14,7 +14,7 @@ const services = [
     title: 'ثبت گروهی مرسوله‌ها',
     description:
       'طراحی سرویس ثبت هم‌زمان تعداد زیادی مرسوله برای ساده‌تر شدن فرایند ارسال فروشندگان.',
-    image: '/images/postex/growth/bulk.webp',
+    image: '/images/postex/bulk.png',
     alt: 'نمای واقعی سرویس ثبت گروهی مرسوله‌ها',
   },
 ];
