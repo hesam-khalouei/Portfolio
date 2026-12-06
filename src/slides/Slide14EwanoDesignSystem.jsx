@@ -1,107 +1,101 @@
-import React from 'react';
-
 const systemLayers = [
   {
     number: '01',
     title: 'Foundations',
-    description: 'رنگ، تایپوگرافی، فاصله‌گذاری و اصول پایه',
+    description: 'رنگ، تایپوگرافی، فاصله‌گذاری و قواعد پایه طراحی',
   },
   {
     number: '02',
     title: 'Components',
-    description: 'کامپوننت‌های مشترک و قابل استفاده مجدد',
+    description: 'اجزای رابط کاربری و الگوهای قابل استفاده مجدد',
   },
   {
     number: '03',
     title: 'Patterns',
-    description: 'الگوهای تعاملی و راهکارهای تکرارشونده',
+    description: 'الگوهای تعاملی و ساختارهای مشترک بین صفحات',
   },
   {
     number: '04',
     title: 'Documentation',
-    description: 'مستندسازی و قواعد استفاده از سیستم',
+    description: 'مستندسازی و نگهداری قواعد استفاده از سیستم',
   },
 ];
 
 export default function Slide14EwanoDesignSystem() {
   return (
-    <section className="slide-14">
-      <header className="design-system-header">
+    <section className="ewano-system-slide">
+      <header className="ewano-system-header">
         <div>
-          <span className="design-system-eyebrow">
-            EWANO / DESIGN INFRASTRUCTURE
-          </span>
-          <h1>
-            طراحی در مقیاس؛
-            <span> فراتر از یک محصول</span>
+          <div className="eyebrow">EWANO CASE STUDY · DESIGN SYSTEM</div>
+
+          <h1 className="ewano-system-title">
+            از طراحی کامپوننت،
+            <br />
+            <span>تا ساخت یک زبان مشترک</span>
           </h1>
-          <p>
-            توسعه و مدیریت سیستم طراحی برای ایجاد زبان بصری مشترک، افزایش
-            هماهنگی و تسهیل توسعه محصولات.
+
+          <p className="ewano-system-intro">
+            مدیریت و توسعه Design System برای ایجاد انسجام در تجربه و رابط
+            کاربری محصولات اوانو.
           </p>
         </div>
 
-        <div className="design-system-index" dir="ltr">
-          <strong>DS</strong>
+        <div className="ewano-system-index">
+          <strong>06</strong>
           <span>DESIGN SYSTEM</span>
         </div>
       </header>
 
-      <div className="design-system-content">
-        <div className="system-architecture">
-          <div className="architecture-top">
-            <span>DESIGN SYSTEM ARCHITECTURE</span>
-            <span>01 — 04</span>
+      <div className="ewano-system-main">
+        <div className="ewano-system-visual">
+          <div className="ewano-system-visual-top">
+            <span>DESIGN SYSTEM OVERVIEW</span>
+            <span>FIGMA LIBRARY</span>
           </div>
 
-          <div className="architecture-stack">
-            {systemLayers.map((layer, index) => (
-              <article
-                className={`architecture-layer architecture-layer-${index + 1}`}
-                key={layer.number}>
-                <span className="architecture-number">{layer.number}</span>
-                <div className="architecture-layer-content">
-                  <h2>{layer.title}</h2>
+          <div className="ewano-system-image">
+            <img
+              src="/images/ewano/design-system/system-overview.webp"
+              alt="نمای واقعی فایل Design System اوانو در فیگما"
+              loading="lazy"
+            />
+          </div>
+
+          <div className="ewano-system-visual-caption">
+            نمایی از ساختار و اجزای سیستم طراحی
+          </div>
+        </div>
+
+        <div className="ewano-system-details">
+          <div className="ewano-system-section-heading">
+            <span>SYSTEM STRUCTURE</span>
+            <h2>ساختار یکپارچه برای طراحی</h2>
+          </div>
+
+          <div className="ewano-system-layers">
+            {systemLayers.map((layer) => (
+              <article className="ewano-system-layer" key={layer.number}>
+                <span>{layer.number}</span>
+
+                <div>
+                  <h3>{layer.title}</h3>
                   <p>{layer.description}</p>
                 </div>
-                <span className="architecture-plus">+</span>
               </article>
             ))}
           </div>
 
-          <div className="architecture-caption">
-            <span>ONE SHARED LANGUAGE</span>
-            <span>CONSISTENCY ACROSS PRODUCTS</span>
+          <div className="ewano-system-role">
+            <span>MY RESPONSIBILITY</span>
+            <strong>مدیریت و توسعه سیستم طراحی</strong>
+            <p>حفظ انسجام اجزا، توسعه کتابخانه و نگهداری استانداردهای طراحی.</p>
           </div>
         </div>
-
-        <aside className="design-system-impact">
-          <span className="impact-eyebrow">DESIGN & DELIVERY IMPACT</span>
-
-          <div className="impact-number" dir="ltr">
-            <strong>30</strong>
-            <span>%</span>
-          </div>
-
-          <h3>کاهش زمان تحویل طراحی به توسعه</h3>
-
-          <p>
-            با ایجاد ساختار مشترک، استفاده مجدد از کامپوننت‌ها و هماهنگی بهتر
-            میان طراحی و توسعه.
-          </p>
-
-          <div className="impact-divider" />
-
-          <div className="impact-detail">
-            <span>۵+</span>
-            <p>محصول با زبان طراحی مشترک</p>
-          </div>
-        </aside>
       </div>
 
-      <footer className="design-system-footer">
-        <span>14 / EWANO CASE STUDY</span>
-        <span>SCALABLE DESIGN FOUNDATION</span>
+      <footer className="ewano-system-footer">
+        <span>EWANO · DESIGN SYSTEM</span>
+        <span>CONSISTENCY · REUSABILITY · SCALABILITY</span>
       </footer>
     </section>
   );

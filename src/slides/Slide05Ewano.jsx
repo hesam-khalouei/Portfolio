@@ -10,14 +10,14 @@ export default function Slide05Ewano() {
         <div className="ewano-heading-main">
           <div className="eyebrow">CASE STUDY · EBCOM</div>
 
-          <h1>
+          <h1 className="ewano-title">
             اوانو
             <span className="ewano-english">EWANO</span>
           </h1>
 
           <p className="ewano-lead">
-            طراحی تجربه محصولات اعتباری و خدمات مالی دیجیتال؛ از فعال‌سازی
-            اعتبار تا مدیریت و استفاده از آن.
+            طراحی و بهبود تجربه محصولات اعتباری و خدمات مالی دیجیتال؛ از
+            فعال‌سازی اعتبار تا مدیریت، بازپرداخت و استفاده از خدمات.
           </p>
         </div>
 
@@ -26,10 +26,12 @@ export default function Slide05Ewano() {
             <span>نقش من</span>
             <strong>Senior Product Designer</strong>
           </div>
+
           <div>
-            <span>حوزه</span>
+            <span>حوزه محصول</span>
             <strong>FinTech · Credit Platform</strong>
           </div>
+
           <div>
             <span>زمان همکاری</span>
             <strong>اردیبهشت ۱۴۰۴ — تاکنون</strong>
@@ -38,24 +40,57 @@ export default function Slide05Ewano() {
       </div>
 
       <div className="ewano-visual">
-        <img
-          src="/images/ewano/ewano-overview.webp"
-          alt="نمایی از رابط کاربری پلتفرم اعتبار اوانو"
-          width="1800"
-          height="1000"
-          loading="lazy"
-        />
+        <div className="ewano-visual-header">
+          <span>PRODUCT EXPERIENCE</span>
+          <span>01 / OVERVIEW</span>
+        </div>
 
-        <div className="ewano-visual-overlay">
-          <span>01 / PRODUCT OVERVIEW</span>
-          <span>EWANO CREDIT EXPERIENCE</span>
+        <div className="ewano-visual-center">
+          <div className="ewano-visual-copy">
+            <span>EWANO · CREDIT ECOSYSTEM</span>
+            <strong>
+              از اعتبار
+              <br />
+              تا تجربه استفاده
+            </strong>
+            <p>طراحی تجربه در نقاط مختلف چرخه اعتبار</p>
+          </div>
+
+          <div className="ewano-flow">
+            <div className="ewano-flow-node">
+              <span>01</span>
+              <strong>فعال‌سازی</strong>
+              <small>ACTIVATION</small>
+            </div>
+
+            <span className="ewano-flow-connector" />
+
+            <div className="ewano-flow-node">
+              <span>02</span>
+              <strong>مدیریت اعتبار</strong>
+              <small>MANAGEMENT</small>
+            </div>
+
+            <span className="ewano-flow-connector" />
+
+            <div className="ewano-flow-node">
+              <span>03</span>
+              <strong>بازپرداخت</strong>
+              <small>REPAYMENT</small>
+            </div>
+          </div>
+        </div>
+
+        <div className="ewano-visual-footer">
+          <span>FINANCIAL SERVICES</span>
+          <span>EWANO PRODUCT DESIGN</span>
         </div>
       </div>
 
       <div className="ewano-bottom">
         <div className="ewano-bottom-intro">
           <span>PROJECT SCOPE</span>
-          <p>طراحی و بهبود تجربه در بخش‌های اصلی پلتفرم اعتبار و خدمات اوانو</p>
+          <p>حوزه‌هایی که در طراحی و بهبود تجربه آن‌ها مشارکت داشته‌ام:</p>
         </div>
 
         <div className="ewano-scope-list">

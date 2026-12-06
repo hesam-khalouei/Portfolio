@@ -1,96 +1,84 @@
-import React from 'react';
-
 const services = [
   {
     number: '01',
-    title: 'پرداخت قبوض',
-    english: 'BILL PAYMENT',
-    description: 'دسترسی به فرایند پرداخت قبوض',
-    tone: 'blue',
+    title: 'مدیریت اعتبار',
+    description: 'تجربه مشاهده و مدیریت اطلاعات اعتبار کاربران.',
+    image: '/images/ewano/services/credit-management.webp',
+    imageAlt: 'نمای واقعی سرویس مدیریت اعتبار اوانو',
   },
   {
     number: '02',
-    title: 'تراکنش‌ها',
-    english: 'TRANSACTIONS',
-    description: 'مشاهده و پیگیری تراکنش‌های کاربر',
-    tone: 'sage',
+    title: 'پرداخت و قبوض',
+    description: 'طراحی تجربه دسترسی به خدمات پرداخت و مدیریت قبوض.',
+    image: '/images/ewano/services/bills-payment.webp',
+    imageAlt: 'نمای واقعی سرویس پرداخت و قبوض اوانو',
   },
   {
     number: '03',
-    title: 'پرداخت‌ها',
-    english: 'PAYMENTS',
-    description: 'تعامل با خدمات پرداخت در اپلیکیشن',
-    tone: 'warm',
+    title: 'فعال‌سازی اعتبار',
+    description: 'بهبود مسیر دسترسی کاربران به محصولات اعتباری.',
+    image: '/images/ewano/services/credit-activation.webp',
+    imageAlt: 'نمای واقعی فرایند فعال‌سازی اعتبار اوانو',
   },
 ];
 
 export default function Slide15EwanoServices() {
   return (
-    <section className="slide-15">
-      <header className="services-header">
+    <section className="ewano-services-slide">
+      <header className="ewano-services-header">
         <div>
-          <span className="services-eyebrow">EWANO / DIGITAL SERVICES</span>
-          <h1>
-            تجربه‌ای فراتر از اعتبار؛
-            <span> یک اکوسیستم خدماتی</span>
+          <div className="eyebrow">EWANO CASE STUDY · PRODUCT ECOSYSTEM</div>
+
+          <h1 className="ewano-services-title">
+            طراحی در مقیاس یک اکوسیستم،
+            <br />
+            <span>نه فقط یک صفحه یا محصول</span>
           </h1>
-          <p>
-            طراحی تجربه خدمات مختلف در کنار محصولات اعتباری، برای ایجاد یک مسیر
-            یکپارچه در اپلیکیشن اوانو.
+
+          <p className="ewano-services-intro">
+            بخشی از حوزه‌هایی که در طراحی تجربه محصولات و سرویس‌های اوانو روی
+            آن‌ها کار کردم.
           </p>
         </div>
 
-        <div className="services-count" dir="ltr">
-          <strong>03</strong>
-          <span>SERVICE AREAS</span>
+        <div className="ewano-services-index">
+          <strong>07</strong>
+          <span>PRODUCT ECOSYSTEM</span>
         </div>
       </header>
 
-      <div className="services-composition">
-        <div className="services-main-statement">
-          <span>ONE APP / MULTIPLE NEEDS</span>
-          <h2>
-            از مدیریت اعتبار
-            <br />
-            تا خدمات روزمره
-          </h2>
-          <p>
-            ایجاد پیوستگی میان سرویس‌های مختلف، بدون گم شدن کاربر در پیچیدگی
-            محصول.
-          </p>
-          <div className="services-orbit" aria-hidden="true">
-            <span className="orbit-center">E</span>
-            <span className="orbit-node orbit-node-one" />
-            <span className="orbit-node orbit-node-two" />
-            <span className="orbit-node orbit-node-three" />
-          </div>
-        </div>
+      <div className="ewano-services-grid">
+        {services.map((service) => (
+          <article className="ewano-service-card" key={service.number}>
+            <div className="ewano-service-card-top">
+              <span>{service.number}</span>
+              <span>EWANO SERVICE</span>
+            </div>
 
-        <div className="services-list">
-          {services.map((service) => (
-            <article
-              className={`service-item service-${service.tone}`}
-              key={service.number}>
-              <div className="service-item-top">
-                <span>{service.number}</span>
-                <span dir="ltr">{service.english}</span>
-              </div>
+            <div className="ewano-service-image">
+              <img src={service.image} alt={service.imageAlt} loading="lazy" />
+            </div>
 
-              <div className="service-item-main">
-                <div>
-                  <h3>{service.title}</h3>
-                  <p>{service.description}</p>
-                </div>
-                <span className="service-arrow">↗</span>
-              </div>
-            </article>
-          ))}
-        </div>
+            <div className="ewano-service-card-content">
+              <h2>{service.title}</h2>
+              <p>{service.description}</p>
+            </div>
+          </article>
+        ))}
       </div>
 
-      <footer className="services-footer">
-        <span>15 / EWANO CASE STUDY</span>
-        <span>CONNECTED DIGITAL EXPERIENCE</span>
+      <div className="ewano-services-bottom">
+        <div>
+          <span>MY ROLE</span>
+          <strong>Senior Product Designer</strong>
+        </div>
+
+        <p>مشارکت در طراحی و بهبود تجربه سرویس‌های مختلف در پلتفرم اوانو.</p>
+      </div>
+
+      <footer className="ewano-services-footer">
+        <span>EWANO · PRODUCT DESIGN</span>
+        <span>ONE ECOSYSTEM · MULTIPLE EXPERIENCES</span>
       </footer>
     </section>
   );

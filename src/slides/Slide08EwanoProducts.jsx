@@ -1,113 +1,103 @@
-import React from 'react';
+const products = [
+  {
+    number: '01',
+    title: 'اعتبار پرستیژ',
+    description:
+      'یکی از محصولات اعتباری اوانو با مسیر و شرایط استفاده مختص خود.',
+    image: '/images/ewano/products/prestige.webp',
+    imageAlt: 'تصویر رابط کاربری اعتبار پرستیژ اوانو',
+    category: 'PRESTIGE CREDIT',
+  },
+  {
+    number: '02',
+    title: 'اعتبار ۶ قسطه',
+    description: 'دریافت اعتبار و بازپرداخت آن در قالب اقساط مشخص.',
+    image: '/images/ewano/products/installment-credit.webp',
+    imageAlt: 'تصویر رابط کاربری اعتبار شش قسطه اوانو',
+    category: 'INSTALLMENT CREDIT',
+  },
+  {
+    number: '03',
+    title: 'اعتبار اوانو فراگیر',
+    description: 'یکی دیگر از مسیرهای ارائه اعتبار در اکوسیستم خدمات اوانو.',
+    image: '/images/ewano/products/faragir-credit.webp',
+    imageAlt: 'تصویر رابط کاربری اعتبار اوانو فراگیر',
+    category: 'FARAGIR CREDIT',
+  },
+  {
+    number: '04',
+    title: 'اعتبار خدمات اپراتوری',
+    description: 'اعتبار قابل استفاده در ارتباط با خدمات اپراتوری.',
+    image: '/images/ewano/products/operator-credit.webp',
+    imageAlt: 'تصویر رابط کاربری اعتبار خدمات اپراتوری اوانو',
+    category: 'OPERATOR CREDIT',
+  },
+];
 
 export default function Slide08EwanoProducts() {
-  const products = [
-    {
-      number: '01',
-      name: 'اعتبار پرستیژ',
-      english: 'PRESTIGE CREDIT',
-      description: 'یکی از محصولات اعتباری اوانو',
-      className: 'prestige',
-    },
-    {
-      number: '02',
-      name: 'اعتبار اوانو ـ فراگیر',
-      english: 'GENERAL CREDIT',
-      description: 'محصول اعتباری فراگیر',
-      className: 'general',
-    },
-    {
-      number: '03',
-      name: 'اعتبار خدمات اپراتوری',
-      english: 'OPERATOR SERVICES',
-      description: 'اعتبار مرتبط با خدمات اپراتوری',
-      className: 'operator',
-    },
-  ];
-
   return (
-    <section className="slide-08">
-      <div className="products-heading">
+    <section className="ewano-products-slide">
+      <header className="ewano-products-header">
         <div>
-          <span className="products-eyebrow">EWANO / CREDIT ECOSYSTEM</span>
-          <h1>
-            یک پلتفرم، <span>چند تجربه اعتباری</span>
+          <div className="eyebrow">EWANO CASE STUDY · PRODUCT ECOSYSTEM</div>
+
+          <h1 className="ewano-products-title">
+            یک پلتفرم،
+            <br />
+            <span>چند تجربه اعتباری</span>
           </h1>
-          <p className="products-intro">
-            سبد محصولات اعتباری اوانو، با مسیرها و تجربه‌های متفاوت برای
-            پاسخ‌گویی به نیازهای متنوع کاربران.
+
+          <p className="ewano-products-intro">
+            طراحی تجربه برای چهار محصول اعتباری با ماهیت و مسیرهای استفاده
+            متفاوت.
           </p>
         </div>
 
-        <div className="products-index" dir="ltr">
-          <span>PRODUCT</span>
+        <div className="ewano-products-count">
           <strong>04</strong>
-          <span>CREDIT SERVICES</span>
+          <span>PRODUCTS</span>
         </div>
-      </div>
+      </header>
 
-      <div className="products-layout">
-        <article className="product-feature">
-          <div className="feature-topline">
-            <span>02 / FEATURED PRODUCT</span>
-            <span className="feature-dot" />
-          </div>
-
-          <div className="feature-content">
-            <span className="feature-label">INSTALLMENT CREDIT</span>
-            <h2>
-              اعتبار
-              <br />۶ قسطه
-            </h2>
-            <p>
-              یکی از مسیرهای اصلی تجربه اعتباری اوانو، با امکان بازپرداخت در شش
-              قسط.
-            </p>
-          </div>
-
-          <div className="feature-bottom">
-            <span>شش قسط، یک تجربه اعتباری</span>
-            <span className="feature-arrow">↙</span>
-          </div>
-
-          <div className="feature-watermark" aria-hidden="true">
-            06
-          </div>
-        </article>
-
-        <div className="products-list">
-          <div className="products-list-heading">
-            <span>OTHER CREDIT PRODUCTS</span>
-            <span>۰۳ محصول دیگر</span>
-          </div>
-
-          {products.map((product) => (
-            <article
-              className={`product-row product-${product.className}`}
-              key={product.number}>
-              <span className="product-number">{product.number}</span>
-
-              <div className="product-info">
-                <span className="product-english" dir="ltr">
-                  {product.english}
-                </span>
-                <h3>{product.name}</h3>
-                <p>{product.description}</p>
+      <div className="ewano-products-grid">
+        {products.map((product) => (
+          <article className="ewano-product" key={product.number}>
+            <div className="ewano-product-visual">
+              <div className="ewano-product-visual-top">
+                <span>{product.number}</span>
+                <span>{product.category}</span>
               </div>
 
-              <span className="product-symbol" aria-hidden="true">
-                ↗
+              <div className="ewano-product-image">
+                <img
+                  src={product.image}
+                  alt={product.imageAlt}
+                  loading="lazy"
+                />
+              </div>
+
+              <span className="ewano-product-image-caption">
+                PRODUCT INTERFACE
               </span>
-            </article>
-          ))}
-        </div>
+            </div>
+
+            <div className="ewano-product-copy">
+              <h2>{product.title}</h2>
+              <p>{product.description}</p>
+            </div>
+
+            <div className="ewano-product-bottom">
+              <span>EWANO CREDIT</span>
+              <span>{product.number} / 04</span>
+            </div>
+          </article>
+        ))}
       </div>
 
-      <div className="products-footer">
-        <span>اعتبار اوانو</span>
-        <span className="footer-line" />
-        <p>طراحی تجربه‌ای منسجم برای محصولات اعتباری متنوع</p>
-      </div>
+      <footer className="ewano-products-footer">
+        <span>EWANO · CREDIT PRODUCTS</span>
+        <span>DESIGNING CONNECTED PRODUCT EXPERIENCES</span>
+      </footer>
     </section>
   );
 }

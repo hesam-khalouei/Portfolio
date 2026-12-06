@@ -1,76 +1,70 @@
-import React from 'react';
-
 export default function Slide16Postex() {
   return (
-    <section className="slide-16">
-      <div className="postex-heading">
-        <span className="postex-index">SELECTED WORK / 02</span>
-        <span className="postex-domain">LOGISTICS · E-COMMERCE</span>
+    <section className="postex-intro-slide">
+      <div className="postex-intro-top">
+        <span>PRODUCT DESIGN CASE STUDY</span>
+        <span>02 / POSTEX</span>
       </div>
 
-      <div className="postex-main">
-        <div className="postex-copy">
-          <span className="postex-eyebrow">PRODUCT DESIGN & LEADERSHIP</span>
-          <h1>
-            پستکس<span>.</span>
+      <div className="postex-intro-main">
+        <div className="postex-intro-copy">
+          <div className="eyebrow">POSTEX · LOGISTICS PLATFORM</div>
+
+          <h1 className="postex-intro-title">
+            طراحی برای
+            <br />
+            <span>حرکت کسب‌وکار</span>
           </h1>
-          <h2>از رهبری طراحی تا خلق فرصت‌های جدید رشد</h2>
-          <p>
-            در پستکس، علاوه بر هدایت تیم طراحی و ساخت زیرساخت طراحی، در توسعه و
-            بازطراحی سرویس‌هایی نقش داشتم که تجربه ارسال و مسیر رشد کسب‌وکار را
-            شکل می‌دادند.
+
+          <p className="postex-intro-description">
+            بازطراحی و توسعه تجربه محصولات لجستیکی؛ از ابزارهای مدیریت مرسوله تا
+            راهکارهای ارسال برای فروشندگان.
           </p>
 
-          <div className="postex-role">
-            <span>MY ROLE</span>
-            <strong>Team Lead Design</strong>
-            <small>مهر ۱۴۰۳ — فروردین ۱۴۰۴</small>
+          <div className="postex-intro-role">
+            <div>
+              <span>MY ROLE</span>
+              <strong>Team Lead Design</strong>
+            </div>
+
+            <div>
+              <span>FOCUS</span>
+              <strong>Product Design & Design System</strong>
+            </div>
+
+            <div>
+              <span>DOMAIN</span>
+              <strong>Logistics · E-commerce</strong>
+            </div>
           </div>
         </div>
 
-        <div className="postex-scope">
-          <div className="postex-scope-top">
-            <span>AREAS OF OWNERSHIP</span>
-            <span>01 — 04</span>
+        <div className="postex-intro-visual">
+          <div className="postex-intro-image-main">
+            <img
+              src="/images/postex/postex-overview.webp"
+              alt="نمای واقعی محصولات و پلتفرم پستکس"
+              loading="lazy"
+            />
           </div>
 
-          <div className="postex-scope-item">
-            <b>01</b>
-            <div>
-              <strong>Design Leadership</strong>
-              <span>هدایت تیم و مدیریت فرایند طراحی</span>
-            </div>
+          <div className="postex-intro-image-detail">
+            <img
+              src="/images/postex/postex-panel.webp"
+              alt="نمای پنل مدیریت مرسولات پستکس"
+              loading="lazy"
+            />
           </div>
 
-          <div className="postex-scope-item">
-            <b>02</b>
-            <div>
-              <strong>Design System</strong>
-              <span>ساخت و مدیریت سیستم طراحی</span>
-            </div>
-          </div>
-
-          <div className="postex-scope-item">
-            <b>03</b>
-            <div>
-              <strong>Product Experience</strong>
-              <span>طراحی و بازطراحی سرویس‌های محصول</span>
-            </div>
-          </div>
-
-          <div className="postex-scope-item">
-            <b>04</b>
-            <div>
-              <strong>Business Growth</strong>
-              <span>پیشنهاد و توسعه سرویس‌های جدید</span>
-            </div>
+          <div className="postex-intro-visual-label">
+            POSTEX PRODUCT ECOSYSTEM
           </div>
         </div>
       </div>
 
-      <div className="postex-bottom">
-        <span>POSTEX / CASE STUDY</span>
-        <span>TEAM · PRODUCT · BUSINESS</span>
+      <div className="postex-intro-bottom">
+        <span>DESIGNING THE EXPERIENCE BEHIND EVERY SHIPMENT</span>
+        <span>POSTEX</span>
       </div>
     </section>
   );

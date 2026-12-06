@@ -1,108 +1,118 @@
-import React from 'react';
-
-const campaignLayers = [
+const campaignHighlights = [
   {
     number: '01',
-    title: 'پیام کمپین',
-    description: 'انتقال سریع و روشن پیشنهاد اعتباری به مخاطب',
+    title: 'انتقال پیام کمپین',
+    description: 'ارائه پیشنهاد اصلی و اطلاعات ضروری به شکلی واضح و قابل درک.',
   },
   {
     number: '02',
-    title: 'تجربه لندینگ',
-    description: 'ساختاردهی محتوا و هدایت کاربر در صفحه کمپین',
+    title: 'معرفی پیشنهاد',
+    description: 'نمایش شرایط و مزایای کمپین در ساختاری منظم و قابل اسکن.',
   },
   {
     number: '03',
-    title: 'اقدام کاربر',
-    description: 'اتصال پیام کمپین به مسیر مشاهده و دریافت اعتبار',
+    title: 'هدایت به اقدام',
+    description: 'طراحی مسیر دسترسی کاربر به اقدام اصلی کمپین.',
   },
 ];
 
 export default function Slide12EwanoCampaign() {
   return (
-    <section className="slide-12">
-      <header className="campaign-header">
-        <span className="campaign-eyebrow">EWANO / CAMPAIGN EXPERIENCE</span>
+    <section className="ewano-campaign-slide">
+      <header className="ewano-campaign-header">
+        <div>
+          <div className="eyebrow">
+            EWANO CASE STUDY · CAMPAIGN LANDING PAGES
+          </div>
 
-        <h1>
-          کمپین فقط یک پیام نیست؛
-          <span> شروع یک تجربه است.</span>
-        </h1>
+          <h1 className="ewano-campaign-title">
+            هر کمپین،
+            <br />
+            <span>یک تجربه مستقل برای ارتباط با کاربر</span>
+          </h1>
 
-        <p>
-          طراحی لندینگ‌پیج‌های اعتباری با هدف تبدیل پیام کمپین به تجربه‌ای روشن،
-          منسجم و قابل‌اقدام برای کاربران.
-        </p>
+          <p className="ewano-campaign-intro">
+            طراحی لندینگ‌پیج‌های کمپین با تمرکز بر پیام، پیشنهاد و مسیر اقدام.
+          </p>
+        </div>
+
+        <div className="ewano-campaign-index">
+          <strong>04</strong>
+          <span>CAMPAIGN DESIGN</span>
+        </div>
       </header>
 
-      <main className="campaign-main">
-        <div className="campaign-visual">
-          <div className="campaign-visual-top">
+      <div className="ewano-campaign-main">
+        <div className="ewano-campaign-showcase">
+          <div className="ewano-campaign-showcase-top">
             <span>CAMPAIGN LANDING PAGE</span>
-            <span>EWANO</span>
+            <span>DESKTOP VIEW</span>
           </div>
 
-          <div className="campaign-mockup">
-            <div className="mockup-browser">
-              <div className="browser-controls">
-                <i />
-                <i />
-                <i />
-                <span>ewano.ir / campaign</span>
-              </div>
+          <div className="ewano-campaign-main-image">
+            <img
+              src="/images/ewano/campaign/campaign-desktop.webp"
+              alt="نمای کامل لندینگ‌پیج کمپین اوانو در دسکتاپ"
+              loading="lazy"
+            />
+          </div>
 
-              <div className="mockup-content">
-                <span className="mockup-kicker">CREDIT CAMPAIGN</span>
-                <div className="mockup-title">
-                  تجربه‌ای تازه
-                  <br />
-                  برای خرید اعتباری
-                </div>
-                <div className="mockup-description">
-                  <span />
-                  <span />
-                </div>
-                <div className="mockup-button">مشاهده اعتبار</div>
-                <div className="mockup-decoration">E</div>
-              </div>
+          <div className="ewano-campaign-secondary-images">
+            <div className="ewano-campaign-secondary-image">
+              <img
+                src="/images/ewano/campaign/campaign-mobile.webp"
+                alt="نمای موبایل لندینگ‌پیج کمپین اوانو"
+                loading="lazy"
+              />
+              <span>MOBILE VIEW</span>
             </div>
-          </div>
 
-          <div className="campaign-visual-caption">
-            <span>LANDING PAGE STRUCTURE</span>
-            <span>01 / 03</span>
+            <div className="ewano-campaign-secondary-image">
+              <img
+                src="/images/ewano/campaign/campaign-detail.webp"
+                alt="جزئیات طراحی و بخش‌های لندینگ‌پیج کمپین اوانو"
+                loading="lazy"
+              />
+              <span>PAGE DETAIL</span>
+            </div>
           </div>
         </div>
 
-        <div className="campaign-strategy">
-          <div className="strategy-heading">
-            <span>EXPERIENCE STRUCTURE</span>
-            <h2>از پیام تا اقدام</h2>
+        <aside className="ewano-campaign-content">
+          <div className="ewano-campaign-content-heading">
+            <span>DESIGN FOCUS</span>
+            <h2>از پیام کمپین تا اقدام کاربر</h2>
           </div>
 
-          <div className="campaign-layers">
-            {campaignLayers.map((layer) => (
-              <article className="campaign-layer" key={layer.number}>
-                <span className="layer-number">{layer.number}</span>
+          <div className="ewano-campaign-highlights">
+            {campaignHighlights.map((item) => (
+              <article className="ewano-campaign-highlight" key={item.number}>
+                <span>{item.number}</span>
+
                 <div>
-                  <h3>{layer.title}</h3>
-                  <p>{layer.description}</p>
+                  <h3>{item.title}</h3>
+                  <p>{item.description}</p>
                 </div>
-                <span className="layer-arrow">↙</span>
               </article>
             ))}
           </div>
 
-          <div className="campaign-principle">
-            <span>DESIGN PRINCIPLE</span>
-            <p>هماهنگی میان پیام، محتوای صفحه و مسیر بعدی کاربر</p>
+          <div className="ewano-campaign-metric">
+            <span>CAMPAIGN SCALE</span>
+            <strong>۱۰ همت</strong>
+            <p>اعتبار تخصیص‌یافته در کمپین مورد اشاره</p>
           </div>
-        </div>
-      </main>
+        </aside>
+      </div>
 
-      <footer className="campaign-footer">
-        <span>FROM CAMPAIGN TO PRODUCT</span>
-        <span>EWANO DIGITAL EXPERIENCE</span>
+      <div className="ewano-campaign-note">
+        عدد ۱۰ همت مربوط به کمپین مورد اشاره است و با آمار اعتبار ۶ قسطه در
+        اسلاید نتایج ترکیب نشده است.
+      </div>
+
+      <footer className="ewano-campaign-footer">
+        <span>EWANO · CAMPAIGN EXPERIENCE</span>
+        <span>DESIGNING FOR ENGAGEMENT AND ACTION</span>
       </footer>
     </section>
   );

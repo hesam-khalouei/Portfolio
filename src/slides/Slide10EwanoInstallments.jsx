@@ -1,98 +1,99 @@
-import React from 'react';
-
-const improvements = [
+const repaymentHighlights = [
   {
     number: '01',
-    title: 'بازنگری مسیر',
-    description: 'بررسی مراحل فعال‌سازی و شناسایی نقاط پیچیدگی تجربه',
+    title: 'مشاهده وضعیت اقساط',
+    description: 'امکان درک وضعیت بازپرداخت و اقساط پیش‌رو.',
   },
   {
     number: '02',
-    title: 'ساده‌سازی فرایند',
-    description: 'کاهش مراحل و تعاملات غیرضروری در مسیر فعال‌سازی',
+    title: 'دسترسی به پرداخت',
+    description: 'دسترسی روشن‌تر به مسیر پرداخت اقساط.',
   },
   {
     number: '03',
-    title: 'شفافیت بیشتر',
-    description: 'ارائه مسیر قابل‌درک‌تر برای تکمیل درخواست اعتبار',
+    title: 'پیگیری بازپرداخت',
+    description: 'نمایش اطلاعات موردنیاز برای دنبال‌کردن وضعیت پرداخت.',
   },
 ];
 
 export default function Slide10EwanoInstallments() {
   return (
-    <section className="slide-10">
+    <section className="installments-slide">
       <header className="installments-header">
-        <span className="installments-eyebrow">
-          EWANO / SIX-INSTALLMENT CREDIT
-        </span>
+        <div>
+          <div className="eyebrow">EWANO CASE STUDY · REPAYMENT EXPERIENCE</div>
 
-        <div className="installments-title-row">
-          <div>
-            <h1>
-              یک مسیر کوتاه‌تر،
-              <span> تجربه‌ای روان‌تر</span>
-            </h1>
-            <p>
-              بازطراحی فرایند فعال‌سازی اعتبار ۶ قسطه با تمرکز بر ساده‌سازی
-              تجربه و کاهش پیچیدگی مسیر کاربر.
-            </p>
-          </div>
+          <h1 className="installments-title">
+            تجربه اعتبار،
+            <br />
+            <span>با بازپرداخت کامل می‌شود.</span>
+          </h1>
 
-          <div className="installments-index" dir="ltr">
-            <span>DESIGN CASE</span>
-            <strong>06</strong>
-          </div>
+          <p className="installments-intro">
+            طراحی تجربه بازپرداخت؛ از مشاهده وضعیت اقساط تا دسترسی به پرداخت.
+          </p>
+        </div>
+
+        <div className="installments-index">
+          <strong>02</strong>
+          <span>REPAYMENT</span>
         </div>
       </header>
 
-      <main className="installments-content">
-        <div className="installments-process">
-          <div className="process-heading">
-            <span>DESIGN APPROACH</span>
-            <span>رویکرد بهبود تجربه</span>
+      <div className="installments-main">
+        <div className="installments-visual">
+          <div className="installments-visual-heading">
+            <span>PRODUCT SCREEN</span>
+            <span>EWANO CREDIT</span>
           </div>
 
-          <div className="improvement-list">
-            {improvements.map((item) => (
-              <article className="improvement-item" key={item.number}>
-                <span className="improvement-number">{item.number}</span>
-                <div>
-                  <h2>{item.title}</h2>
-                  <p>{item.description}</p>
-                </div>
-                <span className="improvement-arrow">↙</span>
-              </article>
-            ))}
+          <div className="installments-image">
+            <img
+              src="/images/ewano/repayment/repayment-overview.webp"
+              alt="نمای رابط کاربری مدیریت و بازپرداخت اقساط اوانو"
+              loading="lazy"
+            />
+          </div>
+
+          <div className="installments-image-caption">
+            <span>REPAYMENT INTERFACE</span>
+            <span>01 / PRODUCT SCREEN</span>
           </div>
         </div>
 
-        <aside className="installments-impact">
-          <div className="impact-top">
-            <span>BUSINESS IMPACT</span>
-            <span className="impact-indicator" />
+        <div className="installments-content">
+          <div className="installments-content-heading">
+            <span>EXPERIENCE FOCUS</span>
+            <h2>سه بخش مهم در تجربه بازپرداخت</h2>
           </div>
 
-          <div className="impact-value" dir="ltr">
-            <strong>27</strong>
-            <span>%</span>
+          <div className="installments-highlights">
+            {repaymentHighlights.map((item) => (
+              <article className="installments-highlight" key={item.number}>
+                <span className="installments-highlight-number">
+                  {item.number}
+                </span>
+
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.description}</p>
+                </div>
+
+                <span className="installments-highlight-arrow">↙</span>
+              </article>
+            ))}
           </div>
 
-          <h2>رشد تخصیص اعتبار</h2>
-          <p>
-            پس از کوتاه‌سازی فرایند فعال‌سازی اعتبار ۶ قسطه، میزان تخصیص اعتبار
-            ۲۷ درصد رشد کرد.
-          </p>
-
-          <div className="impact-bottom">
-            <span>6-INSTALLMENT CREDIT</span>
-            <span>+27%</span>
+          <div className="installments-outcome">
+            <span>PRODUCT OUTCOME</span>
+            <p>بهبود تجربه بازپرداخت و کاهش نرخ تأخیر در پرداخت اقساط.</p>
           </div>
-        </aside>
-      </main>
+        </div>
+      </div>
 
       <footer className="installments-footer">
-        <span>SIMPLIFY THE JOURNEY</span>
-        <span>EWANO PRODUCT DESIGN</span>
+        <span>EWANO · REPAYMENT EXPERIENCE</span>
+        <span>MAKING REPAYMENT EASIER TO FOLLOW</span>
       </footer>
     </section>
   );

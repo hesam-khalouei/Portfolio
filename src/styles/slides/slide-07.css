@@ -1,102 +1,151 @@
 .approach-slide {
-  width: 100%;
-  min-height: 100%;
   display: flex;
   flex-direction: column;
-  gap: clamp(28px, 4vh, 44px);
-  padding-bottom: 34px;
+  gap: clamp(24px, 3.2vh, 36px);
+  width: 100%;
+  min-height: 100%;
+  padding-bottom: 22px;
 }
 
+/* Header */
+
 .approach-header {
-  display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(230px, 0.7fr);
-  align-items: end;
-  gap: 40px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
 }
 
 .approach-title {
   margin: 18px 0 0;
   color: var(--color-ink);
-  font-size: clamp(34px, 4.3vw, 60px);
+  font-size: clamp(34px, 4vw, 58px);
   font-weight: 800;
-  line-height: 1.55;
-  letter-spacing: -0.045em;
+  line-height: 1.65;
+  letter-spacing: -0.05em;
 }
 
 .approach-title span {
   color: var(--color-primary);
 }
 
-.approach-intro {
-  max-width: 350px;
-  margin: 0 0 8px;
-  color: var(--color-ink-soft);
-  font-size: 14px;
-  line-height: 2.2;
-}
-
-.approach-visual {
-  padding: clamp(20px, 3vw, 36px);
-  border-radius: var(--radius-xl);
-  background: #eef0f5;
-}
-
-.approach-visual-top {
+.approach-side-note {
   display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid rgba(57, 77, 123, 0.15);
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 210px;
+  margin-bottom: 12px;
+}
+
+.approach-side-note-line {
+  flex: 0 0 24px;
+  height: 2px;
+  margin-top: 9px;
+  background: var(--color-primary);
+}
+
+.approach-side-note p {
+  margin: 0;
   color: var(--color-muted);
+  font-size: 11px;
+  line-height: 2;
+}
+
+/* Intro statement */
+
+.approach-intro {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 22px 28px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.approach-intro-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 36px;
+  font-weight: 400;
+}
+
+.approach-intro-content {
+  min-width: 0;
+}
+
+.approach-intro-content > span {
+  color: var(--color-primary);
   font-size: 9px;
   font-weight: 800;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.13em;
+  direction: ltr;
 }
 
-.approach-flow {
+.approach-intro-content p {
+  max-width: 900px;
+  margin: 7px 0 0;
+  color: var(--color-ink);
+  font-size: clamp(13px, 1.3vw, 16px);
+  font-weight: 600;
+  line-height: 2.1;
+}
+
+/* Steps */
+
+.approach-steps {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
-  padding: 28px 0;
+  gap: 13px;
 }
 
 .approach-step {
-  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   min-width: 0;
-  min-height: 250px;
-  padding: 20px 16px;
-  border: 1px solid rgba(79, 102, 156, 0.15);
-  border-radius: var(--radius-md);
-  background: rgba(255, 255, 255, 0.85);
+  min-height: 230px;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  transition:
+    transform var(--transition),
+    border-color var(--transition),
+    box-shadow var(--transition);
 }
 
-.approach-step:first-child {
-  background: var(--color-primary);
-  border-color: var(--color-primary);
+.approach-step:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-soft-blue);
+  box-shadow: var(--shadow-soft);
 }
 
 .approach-step-top {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 8px;
 }
 
 .approach-step-number {
   color: var(--color-primary);
-  font-size: 24px;
+  font-size: 27px;
   font-weight: 800;
+  line-height: 1;
   direction: ltr;
 }
 
-.approach-step:first-child .approach-step-number {
-  color: #ffffff;
-}
-
-.approach-step-english {
+.approach-step-tag {
   color: var(--color-muted);
   font-size: 8px;
   font-weight: 800;
@@ -104,24 +153,16 @@
   direction: ltr;
 }
 
-.approach-step:first-child .approach-step-english {
-  color: rgba(255, 255, 255, 0.65);
-}
-
 .approach-step-body {
-  margin: 28px 0;
+  margin-top: 28px;
 }
 
 .approach-step-body h2 {
   margin: 0 0 10px;
   color: var(--color-ink);
-  font-size: clamp(16px, 1.5vw, 20px);
+  font-size: clamp(16px, 1.4vw, 20px);
   font-weight: 800;
-  line-height: 1.7;
-}
-
-.approach-step:first-child .approach-step-body h2 {
-  color: #ffffff;
+  line-height: 1.8;
 }
 
 .approach-step-body p {
@@ -131,185 +172,121 @@
   line-height: 2.1;
 }
 
-.approach-step:first-child .approach-step-body p {
-  color: rgba(255, 255, 255, 0.8);
-}
-
-.approach-step-output {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  padding-top: 13px;
-  border-top: 1px solid var(--color-border);
-}
-
-.approach-step:first-child .approach-step-output {
-  border-color: rgba(255, 255, 255, 0.25);
-}
-
-.approach-step-output span {
-  color: var(--color-muted);
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-}
-
-.approach-step:first-child .approach-step-output span {
-  color: rgba(255, 255, 255, 0.6);
-}
-
-.approach-step-output strong {
-  color: var(--color-primary-dark);
-  font-size: 10px;
-  direction: ltr;
-  text-align: right;
-}
-
-.approach-step:first-child .approach-step-output strong {
-  color: #ffffff;
-}
-
-.approach-connector {
-  position: absolute;
-  z-index: 2;
-  top: 50%;
-  left: -18px;
-  display: grid;
-  place-items: center;
-  width: 25px;
-  height: 25px;
-  transform: translateY(-50%);
-  border: 1px solid rgba(79, 102, 156, 0.15);
-  border-radius: 50%;
-  background: #eef0f5;
-  color: var(--color-primary);
-  font-size: 14px;
-}
-
-.approach-visual-bottom {
+.approach-step-bottom {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding-top: 18px;
-  border-top: 1px solid rgba(57, 77, 123, 0.15);
+  gap: 12px;
+  margin-top: 22px;
   color: var(--color-muted);
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-}
-
-.approach-bottom-line {
-  flex: 1;
-  height: 1px;
-  background: rgba(79, 102, 156, 0.3);
-}
-
-.approach-visual-bottom strong {
-  color: var(--color-primary);
-  font-size: 10px;
+  font-size: 8px;
+  font-weight: 700;
   direction: ltr;
 }
+
+.approach-step-progress {
+  flex: 1;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--color-border);
+}
+
+.approach-step-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-primary);
+}
+
+/* Footer */
 
 .approach-footer {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  padding-top: 16px;
+  gap: 16px;
+  padding-top: 14px;
   border-top: 1px solid var(--color-border);
-}
-
-.approach-footer > div {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.approach-footer-mark {
-  flex: 0 0 8px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--color-sage);
-}
-
-.approach-footer p {
-  margin: 0;
-  color: var(--color-ink-soft);
-  font-size: 12px;
-  line-height: 1.9;
-}
-
-.approach-footer > span {
   color: var(--color-muted);
-  font-size: 8px;
+  font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.1em;
   direction: ltr;
 }
 
 /* Tablet */
-@media (max-width: 900px) {
-  .approach-header {
-    grid-template-columns: 1fr;
-    gap: 14px;
-  }
 
-  .approach-intro {
-    max-width: 600px;
-  }
-
-  .approach-flow {
+@media (max-width: 1000px) {
+  .approach-steps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .approach-step {
-    min-height: 220px;
-  }
-
-  .approach-connector {
-    display: none;
+    min-height: 205px;
   }
 }
 
 /* Mobile */
+
 @media (max-width: 600px) {
   .approach-slide {
     gap: 22px;
-    padding-bottom: 24px;
+    padding-bottom: 20px;
+  }
+
+  .approach-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
   }
 
   .approach-title {
     margin-top: 14px;
-    font-size: clamp(29px, 8vw, 38px);
+    font-size: clamp(28px, 7.5vw, 36px);
+    line-height: 1.7;
+  }
+
+  .approach-side-note {
+    max-width: 100%;
+    margin-bottom: 0;
   }
 
   .approach-intro {
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px;
+    border-radius: var(--radius-md);
+  }
+
+  .approach-intro-symbol {
+    flex-basis: 44px;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 27px;
+  }
+
+  .approach-intro-content p {
     font-size: 12px;
+    line-height: 2;
   }
 
-  .approach-visual {
-    padding: 16px;
-    border-radius: var(--radius-lg);
-  }
-
-  .approach-visual-top {
-    font-size: 7px;
-  }
-
-  .approach-flow {
+  .approach-steps {
     grid-template-columns: 1fr;
     gap: 10px;
-    padding: 16px 0;
   }
 
   .approach-step {
     min-height: 0;
-    padding: 17px;
+    padding: 18px;
+    border-radius: var(--radius-md);
+  }
+
+  .approach-step-number {
+    font-size: 23px;
   }
 
   .approach-step-body {
-    margin: 16px 0;
+    margin-top: 18px;
   }
 
   .approach-step-body h2 {
@@ -320,28 +297,13 @@
     font-size: 11px;
   }
 
-  .approach-step-output {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  .approach-visual-bottom {
-    flex-wrap: wrap;
-    font-size: 8px;
-  }
-
-  .approach-visual-bottom strong {
-    font-size: 8px;
+  .approach-step-bottom {
+    margin-top: 16px;
   }
 
   .approach-footer {
-    align-items: flex-start;
     flex-direction: column;
-    gap: 8px;
-  }
-
-  .approach-footer p {
-    font-size: 11px;
+    gap: 6px;
+    font-size: 8px;
   }
 }

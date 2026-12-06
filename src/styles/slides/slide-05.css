@@ -1,10 +1,10 @@
 .ewano-slide {
-  width: 100%;
-  min-height: 100%;
   display: flex;
   flex-direction: column;
-  gap: clamp(20px, 3vh, 34px);
-  padding-bottom: 30px;
+  gap: clamp(20px, 2.8vh, 32px);
+  width: 100%;
+  min-height: 100%;
+  padding-bottom: 26px;
 }
 
 .ewano-topline {
@@ -18,6 +18,7 @@
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.13em;
+  direction: ltr;
 }
 
 .ewano-heading {
@@ -31,7 +32,7 @@
   min-width: 0;
 }
 
-.ewano-heading h1 {
+.ewano-title {
   display: flex;
   align-items: baseline;
   flex-wrap: wrap;
@@ -87,43 +88,137 @@
   text-align: right;
 }
 
+/* Visual overview */
+
 .ewano-visual {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   width: 100%;
-  aspect-ratio: 16 / 8.2;
+  min-height: 300px;
+  aspect-ratio: 16 / 7.2;
   overflow: hidden;
+  padding: clamp(20px, 2.5vw, 34px);
   border-radius: var(--radius-xl);
-  background: #e8ebf2;
+  background:
+    radial-gradient(
+      circle at 75% 45%,
+      rgba(255, 255, 255, 0.17),
+      transparent 30%
+    ),
+    linear-gradient(120deg, #253858 0%, #405780 52%, #687da6 100%);
+  color: white;
 }
 
-.ewano-visual img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-.ewano-visual-overlay {
+.ewano-visual::before {
+  content: '';
   position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
+  inset: 0;
+  opacity: 0.13;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.2) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.ewano-visual-header,
+.ewano-visual-footer {
+  position: relative;
+  z-index: 1;
   display: flex;
   justify-content: space-between;
-  align-items: center;
   gap: 16px;
-  padding: 22px 26px;
-  color: #ffffff;
-  background: linear-gradient(
-    to top,
-    rgba(20, 26, 39, 0.66),
-    rgba(20, 26, 39, 0)
-  );
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  direction: ltr;
+}
+
+.ewano-visual-center {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 36px;
+  padding-block: 20px;
+}
+
+.ewano-visual-copy > span {
+  color: #cbd6e9;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  direction: ltr;
+}
+
+.ewano-visual-copy strong {
+  display: block;
+  margin-top: 12px;
+  font-size: clamp(28px, 3.2vw, 46px);
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+.ewano-visual-copy p {
+  margin: 8px 0 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.ewano-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.ewano-flow-node {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 0;
+  min-height: 112px;
+  padding: 14px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.09);
+  text-align: center;
+}
+
+.ewano-flow-node > span {
+  color: #cbd6e9;
   font-size: 10px;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  direction: ltr;
 }
+
+.ewano-flow-node strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ewano-flow-node small {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  direction: ltr;
+}
+
+.ewano-flow-connector {
+  flex: 0 0 14px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+/* Scope */
 
 .ewano-bottom {
   display: grid;
@@ -137,6 +232,7 @@
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.12em;
+  direction: ltr;
 }
 
 .ewano-bottom-intro p {
@@ -163,6 +259,7 @@
 }
 
 /* Tablet */
+
 @media (max-width: 900px) {
   .ewano-heading {
     grid-template-columns: 1fr;
@@ -187,6 +284,7 @@
 }
 
 /* Mobile */
+
 @media (max-width: 600px) {
   .ewano-slide {
     gap: 22px;
@@ -201,7 +299,7 @@
     gap: 18px;
   }
 
-  .ewano-heading h1 {
+  .ewano-title {
     gap: 12px;
     font-size: 46px;
   }
@@ -220,12 +318,43 @@
   }
 
   .ewano-visual {
-    aspect-ratio: 4 / 3;
+    min-height: 350px;
+    aspect-ratio: auto;
     border-radius: var(--radius-lg);
   }
 
-  .ewano-visual-overlay {
-    padding: 14px;
+  .ewano-visual-center {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .ewano-visual-copy strong {
+    font-size: 30px;
+  }
+
+  .ewano-flow {
+    gap: 5px;
+  }
+
+  .ewano-flow-node {
+    min-height: 100px;
+    padding: 10px 5px;
+  }
+
+  .ewano-flow-node strong {
+    font-size: 10px;
+  }
+
+  .ewano-flow-node small {
+    font-size: 7px;
+  }
+
+  .ewano-flow-connector {
+    flex-basis: 7px;
+  }
+
+  .ewano-visual-header,
+  .ewano-visual-footer {
     font-size: 8px;
   }
 

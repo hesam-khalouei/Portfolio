@@ -22,9 +22,21 @@
   --font-en: 'IRANYekanX', sans-serif;
 
   /* Layout */
-  --container-width: 1440px;
-  --page-padding: clamp(20px, 5vw, 88px);
+  --container-width: 1320px;
+
+  /*
+    فاصله‌ی هدر و فوتر در نمایشگرهای بزرگ
+    با عرض کانتینر هماهنگ می‌شود.
+  */
+  --page-padding: max(
+    clamp(20px, 4vw, 64px),
+    calc((100vw - var(--container-width)) / 2)
+  );
+
+  --content-gutter: clamp(20px, 4vw, 64px);
+
   --header-height: 76px;
+  --footer-height: 78px;
 
   /* Radius */
   --radius-sm: 8px;
@@ -38,4 +50,12 @@
   /* Motion */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --transition: 300ms var(--ease);
+}
+
+@media (max-width: 640px) {
+  :root {
+    --header-height: 64px;
+    --footer-height: 68px;
+    --content-gutter: 20px;
+  }
 }

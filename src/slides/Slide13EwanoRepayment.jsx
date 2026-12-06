@@ -1,94 +1,98 @@
-import React from 'react';
+const repaymentSteps = [
+  {
+    number: '01',
+    title: 'مشاهده وضعیت بازپرداخت',
+    description: 'دسترسی به اطلاعات مربوط به وضعیت بازپرداخت اعتبار.',
+  },
+  {
+    number: '02',
+    title: 'درک مبلغ و زمان پرداخت',
+    description: 'ارائه اطلاعات پرداخت به شکلی روشن و قابل پیگیری.',
+  },
+  {
+    number: '03',
+    title: 'اقدام برای تسویه',
+    description: 'ساده‌تر کردن مسیر دسترسی به فرایند پرداخت.',
+  },
+];
 
 export default function Slide13EwanoRepayment() {
-  const principles = [
-    {
-      number: '01',
-      title: 'شفافیت بدهی',
-      description: 'نمایش روشن مبلغ و وضعیت بدهی کاربر',
-    },
-    {
-      number: '02',
-      title: 'وضوح وضعیت',
-      description: 'قابل‌درک کردن وضعیت پرداخت و تسویه',
-    },
-    {
-      number: '03',
-      title: 'مسیر پرداخت',
-      description: 'دسترسی ساده‌تر به ادامه فرایند بازپرداخت',
-    },
-  ];
-
   return (
-    <section className="slide-13">
-      <header className="repayment-header">
-        <span className="repayment-eyebrow">EWANO / REPAYMENT EXPERIENCE</span>
-        <h1>
-          بازپرداخت اعتبار؛
-          <span> تجربه‌ای شفاف‌تر</span>
-        </h1>
-        <p>
-          بازطراحی تجربه بازپرداخت با تمرکز بر درک بهتر تعهدات مالی، وضعیت بدهی
-          و مسیر پرداخت.
-        </p>
-      </header>
+    <section className="ewano-repayment-slide">
+      <header className="ewano-repayment-header">
+        <div>
+          <div className="eyebrow">EWANO CASE STUDY · REPAYMENT EXPERIENCE</div>
 
-      <div className="repayment-main">
-        <div className="repayment-visual">
-          <div className="repayment-visual-top">
-            <span>REPAYMENT OVERVIEW</span>
-            <span className="repayment-status">PAYMENT FLOW</span>
-          </div>
+          <h1 className="ewano-repayment-title">
+            تجربه اعتبار،
+            <br />
+            <span>با بازپرداخت کامل می‌شود.</span>
+          </h1>
 
-          <div className="repayment-visual-content">
-            <span className="repayment-caption">
-              A CLEARER FINANCIAL JOURNEY
-            </span>
-            <h2>
-              از بدهی تا
-              <br />
-              تسویه
-            </h2>
-            <p>
-              کمک به کاربر برای فهمیدن اینکه چه مبلغی را، بابت چه تعهدی و در چه
-              وضعیتی باید پرداخت کند.
-            </p>
-          </div>
-
-          <div className="repayment-visual-bottom">
-            <span>EWANO CREDIT</span>
-            <span>↙</span>
-          </div>
-          <div className="repayment-decoration">₊</div>
+          <p className="ewano-repayment-intro">
+            بازطراحی تجربه بازپرداخت با هدف شفاف‌تر شدن اطلاعات و ساده‌تر شدن
+            مسیر پرداخت.
+          </p>
         </div>
 
-        <div className="repayment-principles">
-          <div className="repayment-list-title">
-            <span>DESIGN PRIORITIES</span>
-            <span>اولویت‌های طراحی</span>
+        <div className="ewano-repayment-index">
+          <strong>05</strong>
+          <span>REPAYMENT UX</span>
+        </div>
+      </header>
+
+      <div className="ewano-repayment-main">
+        <div className="ewano-repayment-visual">
+          <div className="ewano-repayment-visual-heading">
+            <span>PRODUCT EXPERIENCE</span>
+            <span>REPAYMENT FLOW</span>
           </div>
 
-          {principles.map((item) => (
-            <article className="repayment-item" key={item.number}>
-              <span className="repayment-item-number">{item.number}</span>
-              <div>
-                <h3>{item.title}</h3>
-                <p>{item.description}</p>
-              </div>
-              <span className="repayment-item-arrow">↗</span>
-            </article>
-          ))}
+          <div className="ewano-repayment-image">
+            <img
+              src="/images/ewano/repayment/repayment-overview.webp"
+              alt="نمای واقعی تجربه بازپرداخت اعتبار در اپلیکیشن اوانو"
+              loading="lazy"
+            />
+          </div>
 
-          <div className="repayment-outcome">
-            <span>DESIGN INTENT</span>
-            <strong>کاهش ابهام و بهبود تجربه بازپرداخت</strong>
+          <div className="ewano-repayment-image-caption">
+            نمایی از طراحی تجربه بازپرداخت
+          </div>
+        </div>
+
+        <div className="ewano-repayment-details">
+          <div className="ewano-repayment-section-heading">
+            <span>DESIGN FOCUS</span>
+            <h2>تمرکز روی سه بخش از تجربه</h2>
+          </div>
+
+          <div className="ewano-repayment-steps">
+            {repaymentSteps.map((step) => (
+              <article className="ewano-repayment-step" key={step.number}>
+                <span className="ewano-repayment-step-number">
+                  {step.number}
+                </span>
+
+                <div>
+                  <h3>{step.title}</h3>
+                  <p>{step.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="ewano-repayment-outcome">
+            <span>PRODUCT OUTCOME</span>
+            <strong>کاهش معوقات بازپرداخت</strong>
+            <p>بهبود تجربه بازپرداخت به کاهش تأخیر در پرداخت اقساط کمک کرد.</p>
           </div>
         </div>
       </div>
 
-      <footer className="repayment-footer">
-        <span>13 / EWANO CASE STUDY</span>
-        <span>REPAYMENT EXPERIENCE</span>
+      <footer className="ewano-repayment-footer">
+        <span>EWANO · CREDIT REPAYMENT</span>
+        <span>FROM CREDIT ACTIVATION TO REPAYMENT</span>
       </footer>
     </section>
   );

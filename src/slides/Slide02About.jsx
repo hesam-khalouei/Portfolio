@@ -13,10 +13,16 @@ export default function Slide02About() {
         </h1>
 
         <p className="about-description">
-          من امیرحسام خالویی هستم؛ طراح محصولی با بیش از ۸ سال تجربه در طراحی و
-          توسعه تجربه‌های دیجیتال. تمرکزم روی درک عمیق مسئله، تفکر محصول و تبدیل
-          نیازهای پیچیده کاربران و کسب‌وکار به راهکارهایی ساده، کاربردی و قابل
-          توسعه است.
+          من امیرحسام خالویی هستم؛ طراح محصول با بیش از ۸ سال تجربه در طراحی
+          محصولات دیجیتال. در این مسیر روی محصولاتی در حوزه‌های فین‌تک، لجستیک،
+          تجارت الکترونیک و خدمات دیجیتال کار کرده‌ام.
+        </p>
+
+        <p className="about-description">
+          تمرکز من فقط طراحی رابط نیست؛ تلاش می‌کنم مسئله را از نگاه کاربر،
+          کسب‌وکار و تیم فنی ببینم و از دل این سه نگاه، تجربه‌ای روشن و قابل
+          استفاده بسازم. در سال‌های اخیر، توسعه سیستم‌های طراحی و هدایت تیم
+          طراحی هم بخشی از مسیر حرفه‌ای من بوده است.
         </p>
 
         <div className="about-specialties">
@@ -28,34 +34,35 @@ export default function Slide02About() {
       </div>
 
       <div className="about-side">
-        <div className="about-image-wrap">
-          <img
-            src="/images/about/product-experience.webp"
-            alt="نمونه‌ای از تجربه طراحی محصول دیجیتال"
-            width="900"
-            height="1100"
-            loading="lazy"
-          />
+        <div className="about-image-wrap about-visual-panel">
+          <span className="about-visual-index">8+</span>
+          <span className="about-visual-label">YEARS OF EXPERIENCE</span>
 
-          <div className="about-image-label">
-            <span>DESIGN APPROACH</span>
+          <div className="about-visual-statement">
+            <span>THINK</span>
+            <span>DESIGN</span>
+            <span>BUILD</span>
+          </div>
+
+          <div className="about-visual-caption">
+            <span>PRODUCT DESIGN</span>
             <strong>From complexity to clarity.</strong>
           </div>
         </div>
 
         <div className="about-facts">
           <div className="about-fact">
-            <strong>08+</strong>
+            <strong>8+</strong>
             <span>سال تجربه حرفه‌ای</span>
           </div>
 
           <div className="about-fact">
-            <strong>04</strong>
-            <span>حوزه تخصصی</span>
+            <strong>4</strong>
+            <span>حوزه کاری</span>
           </div>
 
           <div className="about-fact">
-            <strong>01</strong>
+            <strong>1</strong>
             <span>نگاه محصول‌محور</span>
           </div>
         </div>

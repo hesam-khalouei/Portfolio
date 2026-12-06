@@ -4,36 +4,34 @@ const expertiseAreas = [
     title: 'تفکر محصول',
     english: 'PRODUCT THINKING',
     description:
-      'درک مسئله، شناخت نیازهای کاربر و کسب‌وکار و تبدیل آن‌ها به راهکارهای معنادار.',
+      'درک مسئله و شناخت نیازهای کاربر و کسب‌وکار؛ تبدیل مسئله‌ها به راهکارهایی که هم برای کاربر معنا دارند و هم برای محصول ارزش ایجاد می‌کنند.',
     skills: ['Problem Solving', 'Product Strategy', 'Business Alignment'],
-    size: 'large',
+    featured: true,
   },
   {
     number: '02',
     title: 'طراحی تجربه کاربری',
     english: 'UX DESIGN',
     description:
-      'ساخت تجربه‌هایی روشن و قابل فهم برای جریان‌های پیچیده و سناریوهای متنوع کاربری.',
+      'ساده‌سازی مسیرهای پیچیده و طراحی جریان‌هایی که کاربر را با کمترین ابهام به هدف می‌رسانند.',
     skills: ['User Flows', 'Information Architecture', 'UX Design'],
-    size: 'normal',
   },
   {
     number: '03',
     title: 'طراحی رابط و تعامل',
     english: 'UI & INTERACTION',
     description:
-      'طراحی رابط‌های دقیق و منسجم با تمرکز بر رفتار اجزا و جزئیات تعامل.',
+      'ساخت رابط‌های منسجم و قابل استفاده با توجه به جزئیات بصری، رفتار اجزا و کیفیت تعامل.',
     skills: ['Interaction Design', 'Visual Design', 'Prototyping'],
-    size: 'normal',
   },
   {
     number: '04',
     title: 'سیستم طراحی',
     english: 'DESIGN SYSTEMS',
     description:
-      'ایجاد و توسعه زبان طراحی مشترک برای افزایش یکپارچگی و سرعت توسعه محصول.',
+      'ایجاد و توسعه زبان طراحی مشترک، کتابخانه اجزا و مستندات برای حفظ یکپارچگی تجربه محصول.',
     skills: ['Design Tokens', 'Component Libraries', 'Documentation'],
-    size: 'large',
+    featured: true,
   },
 ];
 
@@ -52,26 +50,33 @@ export default function Slide04Expertise() {
   return (
     <section className="expertise-slide">
       <header className="expertise-header">
-        <div>
+        <div className="expertise-heading">
           <div className="eyebrow">EXPERTISE · WHAT I DO</div>
 
           <h1 className="expertise-title">
-            مهارت‌هایی برای
-            <span> ساخت محصول بهتر</span>
+            از شناخت مسئله
+            <br />
+            تا <span>ساخت تجربه</span>
           </h1>
         </div>
 
-        <p className="expertise-intro">
-          از شناخت مسئله تا طراحی راهکار؛ توانمندی‌هایم را در چهار حوزه اصلی به
-          کار می‌گیرم.
-        </p>
+        <div className="expertise-intro">
+          <span className="expertise-intro-index">MY APPROACH</span>
+          <p>
+            طراحی محصول برای من ترکیبی از تفکر، تجربه و اجراست؛ از فهمیدن مسئله
+            تا ساخت راهکاری که بتوان آن را توسعه داد.
+          </p>
+        </div>
       </header>
 
       <div className="expertise-grid">
         {expertiseAreas.map((area) => (
           <article
-            className={`expertise-item expertise-item--${area.size}`}
-            key={area.number}>
+            className={`expertise-item ${
+              area.featured ? 'expertise-item--featured' : ''
+            }`}
+            key={area.number}
+          >
             <div className="expertise-item-top">
               <span className="expertise-number">{area.number}</span>
               <span className="expertise-english">{area.english}</span>
@@ -87,14 +92,16 @@ export default function Slide04Expertise() {
                 <span key={skill}>{skill}</span>
               ))}
             </div>
+
+            <span className="expertise-watermark">{area.number}</span>
           </article>
         ))}
       </div>
 
       <footer className="expertise-footer">
         <div className="expertise-tools-heading">
-          <span>TOOLS I WORK WITH</span>
-          <span>ابزارهای کاری</span>
+          <span>TOOLS & WORKFLOW</span>
+          <strong>ابزارهای کاری</strong>
         </div>
 
         <div className="expertise-tools">

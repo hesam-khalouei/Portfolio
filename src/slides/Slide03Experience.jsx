@@ -9,13 +9,13 @@ const experiences = [
   {
     period: 'مهر ۱۴۰۳ — فروردین ۱۴۰۴',
     company: 'Postex',
-    role: 'Senior Product Designer',
+    role: 'Team Lead Design',
     description: 'طراحی تجربه محصولات لجستیک و بهبود فرایندهای عملیاتی',
   },
   {
-    period: 'فروردین ۱۴۰۲ — مرداد ۱۴۰۳',
+    period: 'فروردین ۱۴۰۲ — شهریور ۱۴۰۳',
     company: 'Vardast',
-    role: 'Product Design Lead',
+    role: 'Design Manager',
     description: 'هدایت طراحی محصول و توسعه تجربه فروشندگان',
   },
   {
@@ -45,19 +45,19 @@ export default function Slide03Experience() {
         <div className="eyebrow">EXPERIENCE · PROFESSIONAL JOURNEY</div>
 
         <h1 className="experience-title">
-          مسیری از
+          مسیر حرفه‌ای
           <br />
-          <span>طراحی تا تفکر محصول</span>
+          <span>از طراحی تا رهبری</span>
         </h1>
 
         <p className="experience-description">
-          در طول این سال‌ها، در تیم‌ها و کسب‌وکارهای مختلفی فعالیت کرده‌ام؛ از
-          طراحی رابط کاربری تا مشارکت در تصمیم‌های محصول و هدایت فرایندهای
-          طراحی.
+          بیش از هشت سال فعالیت در طراحی محصولات دیجیتال؛ از طراحی رابط و تجربه
+          کاربری تا مدیریت تیم طراحی، توسعه سیستم‌های طراحی و مشارکت در
+          تصمیم‌های محصول.
         </p>
 
         <div className="experience-summary">
-          <strong>۰۸+</strong>
+          <strong>۸+</strong>
           <div>
             <span>سال تجربه حرفه‌ای</span>
             <small>از ۱۳۹۶ تا امروز</small>
@@ -67,8 +67,8 @@ export default function Slide03Experience() {
         <div className="experience-note">
           <span className="experience-note-line" />
           <p>
-            هر تجربه، فرصتی برای عمیق‌تر دیدن مسئله و ساختن راهکارهای بهتر بوده
-            است.
+            در هر مرحله، دامنه مسئولیت‌ها گسترده‌تر شده؛ از طراحی جزئیات تجربه
+            تا نگاه کلان به محصول و تیم.
           </p>
         </div>
       </div>
@@ -83,7 +83,8 @@ export default function Slide03Experience() {
           {experiences.map((item, index) => (
             <article
               className={`timeline-item ${item.current ? 'is-current' : ''}`}
-              key={item.company}>
+              key={item.company}
+            >
               <div className="timeline-marker">
                 <span />
               </div>
@@ -93,7 +94,7 @@ export default function Slide03Experience() {
                   <span className="timeline-period">{item.period}</span>
 
                   {item.current && (
-                    <span className="timeline-current">CURRENT</span>
+                    <span className="timeline-current">CURRENT POSITION</span>
                   )}
                 </div>
 
@@ -116,8 +117,8 @@ export default function Slide03Experience() {
       </div>
 
       <div className="experience-footer">
-        <span>CONTINUOUS LEARNING</span>
-        <span>PRODUCT · EXPERIENCE · IMPACT</span>
+        <span>PROFESSIONAL JOURNEY</span>
+        <span>PRODUCT · EXPERIENCE · LEADERSHIP</span>
       </div>
     </section>
   );

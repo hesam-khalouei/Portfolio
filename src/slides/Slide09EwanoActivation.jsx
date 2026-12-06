@@ -1,124 +1,100 @@
-import React from 'react';
-
-const steps = [
+const activationSteps = [
   {
     number: '01',
-    title: 'شروع فعال‌سازی',
-    description: 'ورود کاربر به فرایند دریافت و فعال‌سازی اعتبار',
-    tag: 'ENTRY POINT',
+    title: 'آشنایی با اعتبار',
+    description: 'نمایش اطلاعات اولیه و معرفی امکان دریافت اعتبار.',
+    image: '/images/ewano/activation/step-01-intro.webp',
+    alt: 'صفحه معرفی اعتبار در اپلیکیشن اوانو',
   },
   {
     number: '02',
-    title: 'تکمیل اطلاعات',
-    description: 'ارائه اطلاعات و انجام مراحل موردنیاز محصول',
-    tag: 'INFORMATION',
+    title: 'بررسی شرایط',
+    description: 'مشاهده اطلاعات و شرایط مرتبط با دریافت اعتبار.',
+    image: '/images/ewano/activation/step-02-conditions.webp',
+    alt: 'صفحه شرایط دریافت اعتبار در اوانو',
   },
   {
     number: '03',
-    title: 'بررسی و تأیید',
-    description: 'عبور از مراحل بررسی و تأیید درخواست',
-    tag: 'VERIFICATION',
+    title: 'فعال‌سازی اعتبار',
+    description: 'نمایش بخشی از تجربه مربوط به فعال‌سازی اعتبار.',
+    image: '/images/ewano/activation/step-03-activation.webp',
+    alt: 'صفحه فعال‌سازی اعتبار در اوانو',
   },
   {
     number: '04',
-    title: 'اعتبار فعال',
-    description: 'نمایش وضعیت اعتبار و آماده‌سازی برای استفاده',
-    tag: 'ACTIVATION',
+    title: 'دسترسی به اعتبار',
+    description: 'نمایش وضعیت اعتبار پس از طی فرایند فعال‌سازی.',
+    image: '/images/ewano/activation/step-04-result.webp',
+    alt: 'صفحه وضعیت اعتبار فعال‌شده در اوانو',
   },
 ];
 
 export default function Slide09EwanoActivation() {
   return (
-    <section className="slide-09">
+    <section className="activation-slide">
       <header className="activation-header">
         <div>
-          <span className="activation-eyebrow">EWANO / PRODUCT EXPERIENCE</span>
+          <div className="eyebrow">EWANO CASE STUDY · CREDIT ACTIVATION</div>
 
-          <h1>
-            مسیر فعال‌سازی؛
-            <span> از درخواست تا استفاده</span>
+          <h1 className="activation-title">
+            مسیر فعال‌سازی اعتبار
+            <br />
+            <span>از شروع تا دسترسی</span>
           </h1>
 
-          <p>
-            طراحی تجربه‌ای شفاف برای هدایت کاربر در مسیر فعال‌سازی اعتبار و درک
-            وضعیت درخواست در هر مرحله.
+          <p className="activation-intro">
+            نمایش مرحله‌به‌مرحله تجربه فعال‌سازی اعتبار در محصول اوانو.
           </p>
         </div>
 
-        <div className="activation-side-note" dir="ltr">
+        <div className="activation-index">
+          <strong>01</strong>
           <span>USER JOURNEY</span>
-          <strong>01 — 04</strong>
-          <span>CREDIT ACTIVATION</span>
         </div>
       </header>
 
-      <div className="activation-journey">
-        <div className="journey-topline">
-          <span>THE ACTIVATION FLOW</span>
-          <span>مسیر تجربه کاربر</span>
-        </div>
-
-        <div className="journey-steps">
-          {steps.map((step, index) => (
-            <React.Fragment key={step.number}>
-              <article
-                className={`journey-step ${index === 3 ? 'journey-step-final' : ''}`}>
-                <div className="journey-step-top">
-                  <span className="journey-number">{step.number}</span>
-                  <span className="journey-tag" dir="ltr">
-                    {step.tag}
-                  </span>
-                </div>
-
-                <div className="journey-step-body">
-                  <span className="journey-marker">
-                    {index === 3 ? '✓' : '0' + (index + 1)}
-                  </span>
-                  <h2>{step.title}</h2>
-                  <p>{step.description}</p>
-                </div>
-
-                <div className="journey-step-bottom">
-                  <span>{index === 3 ? 'END POINT' : 'NEXT STEP'}</span>
-                  <span className="journey-step-line" />
-                </div>
-              </article>
-
-              {index !== steps.length - 1 && (
-                <div className="journey-connector" aria-hidden="true">
-                  <span>←</span>
-                </div>
-              )}
-            </React.Fragment>
-          ))}
-        </div>
+      <div className="activation-flow-heading">
+        <span>ACTIVATION JOURNEY</span>
+        <span>ILLUSTRATIVE FLOW</span>
       </div>
 
-      <div className="activation-principles">
-        <div className="principle-heading">
-          <span>DESIGN FOCUS</span>
-          <strong>تمرکز طراحی</strong>
-        </div>
+      <div className="activation-flow">
+        {activationSteps.map((step, index) => (
+          <article className="activation-step" key={step.number}>
+            <div className="activation-step-top">
+              <span className="activation-step-number">{step.number}</span>
 
-        <div className="principle">
-          <span>۰۱</span>
-          <p>شفافیت در مراحل و الزامات</p>
-        </div>
+              {index !== activationSteps.length - 1 && (
+                <span className="activation-step-connector">
+                  <span />
+                  <span>←</span>
+                </span>
+              )}
+            </div>
 
-        <div className="principle">
-          <span>۰۲</span>
-          <p>نمایش قابل‌فهم وضعیت درخواست</p>
-        </div>
+            <div className="activation-step-image">
+              <img src={step.image} alt={step.alt} loading="lazy" />
+            </div>
 
-        <div className="principle">
-          <span>۰۳</span>
-          <p>کاهش ابهام در ادامه مسیر</p>
-        </div>
+            <div className="activation-step-copy">
+              <h2>{step.title}</h2>
+              <p>{step.description}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <div className="activation-note">
+        <span className="activation-note-icon">i</span>
+        <p>
+          این چیدمان، نمای شماتیک مسیر است. ترتیب و محتوای مراحل باید با
+          اسکرین‌شات‌ها و فرایند واقعی محصول نهایی تطبیق داده شود.
+        </p>
       </div>
 
       <footer className="activation-footer">
-        <span>EWANO CREDIT EXPERIENCE</span>
-        <span>ACTIVATION JOURNEY / 2026</span>
+        <span>EWANO · CREDIT ACTIVATION</span>
+        <span>USER JOURNEY / 01</span>
       </footer>
     </section>
   );

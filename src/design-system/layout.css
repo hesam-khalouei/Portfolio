@@ -1,16 +1,24 @@
+@import '../styles/slides/slide-27.css';
+
 * {
   box-sizing: border-box;
 }
 
 html {
+  width: 100%;
+  height: 100%;
   scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
+  width: 100%;
+  height: 100%;
   min-width: 320px;
+  margin: 0;
+  overflow: hidden;
   background: var(--color-canvas);
   direction: rtl;
+  font-family: var(--font-fa);
 }
 
 button {
@@ -33,35 +41,179 @@ img {
   max-width: 100%;
 }
 
+/* =================================
+   MAIN APPLICATION
+================================= */
+
+#root {
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
 .portfolio-app {
-  min-height: 100svh;
   display: flex;
   flex-direction: column;
+
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+
+  overflow: hidden;
 }
+
+/* =================================
+   HEADER
+================================= */
+
+.site-header {
+  position: relative;
+  z-index: 20;
+
+  flex: 0 0 var(--header-height);
+  min-height: var(--header-height);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+}
+
+/* =================================
+   SLIDE SCROLL AREA
+================================= */
+
+.slide-stage {
+  position: relative;
+
+  flex: 1 1 0;
+  min-height: 0;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+
+  width: 100%;
+
+  padding-block: clamp(28px, 3vw, 48px);
+
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+/*
+  این کانتینر عرض تمام اسلایدها را کنترل می‌کند.
+  در نمایشگرهای بزرگ بیش از 1320 پیکسل نمی‌شود.
+*/
+.slide-content {
+  flex: 0 0 auto;
+
+  width: 100%;
+  max-width: var(--container-width);
+
+  min-height: 100%;
+
+  margin-inline: auto;
+  padding-inline: var(--content-gutter);
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.site-footer {
+  position: relative;
+  z-index: 20;
+
+  flex: 0 0 auto;
+
+  width: 100%;
+  min-height: var(--footer-height);
+}
+
+/* =================================
+   SHARED CONTAINER
+================================= */
 
 .page-container {
   width: min(100%, var(--container-width));
   margin-inline: auto;
-  padding-inline: var(--page-padding);
+  padding-inline: var(--content-gutter);
 }
 
-.slide-stage {
-  width: 100%;
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 32px var(--page-padding);
+/* =================================
+   SCROLLBAR
+================================= */
+
+.slide-stage::-webkit-scrollbar {
+  width: 6px;
 }
 
-.slide-content {
-  width: min(100%, 1280px);
-  margin-inline: auto;
+.slide-stage::-webkit-scrollbar-track {
+  background: transparent;
 }
+
+.slide-stage::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: var(--color-border);
+}
+
+.slide-stage::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted);
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 900px) {
+  .slide-stage {
+    padding-block: 28px 40px;
+  }
+
+  .slide-content {
+    min-height: 100%;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
 
 @media (max-width: 640px) {
   .slide-stage {
-    align-items: flex-start;
-    padding-block: 28px 40px;
+    padding-block: 24px 36px;
+    scrollbar-width: none;
+  }
+
+  .slide-stage::-webkit-scrollbar {
+    display: none;
+  }
+
+  .slide-content {
+    padding-inline: 20px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 380px) {
+  .slide-stage {
+    padding-block: 20px 30px;
+  }
+
+  .slide-content {
+    padding-inline: 16px;
   }
 }

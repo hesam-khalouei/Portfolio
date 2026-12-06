@@ -20,8 +20,9 @@ export default function App() {
 
   useEffect(() => {
     const handleKeyDown = (event) => {
-      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target?.tagName))
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(event.target?.tagName)) {
         return;
+      }
 
       if (event.key === 'ArrowLeft' || event.key === 'PageDown') {
         event.preventDefault();
@@ -45,9 +46,13 @@ export default function App() {
     <main className="portfolio-app">
       <Header />
 
-      <div className="slide-stage" key={activeIndex}>
+      <section
+        className="slide-stage"
+        key={activeIndex}
+        aria-label={`اسلاید ${activeIndex + 1} از ${total}`}
+      >
         <div className="slide-content">{ActiveSlide && <ActiveSlide />}</div>
-      </div>
+      </section>
 
       <Footer
         current={activeIndex + 1}

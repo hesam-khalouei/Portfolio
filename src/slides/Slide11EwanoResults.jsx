@@ -1,80 +1,108 @@
-import React from 'react';
+const results = [
+  {
+    value: '۲۷٪',
+    title: 'رشد تخصیص اعتبار',
+    description: 'پس از کوتاه‌تر شدن فرایند فعال‌سازی اعتبار ۶ قسطه.',
+    type: 'GROWTH',
+    featured: true,
+  },
+  {
+    value: '۸ همت',
+    title: 'اعتبار تخصیص‌یافته',
+    description: 'میزان اعتبار تخصیص‌یافته در محصول اعتبار ۶ قسطه.',
+    type: 'ALLOCATED CREDIT',
+  },
+  {
+    value: '۳ همت',
+    title: 'اعتبار مصرف‌شده',
+    description: 'میزان اعتبار استفاده‌شده توسط کاربران در همین محصول.',
+    type: 'USED CREDIT',
+  },
+];
 
 export default function Slide11EwanoResults() {
   return (
-    <section className="slide-11">
-      <header className="results-header">
+    <section className="ewano-results-slide">
+      <header className="ewano-results-header">
         <div>
-          <span className="results-eyebrow">EWANO / PRODUCT IMPACT</span>
-          <h1>
-            طراحی در مقیاس واقعی؛
-            <span> فراتر از رابط کاربری</span>
+          <div className="eyebrow">EWANO CASE STUDY · OUTCOMES</div>
+
+          <h1 className="ewano-results-title">
+            طراحی در نهایت باید
+            <br />
+            <span>اثر قابل اندازه‌گیری داشته باشد.</span>
           </h1>
-          <p>
-            اعتبار ۶ قسطه در مقیاس گسترده‌ای در اختیار کاربران قرار گرفت و بخشی
-            از این ظرفیت توسط آن‌ها مورد استفاده قرار گرفت.
+
+          <p className="ewano-results-intro">
+            بخشی از نتایج حاصل از بهبود تجربه اعتبار ۶ قسطه اوانو.
           </p>
         </div>
 
-        <span className="results-period" dir="ltr">
-          CREDIT / 06
-        </span>
+        <div className="ewano-results-index">
+          <strong>03</strong>
+          <span>MEASURABLE IMPACT</span>
+        </div>
       </header>
 
-      <main className="results-main">
-        <div className="results-primary">
-          <div className="result-block allocated">
-            <span className="result-label">CREDIT ALLOCATED</span>
-            <div className="result-number" dir="rtl">
-              <strong>۸</strong>
-              <span>همت</span>
-            </div>
-            <h2>اعتبار تخصیص‌یافته</h2>
-            <p>ظرفیت اعتباری اختصاص‌یافته به کاربران</p>
-          </div>
+      <div className="ewano-results-main">
+        <div className="ewano-results-metrics">
+          {results.map((result) => (
+            <article
+              className={`ewano-result-metric ${
+                result.featured ? 'ewano-result-featured' : ''
+              }`}
+              key={result.type}
+            >
+              <div className="ewano-result-top">
+                <span>{result.type}</span>
+                <span className="ewano-result-dot" />
+              </div>
 
-          <div className="result-connector">
-            <span>از این میزان</span>
-            <div />
-            <span>CONSUMPTION</span>
-          </div>
+              <div className="ewano-result-value">{result.value}</div>
 
-          <div className="result-block consumed">
-            <span className="result-label">CREDIT CONSUMED</span>
-            <div className="result-number" dir="rtl">
-              <strong>۳</strong>
-              <span>همت</span>
-            </div>
-            <h2>اعتبار مصرف‌شده</h2>
-            <p>میزان اعتباری که کاربران استفاده کردند</p>
-          </div>
+              <h2>{result.title}</h2>
+              <p>{result.description}</p>
+
+              <div className="ewano-result-bottom">
+                <span>EWANO · 6 INSTALLMENTS</span>
+                <span>↙</span>
+              </div>
+            </article>
+          ))}
         </div>
 
-        <div className="results-bottom">
-          <div className="consumption-ratio">
-            <div className="ratio-heading">
-              <span>نسبت مصرف به تخصیص</span>
-              <strong dir="ltr">37.5%</strong>
-            </div>
-            <div className="ratio-track" dir="ltr">
-              <span />
-            </div>
-            <p>۳ همت از مجموع ۸ همت اعتبار تخصیص‌یافته</p>
+        <div className="ewano-results-visual">
+          <div className="ewano-results-visual-heading">
+            <span>PRODUCT EXPERIENCE</span>
+            <span>REAL INTERFACE</span>
           </div>
 
-          <div className="results-note">
-            <span className="note-mark">↗</span>
-            <p>
-              طراحی تجربه اعتباری، در کنار ارزش محصول، باید مسیر استفاده از
-              اعتبار را نیز برای کاربر روشن و قابل‌فهم کند.
-            </p>
+          <div className="ewano-results-image">
+            <img
+              src="/images/ewano/results/credit-results.webp"
+              alt="تصویر واقعی از تجربه اعتبار ۶ قسطه اوانو"
+              loading="lazy"
+            />
+          </div>
+
+          <div className="ewano-results-image-caption">
+            <span>6-INSTALLMENT CREDIT</span>
+            <span>PRODUCT SCREEN</span>
           </div>
         </div>
-      </main>
+      </div>
 
-      <footer className="results-footer">
-        <span>MEASURABLE PRODUCT VALUE</span>
-        <span>EWANO / SIX-INSTALLMENT CREDIT</span>
+      <div className="ewano-results-footnote">
+        <span className="ewano-results-footnote-mark">i</span>
+        <p>
+          آمار تخصیص و مصرف اعتبار مربوط به محصول اعتبار ۶ قسطه است. رشد ۲۷
+          درصدی نیز به بهبود فرایند فعال‌سازی همین محصول مربوط می‌شود.
+        </p>
+      </div>
+
+      <footer className="ewano-results-footer">
+        <span>EWANO · PRODUCT DESIGN IMPACT</span>
+        <span>FROM DESIGN IMPROVEMENTS TO BUSINESS RESULTS</span>
       </footer>
     </section>
   );

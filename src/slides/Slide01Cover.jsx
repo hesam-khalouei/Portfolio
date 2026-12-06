@@ -4,58 +4,75 @@ export default function Slide01Cover() {
       <div className="cover-copy">
         <div className="eyebrow">PORTFOLIO · 2026</div>
 
-        <h1 className="cover-title">
-          امیرحسام
-          <br />
-          <span>خالویی</span>
-        </h1>
+        <div className="cover-content">
+          <span className="cover-eyebrow">SENIOR PRODUCT DESIGNER</span>
 
-        <div className="cover-divider" />
+          <h1 className="cover-title">
+            طراحی محصول
+            <br />
+            <span>با نگاه سیستمی</span>
+          </h1>
 
-        <h2 className="cover-position">Senior Product Designer</h2>
-
-        <p className="cover-description">
-          طراحی تجربه‌های دیجیتال برای حل مسائل پیچیده، خلق محصولات معنادار و
-          ایجاد ارزش برای کاربران و کسب‌وکار.
-        </p>
+          <p className="cover-description">
+            امیرحسام خالویی هستم؛ با بیش از ۸ سال تجربه در طراحی محصولات
+            دیجیتال. از حل مسئله و شکل‌دادن به تجربه‌های کاربری تا توسعه
+            سیستم‌های طراحی و هدایت تیم‌های طراحی.
+          </p>
+        </div>
 
         <div className="cover-meta">
-          <span>۸+ سال تجربه طراحی</span>
+          <span>۸+ سال تجربه</span>
           <span className="meta-separator" />
           <span>FinTech · SaaS · E-commerce</span>
         </div>
 
         <div className="cover-scroll">
           <span className="scroll-line" />
-          <span>برای مشاهده پروژه‌ها ادامه دهید</span>
+          <span>برای مشاهده مسیر حرفه‌ای و پروژه‌ها ادامه دهید</span>
         </div>
       </div>
 
       <div className="cover-visual">
         <div className="visual-topline">
           <span>SELECTED WORK</span>
-          <span>01 — 26</span>
+          <span>01 — 27</span>
         </div>
 
-        <div className="cover-image-frame">
-          {/* تصویر واقعی محصول را در این مسیر قرار بده */}
-          <img
-            src="/images/cover/ewano-cover.webp"
-            alt="نمایی از رابط کاربری محصول اعتبار اوانو"
-            width="1440"
-            height="1100"
-            fetchPriority="high"
-          />
-
-          <div className="image-caption">
-            <span>01 / PRODUCT EXPERIENCE</span>
-            <strong>Ewano · Credit Platform</strong>
+        <div className="cover-artwork">
+          <div className="artwork-top">
+            <span className="artwork-mark">H.K</span>
+            <span className="artwork-caption">PRODUCT DESIGN PORTFOLIO</span>
           </div>
+
+          <div className="artwork-center">
+            <span className="artwork-overline">THINK BEYOND THE INTERFACE</span>
+
+            <div className="artwork-word">
+              <span>PRODUCT</span>
+              <span>DESIGN</span>
+            </div>
+
+            <div className="artwork-orbit orbit-one" />
+            <div className="artwork-orbit orbit-two" />
+            <div className="artwork-orbit orbit-three" />
+
+            <div className="artwork-core">H</div>
+          </div>
+
+          <div className="artwork-bottom">
+            <span>STRATEGY</span>
+            <span className="artwork-bottom-line" />
+            <span>EXPERIENCE</span>
+            <span className="artwork-bottom-line" />
+            <span>SYSTEM</span>
+          </div>
+
+          <span className="artwork-index">2026</span>
         </div>
 
-        <div className="visual-index" aria-hidden="true">
-          <span>DESIGN</span>
+        <div className="visual-index">
           <span>THINK</span>
+          <span>DESIGN</span>
           <span>BUILD</span>
         </div>
       </div>
