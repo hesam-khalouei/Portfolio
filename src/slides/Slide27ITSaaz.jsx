@@ -41,7 +41,7 @@ export default function Slide27ITSaazPishkhan() {
         <div className="itsaaz-pishkhan-visual">
           <div className="itsaaz-pishkhan-dashboard">
             <img
-              src="/public/images/itsaaz/dashboard.png"
+              src="/images/itsaaz/dashboard.png"
               alt="نمای واقعی پنل دفاتر پیشخوان"
               loading="lazy"
             />

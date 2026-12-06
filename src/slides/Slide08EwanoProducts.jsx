@@ -4,7 +4,7 @@ const products = [
     title: 'اعتبار پرستیژ',
     description:
       'یکی از محصولات اعتباری اوانو با مسیر و شرایط استفاده مختص خود.',
-    image: '/public/images/ewano/prestige.png',
+    image: '/images/ewano/prestige.png',
     imageAlt: 'تصویر رابط کاربری اعتبار پرستیژ اوانو',
     category: 'PRESTIGE CREDIT',
   },
@@ -12,7 +12,7 @@ const products = [
     number: '02',
     title: 'اعتبار ۶ قسطه',
     description: 'دریافت اعتبار و بازپرداخت آن در قالب اقساط مشخص.',
-    image: '/public/images/ewano/6pay.png',
+    image: '/images/ewano/6pay.png',
     imageAlt: 'تصویر رابط کاربری اعتبار شش قسطه اوانو',
     category: 'INSTALLMENT CREDIT',
   },
