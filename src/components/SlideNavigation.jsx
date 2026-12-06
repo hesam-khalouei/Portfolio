@@ -15,22 +15,23 @@ export default function SlideNavigation({
       <div className="navigation-actions">
         <button
           className="icon-button"
-          onClick={onPrevious}
-          disabled={current <= 1}
-          aria-label="اسلاید قبلی"
-          title="اسلاید قبلی"
-          type="button">
-          →
-        </button>
-
-        <button
-          className="icon-button"
           onClick={onNext}
           disabled={current >= total}
           aria-label="اسلاید بعدی"
           title="اسلاید بعدی"
-          type="button">
+          type="button"
+        >
           ←
+        </button>
+        <button
+          className="icon-button"
+          onClick={onPrevious}
+          disabled={current <= 1}
+          aria-label="اسلاید قبلی"
+          title="اسلاید قبلی"
+          type="button"
+        >
+          →
         </button>
       </div>
     </div>
