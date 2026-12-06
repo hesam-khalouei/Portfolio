@@ -49,7 +49,7 @@ export default function Slide27ITSaazPishkhan() {
 
           <div className="itsaaz-pishkhan-secondary">
             <img
-              src="/public/images/itsaaz/khodro.png"
+              src="/images/itsaaz/khodro.png"
               alt="نمای یکی از صفحات سامانه دفاتر پیشخوان"
               loading="lazy"
             />
