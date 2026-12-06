@@ -1,93 +1,101 @@
-import '../styles/slides/slide-27.css';
+const pishkhanFacts = [
+  {
+    number: '01',
+    title: 'طراحی پنل دفاتر پیشخوان',
+    description: 'طراحی تجربه کار با سامانه برای دفاتر ارائه‌دهنده خدمات',
+  },
+  {
+    number: '02',
+    title: 'پوشش گسترده',
+    description:
+      'استفاده از سامانه در حدود ۱۳ هزار دفتر پیشخوان در مقطعی از فعالیت آن',
+  },
+];
 
-export default function Slide27ITSaaz() {
-  const offices = Array.from({ length: 6 }, (_, index) => index + 1);
-
+export default function Slide27ITSaazPishkhan() {
   return (
-    <section className="slide-27-itsaaz" dir="rtl">
-      <div className="i27-container">
-        <header className="i27-header">
-          <div className="i27-eyebrow">
-            <span className="i27-eyebrow-dot" />
-            IT SAAZ / SERVICE NETWORK
-          </div>
+    <section className="itsaaz-pishkhan-slide">
+      <header className="itsaaz-pishkhan-header">
+        <div>
+          <div className="eyebrow">IT SAAZ CASE STUDY · SERVICE NETWORK</div>
 
-          <h1>
-            پنل یکپارچه
+          <h1 className="itsaaz-pishkhan-title">
+            طراحی برای یک شبکه گسترده
             <br />
-            <span>مدیریت دفاتر پیشخوان</span>
+            <span>از دفاتر پیشخوان</span>
           </h1>
 
-          <p>
-            بستری برای مدیریت و ارائه خدمات از طریق شبکه گسترده دفاتر پیشخوان
+          <p className="itsaaz-pishkhan-intro">
+            طراحی پنلی برای دفاتر پیشخوان؛ بخشی از اکوسیستم خدمات دیجیتال ITSaaz
+            که در مقطعی توسط هزاران دفتر مورد استفاده قرار گرفت.
           </p>
-        </header>
-
-        <div className="i27-content">
-          <div className="i27-metric">
-            <div className="i27-metric-number">
-              <strong>۱۳,۰۰۰</strong>
-              <span>دفتر پیشخوان</span>
-            </div>
-
-            <div className="i27-metric-description">
-              استفاده‌کننده از پنل
-              <small>مقیاس استفاده در مقطع فعالیت</small>
-            </div>
-          </div>
-
-          <div className="i27-network-section">
-            <div className="i27-network-label">
-              <span>CONNECTED SERVICE NETWORK</span>
-              <i />
-            </div>
-
-            <div className="i27-network">
-              <div className="i27-network-lines">
-                <i className="i27-line i27-line-1" />
-                <i className="i27-line i27-line-2" />
-                <i className="i27-line i27-line-3" />
-                <i className="i27-line i27-line-4" />
-                <i className="i27-line i27-line-5" />
-                <i className="i27-line i27-line-6" />
-              </div>
-
-              <div className="i27-network-center">
-                <div className="i27-center-icon">
-                  <i />
-                  <i />
-                  <i />
-                </div>
-
-                <strong>پنل دفاتر پیشخوان</strong>
-                <small>مدیریت خدمات</small>
-              </div>
-
-              <div className="i27-network-nodes">
-                {offices.map((office) => (
-                  <div
-                    className={`i27-node i27-node-${office}`}
-                    key={office}
-                    aria-hidden="true">
-                    <i />
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="i27-network-caption">
-              <span>یک پنل</span>
-              <i />
-              <span>هزاران نقطه ارائه خدمت</span>
-            </div>
-          </div>
         </div>
 
-        <footer className="i27-footer">
-          <span>IT SAAZ</span>
-          <span>۱۳,۰۰۰ نقطه اتصال به شبکه خدمات</span>
-        </footer>
+        <div className="itsaaz-pishkhan-index">
+          <strong>03</strong>
+          <span>OFFICE PLATFORM</span>
+        </div>
+      </header>
+
+      <div className="itsaaz-pishkhan-main">
+        <div className="itsaaz-pishkhan-visual">
+          <div className="itsaaz-pishkhan-dashboard">
+            <img
+              src="/images/itsaaz/pishkhan/dashboard.webp"
+              alt="نمای واقعی پنل دفاتر پیشخوان"
+              loading="lazy"
+            />
+          </div>
+
+          <div className="itsaaz-pishkhan-secondary">
+            <img
+              src="/images/itsaaz/pishkhan/service-screen.webp"
+              alt="نمای یکی از صفحات سامانه دفاتر پیشخوان"
+              loading="lazy"
+            />
+          </div>
+
+          <span className="itsaaz-pishkhan-image-caption">
+            PISHKHAN · OFFICE MANAGEMENT PANEL
+          </span>
+        </div>
+
+        <div className="itsaaz-pishkhan-content">
+          <span className="itsaaz-pishkhan-kicker">PRODUCT SCALE</span>
+
+          <div className="itsaaz-pishkhan-metric">
+            <strong>۱۳٬۰۰۰</strong>
+            <span>دفتر پیشخوان</span>
+          </div>
+
+          <p className="itsaaz-pishkhan-metric-note">
+            حدود ۱۳ هزار دفتر پیشخوان در مقطعی از فعالیت این سامانه از آن
+            استفاده کردند.
+          </p>
+
+          <div className="itsaaz-pishkhan-facts">
+            {pishkhanFacts.map((fact) => (
+              <article className="itsaaz-pishkhan-fact" key={fact.number}>
+                <span>{fact.number}</span>
+                <div>
+                  <h3>{fact.title}</h3>
+                  <p>{fact.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="itsaaz-pishkhan-role">
+            <span>MY ROLE</span>
+            <strong>Product Designer</strong>
+          </div>
+        </div>
       </div>
+
+      <footer className="itsaaz-pishkhan-footer">
+        <span>IT SAAZ · PISHKHAN PLATFORM</span>
+        <span>DIGITAL SERVICE ECOSYSTEM</span>
+      </footer>
     </section>
   );
 }

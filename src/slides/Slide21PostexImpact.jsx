@@ -1,66 +1,100 @@
-import React from 'react';
+const achievements = [
+  {
+    number: '01',
+    title: 'بازگشت Shipito',
+    description:
+      'بازطراحی سرویسی که از چرخه استفاده خارج شده بود و بازگرداندن آن به چرخه استفاده.',
+    image: '/images/postex/impact/shipito-impact.webp',
+    alt: 'تصویر واقعی سرویس Shipito',
+    type: 'PRODUCT REDESIGN',
+  },
+  {
+    number: '02',
+    title: 'راه‌اندازی دو سرویس',
+    description:
+      'پیشنهاد و مشارکت در راه‌اندازی Ship by Seller و Bulk برای توسعه خدمات فروشندگان.',
+    image: '/images/postex/impact/services-impact.webp',
+    alt: 'تصویر واقعی سرویس‌های Ship by Seller و Bulk',
+    type: 'NEW SERVICES',
+  },
+];
 
 export default function Slide21PostexImpact() {
   return (
-    <section className="slide-21">
-      <div className="impact-topline">
-        <span>CASE STUDY SUMMARY / 05</span>
-        <span>POSTEX</span>
+    <section className="postex-impact-slide">
+      <header className="postex-impact-header">
+        <div>
+          <div className="eyebrow">POSTEX CASE STUDY · OUTCOME</div>
+
+          <h1 className="postex-impact-title">
+            طراحی فراتر از رابط کاربری؛
+            <br />
+            <span>اثر در کسب‌وکار</span>
+          </h1>
+
+          <p className="postex-impact-intro">
+            بخشی از تأثیر فعالیت‌های طراحی و توسعه محصول در دوره همکاری با
+            پستکس.
+          </p>
+        </div>
+
+        <div className="postex-impact-index">
+          <strong>05</strong>
+          <span>PROJECT IMPACT</span>
+        </div>
+      </header>
+
+      <div className="postex-impact-achievements">
+        {achievements.map((item) => (
+          <article className="postex-impact-card" key={item.number}>
+            <div className="postex-impact-card-top">
+              <span>{item.number}</span>
+              <span>{item.type}</span>
+            </div>
+
+            <div className="postex-impact-image">
+              <img src={item.image} alt={item.alt} loading="lazy" />
+            </div>
+
+            <h2>{item.title}</h2>
+            <p>{item.description}</p>
+          </article>
+        ))}
       </div>
 
-      <div className="impact-heading">
-        <span className="impact-eyebrow">PRODUCT · TEAM · BUSINESS</span>
-        <h2>
-          فراتر از طراحی رابط؛
-          <br />
-          <em>اثرگذاری در مسیر رشد محصول</em>
-        </h2>
-      </div>
+      <section className="postex-impact-growth">
+        <div className="postex-impact-growth-copy">
+          <span>COMBINED RESULT · SHIP BY SELLER + BULK</span>
+          <h2>رشد سفارش‌های پستکس</h2>
+          <p>
+            حاصل راه‌اندازی و توسعه مشترک دو سرویس Ship by Seller و Bulk در بازه
+            شش‌ماهه.
+          </p>
+        </div>
 
-      <div className="impact-highlight">
-        <div className="impact-metric">
+        <div className="postex-impact-growth-number">
           <strong>۳۰٪</strong>
-          <span>رشد تعداد سفارش‌ها</span>
+          <span>افزایش تعداد سفارش‌ها</span>
+          <small>در بازه ۶ ماهه</small>
         </div>
-        <div className="impact-metric-copy">
-          <strong>در بازه ۶ ماهه</strong>
-          <p>حاصل راه‌اندازی و توسعه سرویس‌های Ship by Seller و Bulk</p>
+      </section>
+
+      <div className="postex-impact-contribution">
+        <div>
+          <span>MY CONTRIBUTION</span>
+          <strong>Team Lead Design</strong>
         </div>
-        <span className="impact-period">6 MONTHS</span>
+
+        <p>
+          از پیشنهاد سرویس و طراحی تجربه تا هدایت فعالیت‌های طراحی و توسعه سیستم
+          طراحی.
+        </p>
       </div>
 
-      <div className="impact-grid">
-        <article>
-          <span>01 / LEADERSHIP</span>
-          <h3>رهبری طراحی</h3>
-          <p>هدایت تیم طراحی و ساخت و مدیریت Design System</p>
-        </article>
-
-        <article>
-          <span>02 / PRODUCT</span>
-          <h3>احیای محصول</h3>
-          <p>بازطراحی Shipito و بازگرداندن آن به چرخه استفاده</p>
-        </article>
-
-        <article>
-          <span>03 / NEW BUSINESS</span>
-          <h3>خلق سرویس</h3>
-          <p>پیشنهاد و راه‌اندازی Ship by Seller و سفارش Bulk</p>
-        </article>
-
-        <article>
-          <span>04 / EXPERIENCE</span>
-          <h3>توسعه تجربه دیجیتال</h3>
-          <p>طراحی پنل مدیریت مرسوله‌ها و ریدیزاین کامل وب‌سایت</p>
-        </article>
-      </div>
-
-      <div className="impact-bottom">
-        <span>MY CONTRIBUTION AT POSTEX</span>
-        <strong>
-          DESIGN LEADERSHIP → PRODUCT INNOVATION → BUSINESS GROWTH
-        </strong>
-      </div>
+      <footer className="postex-impact-footer">
+        <span>POSTEX · PROJECT OUTCOME</span>
+        <span>PRODUCT DESIGN · BUSINESS IMPACT</span>
+      </footer>
     </section>
   );
 }

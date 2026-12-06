@@ -1,62 +1,102 @@
-import React from 'react';
+const shipitoHighlights = [
+  {
+    number: '01',
+    title: 'بازطراحی تجربه',
+    description: 'بازنگری در ساختار و تجربه کار با سرویس Shipito.',
+  },
+  {
+    number: '02',
+    title: 'مدیریت مرسولات',
+    description: 'طراحی تجربه مدیریت اطلاعات مرسوله‌ها و پیگیری آن‌ها.',
+  },
+  {
+    number: '03',
+    title: 'بازگشت به چرخه استفاده',
+    description: 'بازطراحی با هدف برگرداندن سرویس به جریان استفاده کاربران.',
+  },
+];
 
-export default function Slide17PostexChallenge() {
+export default function Slide17PostexShipito() {
   return (
-    <section className="slide-17">
-      <div className="shipito-header">
-        <span>PRODUCT REVIVAL / 01</span>
-        <span>SHIPITO</span>
-      </div>
-
-      <div className="shipito-intro">
+    <section className="postex-shipito-slide">
+      <header className="postex-shipito-header">
         <div>
-          <span className="shipito-eyebrow">FROM DORMANT TO ACTIVE</span>
-          <h2>
-            گاهی مسئله، ساخت محصول جدید نیست؛
+          <div className="eyebrow">POSTEX CASE STUDY · SHIPITO</div>
+
+          <h1 className="postex-shipito-title">
+            یک سرویس متوقف‌شده،
             <br />
-            <em>زنده‌کردن محصولی است که متوقف شده.</em>
-          </h2>
+            <span>با تجربه‌ای دوباره</span>
+          </h1>
+
+          <p className="postex-shipito-intro">
+            بازطراحی Shipito برای بازگرداندن سرویس به چرخه استفاده و بهبود تجربه
+            مدیریت و پیگیری مرسولات.
+          </p>
         </div>
-        <p>
-          Shipito محصولی بود که از چرخه استفاده خارج شده بود. با بازطراحی تجربه
-          آن، مسیر بازگشت سرویس به چرخه استفاده را فراهم کردم.
-        </p>
+
+        <div className="postex-shipito-index">
+          <strong>01</strong>
+          <span>SHIPITO REDESIGN</span>
+        </div>
+      </header>
+
+      <div className="postex-shipito-main">
+        <div className="postex-shipito-visual">
+          <div className="postex-shipito-image-primary">
+            <img
+              src="/images/postex/shipito/shipito-overview.webp"
+              alt="نمای واقعی نسخه بازطراحی‌شده سرویس Shipito"
+              loading="lazy"
+            />
+          </div>
+
+          <div className="postex-shipito-image-secondary">
+            <img
+              src="/images/postex/shipito/shipito-tracking.webp"
+              alt="نمای واقعی بخش پیگیری مرسولات در Shipito"
+              loading="lazy"
+            />
+          </div>
+
+          <div className="postex-shipito-image-caption">
+            SHIPITO · PRODUCT INTERFACE
+          </div>
+        </div>
+
+        <div className="postex-shipito-details">
+          <div className="postex-shipito-context">
+            <span>THE CONTEXT</span>
+            <h2>مسئله فقط ظاهر محصول نبود.</h2>
+            <p>
+              Shipito سرویسی بود که از چرخه استفاده خارج شده بود. هدف، بازطراحی
+              تجربه و فراهم کردن زمینه بازگشت آن به استفاده بود.
+            </p>
+          </div>
+
+          <div className="postex-shipito-highlights">
+            {shipitoHighlights.map((item) => (
+              <article className="postex-shipito-highlight" key={item.number}>
+                <span>{item.number}</span>
+                <div>
+                  <h3>{item.title}</h3>
+                  <p>{item.description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="postex-shipito-outcome">
+            <span>OUTCOME</span>
+            <strong>بازگشت Shipito به چرخه استفاده</strong>
+          </div>
+        </div>
       </div>
 
-      <div className="shipito-story">
-        <div className="shipito-before">
-          <span className="shipito-step">BEFORE</span>
-          <div className="shipito-state-icon">Ⅱ</div>
-          <h3>محصول رهاشده</h3>
-          <p>سرویسی که دیگر در چرخه استفاده قرار نداشت.</p>
-        </div>
-
-        <div className="shipito-transition">
-          <span>REDESIGN</span>
-          <div className="shipito-arrow">←</div>
-          <small>بازنگری تجربه و طراحی مجدد سرویس</small>
-        </div>
-
-        <div className="shipito-after">
-          <span className="shipito-step">AFTER</span>
-          <div className="shipito-state-icon">↗</div>
-          <h3>بازگشت به چرخه استفاده</h3>
-          <p>احیای سرویس از طریق بازطراحی تجربه محصول.</p>
-        </div>
-      </div>
-
-      <div className="shipito-responsibilities">
-        <div>
-          <span>01</span>
-          <strong>طراحی تجربه ترکینگ</strong>
-          <p>پیگیری وضعیت راننده‌ها و مرسوله‌ها</p>
-        </div>
-        <div>
-          <span>02</span>
-          <strong>پنل مدیریت مرسوله‌ها</strong>
-          <p>طراحی تجربه مدیریت و پیگیری مرسوله‌ها</p>
-        </div>
-      </div>
+      <footer className="postex-shipito-footer">
+        <span>POSTEX · SHIPITO</span>
+        <span>REDESIGNING AN EXISTING PRODUCT</span>
+      </footer>
     </section>
   );
 }

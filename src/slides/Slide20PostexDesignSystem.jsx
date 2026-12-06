@@ -1,77 +1,99 @@
-import React from 'react';
+const systemLayers = [
+  {
+    number: '01',
+    title: 'Foundations',
+    description: 'رنگ، تایپوگرافی، فاصله‌ها و اصول پایه طراحی',
+  },
+  {
+    number: '02',
+    title: 'Components',
+    description: 'اجزای رابط کاربری و حالت‌های مختلف آن‌ها',
+  },
+  {
+    number: '03',
+    title: 'Patterns',
+    description: 'الگوهای تکرارشونده در طراحی تجربه محصولات',
+  },
+];
 
 export default function Slide20PostexDesignSystem() {
   return (
-    <section className="slide-20">
-      <div className="system-topline">
-        <span>DESIGN INFRASTRUCTURE / 04</span>
-        <span>POSTEX DESIGN SYSTEM</span>
-      </div>
+    <section className="postex-ds-slide">
+      <header className="postex-ds-header">
+        <div>
+          <div className="eyebrow">POSTEX CASE STUDY · DESIGN SYSTEM</div>
 
-      <div className="system-intro">
-        <span className="system-eyebrow">BUILDING A CONSISTENT FOUNDATION</span>
-        <h2>
-          طراحی یکپارچه،
-          <br />
-          <em>از یک سیستم مشترک شروع می‌شود.</em>
-        </h2>
-        <p>
-          در نقش Team Lead Design، مسئولیت ساخت و مدیریت Design System پستکس را
-          برعهده داشتم؛ زیرساختی برای ایجاد زبان بصری و رفتاری منسجم در محصولات
-          و تجربه‌های مختلف.
-        </p>
-      </div>
+          <h1 className="postex-ds-title">
+            ساخت یک زبان مشترک
+            <br />
+            <span>برای طراحی محصول</span>
+          </h1>
 
-      <div className="system-architecture">
-        <div className="system-layer system-foundation">
-          <div className="system-layer-index">01</div>
-          <div className="system-layer-copy">
-            <span>FOUNDATIONS</span>
-            <h3>پایه‌های طراحی</h3>
-            <p>رنگ، تایپوگرافی، فاصله‌گذاری و قواعد بصری</p>
-          </div>
-          <div className="system-foundation-samples">
-            <i />
-            <i />
-            <i />
-            <i />
-            <span>Aa</span>
-          </div>
+          <p className="postex-ds-intro">
+            طراحی و مدیریت Design System با هدف ایجاد انسجام در تجربه‌های محصول
+            و ساده‌تر شدن همکاری تیم طراحی و توسعه.
+          </p>
         </div>
 
-        <div className="system-layer system-components">
-          <div className="system-layer-index">02</div>
-          <div className="system-layer-copy">
-            <span>COMPONENTS</span>
-            <h3>کامپوننت‌های مشترک</h3>
-            <p>الگوهای قابل استفاده مجدد در رابط کاربری</p>
-          </div>
-          <div className="system-component-samples">
-            <i />
-            <i />
-            <i />
-          </div>
+        <div className="postex-ds-index">
+          <strong>04</strong>
+          <span>DESIGN SYSTEM</span>
+        </div>
+      </header>
+
+      <div className="postex-ds-visual">
+        <div className="postex-ds-main-image">
+          <img
+            src="/images/postex/design-system/system-overview.webp"
+            alt="نمای واقعی فایل Design System پستکس"
+            loading="lazy"
+          />
+          <span>DESIGN SYSTEM OVERVIEW</span>
         </div>
 
-        <div className="system-layer system-patterns">
-          <div className="system-layer-index">03</div>
-          <div className="system-layer-copy">
-            <span>DESIGN PATTERNS</span>
-            <h3>الگوهای تجربه</h3>
-            <p>ساختارهای مشترک برای طراحی تجربه‌های محصول</p>
+        <div className="postex-ds-side">
+          <div className="postex-ds-side-image">
+            <img
+              src="/images/postex/design-system/components.webp"
+              alt="نمونه کامپوننت‌های Design System پستکس"
+              loading="lazy"
+            />
           </div>
-          <div className="system-pattern-samples">
-            <i />
-            <i />
-            <i />
+
+          <div className="postex-ds-side-image">
+            <img
+              src="/images/postex/design-system/foundations.webp"
+              alt="نمونه اصول پایه طراحی در Design System پستکس"
+              loading="lazy"
+            />
           </div>
         </div>
       </div>
 
-      <div className="system-footer-note">
-        <strong>MY RESPONSIBILITY</strong>
-        <span>ساخت، توسعه و مدیریت Design System</span>
+      <div className="postex-ds-layers">
+        <div className="postex-ds-layers-heading">
+          <span>DESIGN SYSTEM STRUCTURE</span>
+          <p>ساختار سیستم طراحی</p>
+        </div>
+
+        <div className="postex-ds-layer-list">
+          {systemLayers.map((layer) => (
+            <article className="postex-ds-layer" key={layer.number}>
+              <span className="postex-ds-layer-number">{layer.number}</span>
+
+              <div>
+                <h2>{layer.title}</h2>
+                <p>{layer.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
       </div>
+
+      <footer className="postex-ds-footer">
+        <span>POSTEX · DESIGN SYSTEM</span>
+        <span>DESIGN LEADERSHIP · PRODUCT DESIGN</span>
+      </footer>
     </section>
   );
 }

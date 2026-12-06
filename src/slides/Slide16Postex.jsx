@@ -42,7 +42,7 @@ export default function Slide16Postex() {
         <div className="postex-intro-visual">
           <div className="postex-intro-image-main">
             <img
-              src="/images/postex/postex-overview.webp"
+              src="/public/images/postex/admin.png"
               alt="نمای واقعی محصولات و پلتفرم پستکس"
               loading="lazy"
             />
@@ -50,7 +50,7 @@ export default function Slide16Postex() {
 
           <div className="postex-intro-image-detail">
             <img
-              src="/images/postex/postex-panel.webp"
+              src="/public/images/postex/admin.png"
               alt="نمای پنل مدیریت مرسولات پستکس"
               loading="lazy"
             />

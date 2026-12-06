@@ -1,83 +1,78 @@
-import React from 'react';
-
 export default function Slide19PostexWebsite() {
   return (
-    <section className="slide-19">
-      <div className="website-topline">
-        <span>WEBSITE REDESIGN / 03</span>
-        <span>POSTEX DIGITAL EXPERIENCE</span>
-      </div>
+    <section className="postex-website-slide">
+      <header className="postex-website-header">
+        <div>
+          <div className="eyebrow">POSTEX CASE STUDY · WEBSITE REDESIGN</div>
 
-      <div className="website-main">
-        <div className="website-copy">
-          <span className="website-eyebrow">END-TO-END REDESIGN</span>
-          <h2>
-            بازتعریف تجربه
+          <h1 className="postex-website-title">
+            بازطراحی تجربه
             <br />
-            <em>دیجیتال پستکس</em>
-          </h2>
-          <p>
-            بازطراحی کامل وب‌سایت پستکس؛ با هدف ارائه تصویری منسجم‌تر از خدمات و
-            ایجاد تجربه‌ای تازه برای مواجهه کاربران با برند.
+            <span>وب‌سایت پستکس</span>
+          </h1>
+
+          <p className="postex-website-intro">
+            بازنگری در تجربه وب‌سایت با هدف ارائه منسجم‌تر خدمات و دسترسی
+            روشن‌تر کاربران به بخش‌های مختلف.
           </p>
-
-          <div className="website-scope">
-            <span>PROJECT SCOPE</span>
-            <strong>Full Website Redesign</strong>
-            <small>طراحی مجدد تجربه و رابط کاربری کل وب‌سایت</small>
-          </div>
         </div>
 
-        <div className="website-composition">
-          <div className="website-browser">
-            <div className="website-browser-bar">
-              <div className="website-dots">
-                <i />
-                <i />
-                <i />
-              </div>
-              <span>POSTEX.IR</span>
-            </div>
+        <div className="postex-website-index">
+          <strong>03</strong>
+          <span>WEB EXPERIENCE</span>
+        </div>
+      </header>
 
-            <div className="website-preview">
-              <div className="website-preview-nav">
-                <b>POSTEX</b>
-                <div>
-                  <i />
-                  <i />
-                  <i />
-                </div>
-                <span>ورود / ثبت‌نام</span>
-              </div>
+      <div className="postex-website-hero">
+        <div className="postex-website-main-image">
+          <img
+            src="/images/postex/website/website-overview.webp"
+            alt="نمای کلی نسخه بازطراحی‌شده وب‌سایت پستکس"
+            loading="lazy"
+          />
+          <span className="postex-website-image-label">REDESIGNED WEBSITE</span>
+        </div>
 
-              <div className="website-preview-hero">
-                <span>LOGISTICS EXPERIENCE</span>
-                <strong>
-                  تجربه‌ای تازه
-                  <br />
-                  از ارسال هوشمند
-                </strong>
-                <i />
-              </div>
-
-              <div className="website-preview-content">
-                <div />
-                <div />
-                <div />
-              </div>
-            </div>
+        <div className="postex-website-side">
+          <div className="postex-website-side-image">
+            <img
+              src="/images/postex/website/website-desktop.webp"
+              alt="نمای دسکتاپ وب‌سایت پستکس"
+              loading="lazy"
+            />
           </div>
 
-          <span className="website-visual-note">
-            CONCEPTUAL LAYOUT — NOT A PRODUCT SCREENSHOT
-          </span>
+          <div className="postex-website-side-image postex-website-mobile-image">
+            <img
+              src="/images/postex/website/website-mobile.webp"
+              alt="نمای موبایل وب‌سایت پستکس"
+              loading="lazy"
+            />
+          </div>
         </div>
       </div>
 
-      <div className="website-footer">
-        <span>POSTEX / WEBSITE EXPERIENCE</span>
-        <span>19 — 21</span>
+      <div className="postex-website-bottom">
+        <div className="postex-website-role">
+          <span>MY ROLE</span>
+          <strong>Team Lead Design</strong>
+        </div>
+
+        <div className="postex-website-description">
+          <span>PROJECT FOCUS</span>
+          <p>
+            بازطراحی وب‌سایت پستکس؛ از ساختار صفحات تا ارائه بصری و تجربه
+            استفاده از خدمات.
+          </p>
+        </div>
+
+        <div className="postex-website-tag">WEBSITE REDESIGN</div>
       </div>
+
+      <footer className="postex-website-footer">
+        <span>POSTEX · WEBSITE REDESIGN</span>
+        <span>PRODUCT DESIGN · TEAM LEAD</span>
+      </footer>
     </section>
   );
 }

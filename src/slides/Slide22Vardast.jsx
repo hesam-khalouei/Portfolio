@@ -1,143 +1,103 @@
+const vardastPanels = [
+  {
+    number: '01',
+    title: 'پنل مدیریت',
+    description: 'مدیریت و نظارت بر بخش‌های مختلف پلتفرم',
+    image: '/public/images/vardast/admin.png',
+    alt: 'تصویر واقعی پنل مدیریت وردست',
+  },
+  {
+    number: '02',
+    title: 'پنل فروشندگان',
+    description: 'ابزارهای موردنیاز فروشندگان برای مدیریت فعالیت‌ها',
+    image: '/public/images/vardast/seller.png',
+    alt: 'تصویر واقعی پنل فروشندگان وردست',
+  },
+  {
+    number: '03',
+    title: 'پنل مشتریان',
+    description: 'تجربه کاربران برای استفاده از خدمات پلتفرم',
+    image: '/public/images/vardast/vardast.png',
+    alt: 'تصویر واقعی پنل مشتریان وردست',
+  },
+];
+
 export default function Slide22Vardast() {
   return (
-    <section className="slide-22-vardast" dir="rtl">
-      <div className="v22-topline">
-        <span>CASE STUDY / 02</span>
-        <span>PRODUCT DESIGN LEAD</span>
-      </div>
+    <section className="vardast-intro-slide">
+      <header className="vardast-intro-header">
+        <div>
+          <div className="eyebrow">PRODUCT CASE STUDY · Vardast</div>
 
-      <div className="v22-main">
-        <div className="v22-copy">
-          <span className="v22-eyebrow">وردست / Vardast</span>
-
-          <h2>
-            ساخت یک محصول
+          <h1 className="vardast-intro-title">
+            ساخت محصول
             <br />
             <span>از نقطه صفر</span>
-          </h2>
+          </h1>
 
-          <p className="v22-description">
-            در وردست، مسئولیت مدیریت دیزاین و شکل‌دادن به تجربه محصول را بر عهده
-            داشتم؛ محصولی که از ابتدا با هدف ایجاد ارتباط مؤثر میان فروشندگان و
-            مشتریان ساخته شد.
+          <p className="vardast-intro-description">
+            طراحی و مدیریت تجربه یک پلتفرم چندبخشی؛ از شکل‌گیری اولیه محصول تا
+            توسعه پنل‌های مختلف برای مشتریان، فروشندگان و تیم مدیریت.
           </p>
-
-          <div className="v22-role">
-            <span>نقش من</span>
-            <strong>مدیر دیزاین</strong>
-            <span className="v22-role-line" />
-            <span>فروردین ۱۴۰۲ — مرداد ۱۴۰۳</span>
-          </div>
         </div>
 
-        <div className="v22-panels">
-          <div className="v22-panel v22-panel-admin">
-            <span className="v22-panel-number">01</span>
-            <div className="v22-panel-window">
-              <div className="v22-window-bar">
-                <i />
-                <i />
-                <i />
-              </div>
-              <div className="v22-admin-layout">
-                <div className="v22-admin-sidebar">
-                  <b />
-                  <i />
-                  <i />
-                  <i />
-                  <i />
-                </div>
-                <div className="v22-admin-content">
-                  <b />
-                  <div className="v22-admin-stats">
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                  <div className="v22-admin-chart">
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                  <div className="v22-admin-rows">
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                </div>
-              </div>
-            </div>
-            <strong>پنل ادمین</strong>
-            <span>مدیریت و کنترل پلتفرم</span>
-          </div>
-
-          <div className="v22-panel v22-panel-seller">
-            <span className="v22-panel-number">02</span>
-            <div className="v22-panel-window">
-              <div className="v22-window-bar">
-                <i />
-                <i />
-                <i />
-              </div>
-              <div className="v22-seller-layout">
-                <div className="v22-seller-heading" />
-                <div className="v22-seller-card">
-                  <i />
-                  <b />
-                  <span />
-                </div>
-                <div className="v22-seller-card">
-                  <i />
-                  <b />
-                  <span />
-                </div>
-                <div className="v22-seller-card">
-                  <i />
-                  <b />
-                  <span />
-                </div>
-              </div>
-            </div>
-            <strong>پنل سلر</strong>
-            <span>مدیریت فعالیت فروشندگان</span>
-          </div>
-
-          <div className="v22-panel v22-panel-client">
-            <span className="v22-panel-number">03</span>
-            <div className="v22-panel-window">
-              <div className="v22-window-bar">
-                <i />
-                <i />
-                <i />
-              </div>
-              <div className="v22-client-layout">
-                <div className="v22-client-hero">
-                  <b />
-                  <i />
-                  <span />
-                </div>
-                <div className="v22-client-items">
-                  <i />
-                  <i />
-                  <i />
-                </div>
-                <div className="v22-client-footer" />
-              </div>
-            </div>
-            <strong>پنل کلاینت</strong>
-            <span>تجربه جست‌وجو و ثبت سفارش</span>
-          </div>
+        <div className="vardast-intro-index">
+          <strong>03</strong>
+          <span>PRODUCT CASE STUDY</span>
         </div>
-      </div>
+      </header>
 
-      <div className="v22-bottom">
-        <span>01 — PRODUCT FOUNDATION</span>
-        <span>طراحی و مدیریت تجربه در سه سطح محصول</span>
-      </div>
+      <section className="vardast-intro-meta">
+        <div>
+          <span>MY ROLE</span>
+          <strong>Design Manager</strong>
+        </div>
+
+        <div>
+          <span>PROJECT SCOPE</span>
+          <strong>0 → 1 Product Design</strong>
+        </div>
+
+        <div>
+          <span>CORE PLATFORMS</span>
+          <strong>3 Connected Panels</strong>
+        </div>
+      </section>
+
+      <section className="vardast-panels">
+        <div className="vardast-panels-heading">
+          <div>
+            <span>PRODUCT ECOSYSTEM</span>
+            <h2>سه پنل، یک اکوسیستم</h2>
+          </div>
+
+          <p>طراحی تجربه متناسب با نیاز هر گروه از کاربران</p>
+        </div>
+
+        <div className="vardast-panel-grid">
+          {vardastPanels.map((panel) => (
+            <article className="vardast-panel-card" key={panel.number}>
+              <div className="vardast-panel-image">
+                <img src={panel.image} alt={panel.alt} loading="lazy" />
+              </div>
+
+              <div className="vardast-panel-info">
+                <span>{panel.number}</span>
+
+                <div>
+                  <h3>{panel.title}</h3>
+                  <p>{panel.description}</p>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <footer className="vardast-intro-footer">
+        <span>VARDAST · PRODUCT DESIGN FROM ZERO</span>
+        <span>DESIGN MANAGEMENT</span>
+      </footer>
     </section>
   );
 }

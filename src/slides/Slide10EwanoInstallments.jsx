@@ -49,7 +49,7 @@ export default function Slide10EwanoInstallments() {
 
           <div className="installments-image">
             <img
-              src="/images/ewano/repayment/repayment-overview.webp"
+              src="/public/images/ewano/01.png"
               alt="نمای رابط کاربری مدیریت و بازپرداخت اقساط اوانو"
               loading="lazy"
             />
