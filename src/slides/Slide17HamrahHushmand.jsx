@@ -84,7 +84,7 @@ export default function Slide17HamrahHushmand() {
 
             <div className="hamrah-hushmand__screen hamrah-hushmand__screen--front">
               <img
-                src="/images/itsaaz/hamrahehushmand.png"
+                src="/images/itsaaz/hamrah.png"
                 alt="نمای اصلی اپلیکیشن همراه هوشمند"
                 loading="lazy"
               />

@@ -29,7 +29,8 @@ export default function Slide06EwanoChallenge() {
   return (
     <section
       className="ewano-challenge"
-      aria-labelledby="ewano-challenge-title">
+      aria-labelledby="ewano-challenge-title"
+    >
       <header className="ewano-challenge-header">
         <div>
           <div className="ewano-challenge-eyebrow">

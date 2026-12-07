@@ -74,17 +74,17 @@ export default function Slide05Ewano() {
           </div>
 
           <div className="ewano-showcase-visual">
-            <div className="ewano-phone ewano-phone--back">
+            <div className="ewano-mockup ewano-mockup--back">
               <img
-                src="/images/ewano/credit-management.png"
-                alt="اسکرین‌شات واقعی صفحه مدیریت اعتبار در اپلیکیشن اوانو"
+                src="/images/ewano/management.png"
+                alt="موکاپ صفحه مدیریت اعتبار در اپلیکیشن اوانو"
               />
             </div>
 
-            <div className="ewano-phone ewano-phone--front">
+            <div className="ewano-mockup ewano-mockup--front">
               <img
-                src="/images/ewano/activated.png"
-                alt="اسکرین‌شات واقعی صفحه اپلیکیشن اوانو"
+                src="/images/ewano/active.png"
+                alt="موکاپ صفحه فعال‌سازی اعتبار در اپلیکیشن اوانو"
               />
             </div>
 

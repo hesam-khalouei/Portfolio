@@ -53,7 +53,7 @@ export default function Slide08EwanoImpact() {
 
             <div className="ewano-impact__image-frame">
               <img
-                src="/images/ewano/6pay01.png"
+                src="/images/ewano/6pay2.png"
                 alt="نمای محصول اعتبار ۶ قسطه اوانو"
                 loading="lazy"
               />

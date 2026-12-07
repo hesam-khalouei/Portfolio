@@ -30,7 +30,7 @@ export default function Slide12PostexDesignSystem() {
 
             <div className="postex-ds__image">
               <img
-                src="/images/postex/design-system.png"
+                src="/images/postex/design-system1.png"
                 alt="نمای دیزاین سیستم پستکس"
                 loading="lazy"
               />
