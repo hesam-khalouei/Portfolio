@@ -47,7 +47,7 @@ export default function Slide05Ewano() {
 
             <div className="ewano-meta-item">
               <span>بازه همکاری</span>
-              <strong>اردیبهشت ۱۴۰۴ — تاکنون</strong>
+              <strong>خرداد ۱۴۰۴ — تاکنون</strong>
             </div>
           </div>
         </header>

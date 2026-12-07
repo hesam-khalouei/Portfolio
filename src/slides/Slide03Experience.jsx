@@ -1,6 +1,6 @@
 const experiences = [
   {
-    period: 'اردیبهشت ۱۴۰۴ — تاکنون',
+    period: 'خرداد ۱۴۰۴ — تاکنون',
     company: 'EBCOM',
     role: 'Senior Product Designer',
     description: 'طراحی تجربه محصولات اعتباری و خدمات دیجیتال اوانو',
