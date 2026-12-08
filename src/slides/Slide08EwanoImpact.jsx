@@ -129,10 +129,25 @@ export default function Slide08EwanoImpact() {
               در حال توسعه
             </div>
 
-            <div className="ewano-impact__image-frame ewano-impact__image-frame--prestige">
+            <div
+              className="ewano-impact__macbook"
+              aria-label="پیش‌نمایش اسکرول‌پذیر لندینگ اعتبار پرستیژ"
+            >
+              <div className="ewano-impact__macbook-screen">
+                <div className="ewano-impact__landing-scroll">
+                  <img
+                    src="/images/ewano/prestige-landing.png"
+                    alt="تصویر کامل لندینگ اعتبار پرستیژ"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
               <img
-                src="/images/ewano/prestige1.png"
-                alt="نمایی از طراحی تجربه اعتبار پرستیژ"
+                className="ewano-impact__macbook-frame"
+                src="/images/ewano/macbook-mockup.png"
+                alt=""
+                aria-hidden="true"
                 loading="lazy"
               />
             </div>

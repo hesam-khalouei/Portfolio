@@ -6,23 +6,43 @@ export default function ImageLightbox() {
 
   useEffect(() => {
     const handleImageClick = (event) => {
-      const image = event.target.closest('img');
+      const target = event.target;
 
-      if (!image) return;
+      if (!(target instanceof Element)) return;
 
-      // فقط تصاویر داخل پورتفولیو
-      if (!image.closest('.portfolio-app')) return;
+      // فقط تصاویر و موکاپ‌های داخل پورتفولیو
+      const portfolioElement = target.closest('.portfolio-app');
+      if (!portfolioElement) return;
 
       // جلوگیری از باز شدن مجدد مودال
-      if (image.closest('.image-lightbox')) return;
+      if (target.closest('.image-lightbox')) return;
 
       // امکان مستثنا کردن تصاویر خاص
-      if (image.closest('[data-no-lightbox]')) return;
+      if (target.closest('[data-no-lightbox]')) return;
+
+      // تشخیص موکاپ مک‌بوک قبل از تشخیص تصویر داخلی
+      const macbook = target.closest('.ewano-impact__macbook');
+
+      if (macbook) {
+        event.preventDefault();
+        event.stopPropagation();
+
+        setActiveImage({
+          type: 'macbook',
+        });
+
+        return;
+      }
+
+      const image = target.closest('img');
+
+      if (!image) return;
 
       event.preventDefault();
       event.stopPropagation();
 
       setActiveImage({
+        type: 'image',
         src: image.currentSrc || image.src,
         alt: image.alt || 'Portfolio image',
       });
@@ -61,7 +81,14 @@ export default function ImageLightbox() {
       aria-label="نمایش تصویر بزرگ"
       onClick={() => setActiveImage(null)}
     >
-      <div className="image-lightbox__content">
+      <div
+        className={`image-lightbox__content ${
+          activeImage.type === 'macbook'
+            ? 'image-lightbox__content--macbook'
+            : ''
+        }`}
+        onClick={(event) => event.stopPropagation()}
+      >
         <button
           type="button"
           className="image-lightbox__close"
@@ -84,12 +111,32 @@ export default function ImageLightbox() {
           </svg>
         </button>
 
-        <img
-          className="image-lightbox__image"
-          src={activeImage.src}
-          alt={activeImage.alt}
-          onClick={(event) => event.stopPropagation()}
-        />
+        {activeImage.type === 'macbook' ? (
+          <div className="image-lightbox__macbook">
+            <div className="ewano-impact__macbook">
+              <div className="ewano-impact__macbook-screen">
+                <div className="ewano-impact__landing-scroll">
+                  <img
+                    src="/images/ewano/prestige-landing.png"
+                    alt="لندینگ اعتبار پرستیژ"
+                  />
+                </div>
+              </div>
+
+              <img
+                className="ewano-impact__macbook-frame"
+                src="/images/ewano/macbook-mockup.png"
+                alt=""
+              />
+            </div>
+          </div>
+        ) : (
+          <img
+            className="image-lightbox__image"
+            src={activeImage.src}
+            alt={activeImage.alt}
+          />
+        )}
       </div>
     </div>,
     document.body,

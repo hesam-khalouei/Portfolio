@@ -205,6 +205,79 @@
   background: var(--ewano-accent);
 }
 
+/* MACBOOK MOCKUP */
+
+.ewano-impact__macbook {
+  --screen-top: 5%;
+  --screen-left: 15%;
+  --screen-width: 80%;
+  --screen-height: 82%;
+
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  line-height: 0;
+  isolation: isolate;
+}
+
+.ewano-impact__macbook-frame {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+
+.ewano-impact__macbook-screen {
+  position: absolute;
+  z-index: 1;
+  top: 5.5%;
+  left: 10%;
+  width: var(--screen-width);
+  height: var(--screen-height);
+  overflow: hidden;
+  background: #fff;
+}
+
+.ewano-impact__landing-scroll {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  scrollbar-color: rgba(0, 0, 0, 0.35) transparent;
+  direction: ltr;
+  line-height: normal;
+  cursor: ns-resize;
+}
+
+.ewano-impact__landing-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ewano-impact__landing-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ewano-impact__landing-scroll::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.ewano-impact__landing-scroll img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+  object-position: top center;
+}
+
+/* PRESTIGE COPY */
+
 .ewano-impact__prestige-copy {
   display: flex;
   flex-direction: column;
@@ -278,12 +351,13 @@
     height: 170px;
   }
 
-  .ewano-impact__result--prestige .ewano-impact__image-frame {
-    height: 210px;
-  }
-
   .ewano-impact__metric-value {
     font-size: 34px;
+  }
+
+  .ewano-impact__macbook {
+    max-width: 620px;
+    align-self: center;
   }
 }
 
@@ -343,11 +417,6 @@
     height: 175px;
   }
 
-  .ewano-impact__result--prestige .ewano-impact__image-frame {
-    height: 195px;
-  }
-
-  .ewano-impact__result-note,
   .ewano-impact__prestige-copy p {
     font-size: 13px;
   }
@@ -360,6 +429,10 @@
     flex-wrap: wrap;
     font-size: 10px;
     letter-spacing: 0.05em;
+  }
+
+  .ewano-impact__macbook {
+    width: 100%;
   }
 }
 
