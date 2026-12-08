@@ -55,7 +55,7 @@ export default function Header() {
   return (
     <>
       <header className="site-header">
-        <a className="brand-mark" href="reload" aria-label="ابتدای پورتفولیو">
+        <a className="brand-mark" href="/" aria-label="ابتدای پورتفولیو">
           <span className="brand-symbol">H.</span>
           <span className="brand-name">AMIRHESAM KHALOUEI</span>
         </a>

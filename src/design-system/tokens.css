@@ -1,74 +1,219 @@
-/* Portfolio Design System — foundational tokens */
+/* =========================================================
+   PORTFOLIO DESIGN SYSTEM
+   01 — FOUNDATIONAL TOKENS
+   ========================================================= */
+
 :root {
-  /* Core brand */
+  /* -------------------------------------------------------
+     CORE BRAND
+  ------------------------------------------------------- */
+
   --color-primary: #4f669c;
   --color-primary-strong: #394d7b;
   --color-primary-soft: #e9edf5;
+  --color-primary-subtle: #f3f5fa;
 
-  /* Neutral palette */
+  /* -------------------------------------------------------
+     NEUTRAL PALETTE
+  ------------------------------------------------------- */
+
   --color-ink: #20232b;
   --color-ink-soft: #535966;
   --color-muted: #858b98;
+
   --color-border: #e4e6eb;
   --color-border-strong: #d6dae2;
-  --color-surface: #ffffff;
-  --color-canvas: #f7f7f5;
-  --color-surface-soft: #f1f2f4;
 
-  /* Brand accents — used only as accents, never as page backgrounds */
+  --color-surface: #ffffff;
+  --color-surface-soft: #f1f2f4;
+  --color-surface-raised: #ffffff;
+
+  --color-canvas: #f7f7f5;
+  --color-overlay: rgba(15, 20, 32, 0.62);
+
+  /* -------------------------------------------------------
+     TEXT HIERARCHY
+  ------------------------------------------------------- */
+
+  --color-text-primary: var(--color-ink);
+  --color-text-secondary: #747987;
+  --color-text-tertiary: #929da7;
+  --color-text-disabled: #aab0bb;
+
+  /* -------------------------------------------------------
+     PROJECT BRAND COLORS
+  ------------------------------------------------------- */
+
   --brand-ewano: #00a693;
   --brand-postex: #01a0e1;
   --brand-vardast: #f15b22;
   --brand-itsaaz: #3f51b5;
 
-  /* Typography */
+  --brand-ewano-soft: #e5f5f2;
+  --brand-postex-soft: #e7f5fb;
+  --brand-vardast-soft: #fff0e9;
+  --brand-itsaaz-soft: #eceefe;
+
+  /* -------------------------------------------------------
+     PROJECT SURFACES
+  ------------------------------------------------------- */
+
+  --color-project-postex-bg: #f7fafc;
+  --color-project-vardast-bg: #fcf9f7;
+  --color-project-itsaaz-bg: #f8f9fd;
+
+  /* -------------------------------------------------------
+     TYPOGRAPHY
+  ------------------------------------------------------- */
+
   --font-fa: 'IRANYekanX', sans-serif;
   --font-en: 'IRANYekanX', sans-serif;
+
   --font-size-display: clamp(2.75rem, 5.2vw, 5.25rem);
   --font-size-h1: clamp(2rem, 3.4vw, 3rem);
   --font-size-h2: clamp(1.375rem, 2.2vw, 2rem);
   --font-size-h3: clamp(1.125rem, 1.45vw, 1.375rem);
+
+  --font-size-body-lg: clamp(1rem, 1.25vw, 1.1875rem);
   --font-size-body: clamp(0.875rem, 1.05vw, 1rem);
   --font-size-small: 0.8125rem;
   --font-size-caption: 0.6875rem;
+  --font-size-micro: 0.625rem;
 
-  /* Layout */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  --line-height-tight: 1.3;
+  --line-height-heading: 1.45;
+  --line-height-body: 1.9;
+  --line-height-relaxed: 2;
+
+  --tracking-tight: -0.035em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.06em;
+  --tracking-wider: 0.12em;
+
+  /* -------------------------------------------------------
+     SPACING — 4PX BASE UNIT
+  ------------------------------------------------------- */
+
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* -------------------------------------------------------
+     LAYOUT
+  ------------------------------------------------------- */
+
   --container-width: 1440px;
+
   --content-gutter: clamp(20px, 4vw, 56px);
-  --page-padding: max(var(--content-gutter), calc((100vw - var(--container-width)) / 2));
+  --page-padding: max(
+    var(--content-gutter),
+    calc((100vw - var(--container-width)) / 2)
+  );
+
   --slide-padding-block: clamp(24px, 3vw, 44px);
+
   --header-height: 76px;
   --footer-height: 76px;
 
-  /* Shared shape scale */
+  /* -------------------------------------------------------
+     SHARED SHAPE SCALE
+  ------------------------------------------------------- */
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
   --radius-control: 12px;
   --radius-media: 16px;
   --radius-card: 24px;
   --radius-panel: 32px;
   --radius-pill: 999px;
 
-  /* Shared elevation */
+  /* -------------------------------------------------------
+     ELEVATION
+  ------------------------------------------------------- */
+
+  --shadow-none: none;
   --shadow-card: 0 12px 36px rgba(32, 35, 43, 0.055);
   --shadow-panel: 0 20px 56px rgba(32, 35, 43, 0.09);
+  --shadow-floating: 0 24px 70px rgba(32, 35, 43, 0.16);
 
-  /* Motion */
+  /* -------------------------------------------------------
+     BORDERS
+  ------------------------------------------------------- */
+
+  --border-width: 1px;
+  --border-standard: 1px solid var(--color-border);
+  --border-strong: 1px solid var(--color-border-strong);
+
+  /* -------------------------------------------------------
+     MOTION
+  ------------------------------------------------------- */
+
   --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
-  --transition-standard: 240ms var(--ease-standard);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
 
-  /* Backward-compatible aliases for existing slide styles during migration */
+  --duration-fast: 160ms;
+  --duration-standard: 240ms;
+  --duration-slow: 360ms;
+
+  --transition-standard: var(--duration-standard) var(--ease-standard);
+
+  /* -------------------------------------------------------
+     Z-INDEX
+  ------------------------------------------------------- */
+
+  --z-base: 0;
+  --z-content: 1;
+  --z-header: 30;
+  --z-footer: 30;
+  --z-dropdown: 100;
+  --z-modal: 1000;
+  --z-lightbox: 9999;
+
+  /* -------------------------------------------------------
+     BACKWARD COMPATIBILITY
+     Existing slide styles continue working during migration.
+  ------------------------------------------------------- */
+
   --color-primary-dark: var(--color-primary-strong);
   --color-primary-light: var(--color-primary-soft);
+
   --color-sage: #d9e3dc;
   --color-soft-blue: #a9b5d0;
   --color-warm: #eeeae3;
-  --radius-sm: var(--radius-control);
+
   --radius-md: var(--radius-media);
   --radius-lg: var(--radius-card);
   --radius-xl: var(--radius-card);
+
   --shadow-soft: var(--shadow-card);
+
   --ease: var(--ease-standard);
   --transition: var(--transition-standard);
 }
+
+/* =========================================================
+   RESPONSIVE TOKENS
+   ========================================================= */
 
 @media (max-width: 900px) {
   :root {
@@ -81,8 +226,12 @@
   :root {
     --header-height: 64px;
     --footer-height: 68px;
+
     --content-gutter: 20px;
     --slide-padding-block: 22px;
+
+    --radius-card: 20px;
+    --radius-panel: 24px;
   }
 }
 

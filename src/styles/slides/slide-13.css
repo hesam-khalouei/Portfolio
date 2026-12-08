@@ -7,8 +7,8 @@
   min-height: 100%;
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
-  background: #fcf9f7;
-  color: var(--color-ink, #20242b);
+  background: var(--color-project-vardast-bg, #fcf9f7);
+  color: var(--color-ink);
 }
 
 .vardast-intro *,
@@ -32,7 +32,7 @@
   justify-content: space-between;
   gap: 20px;
   padding-bottom: 18px;
-  border-bottom: 1px solid #eee5df;
+  border-bottom: var(--border-standard);
 }
 
 .vardast-intro__eyebrow {
@@ -43,7 +43,7 @@
 }
 
 .vardast-intro__period {
-  color: #8e827c;
+  color: var(--color-muted);
   font-size: 12px;
   font-weight: 600;
 }
@@ -94,7 +94,7 @@
 .vardast-intro__description {
   max-width: 450px;
   margin: 20px 0 0;
-  color: #796f69;
+  color: var(--color-ink-soft);
   font-size: clamp(14px, 1.25vw, 17px);
   line-height: 2.1;
 }
@@ -109,13 +109,13 @@
 }
 
 .vardast-intro__role-label {
-  color: #a09690;
+  color: var(--color-muted);
   font-size: 11px;
   font-weight: 650;
 }
 
 .vardast-intro__role strong {
-  color: #302a27;
+  color: var(--color-ink);
   font-size: 16px;
   font-weight: 800;
   direction: ltr;
@@ -132,9 +132,9 @@
 .vardast-intro__tags span {
   padding: 8px 12px;
   border: 1px solid #f0e1d9;
-  border-radius: 999px;
-  background: #fff;
-  color: #766b65;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-ink-soft);
   font-size: 11px;
   font-weight: 650;
   white-space: nowrap;
@@ -168,8 +168,8 @@
   position: absolute;
   overflow: hidden;
   border: 1px solid rgba(235, 220, 211, 0.95);
-  border-radius: 18px;
-  background: #fff;
+  border-radius: var(--radius-media);
+  background: var(--color-surface);
   box-shadow: 0 24px 65px rgba(85, 47, 27, 0.12);
 }
 
@@ -187,7 +187,7 @@
   top: 9px;
   right: 12px;
   padding: 5px 8px;
-  border-radius: 6px;
+  border-radius: var(--radius-xs);
   background: rgba(255, 255, 255, 0.94);
   color: var(--vardast-dark);
   font-size: 8px;
@@ -240,8 +240,8 @@
   justify-content: space-between;
   gap: 16px;
   padding-top: 16px;
-  border-top: 1px solid #eee5df;
-  color: #a09690;
+  border-top: var(--border-standard);
+  color: var(--color-muted);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.08em;
@@ -272,9 +272,9 @@
   }
 }
 
-/* Mobile */
+/* Mobile & Compact Tablet */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .vardast-intro {
     padding: 24px 16px 28px;
   }
@@ -283,6 +283,14 @@
     align-items: flex-start;
     flex-direction: column;
     gap: 8px;
+  }
+
+  .vardast-intro__eyebrow {
+    font-size: 10px;
+  }
+
+  .vardast-intro__period {
+    font-size: 12px;
   }
 
   .vardast-intro__main {
@@ -299,19 +307,30 @@
 
   .vardast-intro__brand {
     margin-bottom: 18px;
+    font-size: 13px;
   }
 
   .vardast-intro__title {
-    font-size: clamp(30px, 8vw, 40px);
+    font-size: clamp(30px, 7vw, 40px);
+    line-height: 1.5;
   }
 
   .vardast-intro__description {
     margin-top: 12px;
     font-size: 13px;
+    line-height: 2;
   }
 
   .vardast-intro__role {
     margin-top: 20px;
+  }
+
+  .vardast-intro__role-label {
+    font-size: 11px;
+  }
+
+  .vardast-intro__role strong {
+    font-size: 15px;
   }
 
   .vardast-intro__tags {
@@ -321,12 +340,20 @@
 
   .vardast-intro__tags span {
     padding: 7px 10px;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .vardast-intro__visual {
     width: 100%;
     min-height: 330px;
+  }
+
+  .vardast-intro__panel {
+    border-radius: 14px;
+  }
+
+  .vardast-intro__panel-label {
+    font-size: 9px;
   }
 
   .vardast-intro__panel--client {
@@ -350,7 +377,8 @@
   .vardast-intro__bottom {
     flex-wrap: wrap;
     gap: 10px;
-    font-size: 9px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
   }
 }
 
@@ -361,5 +389,9 @@
 
   .vardast-intro__panel {
     border-radius: 12px;
+  }
+
+  .vardast-intro__panel-label {
+    font-size: 8px;
   }
 }

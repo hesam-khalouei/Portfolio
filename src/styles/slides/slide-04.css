@@ -7,7 +7,9 @@
   padding-bottom: 24px;
 }
 
-/* Header */
+/* =========================================================
+   HEADER
+   ========================================================= */
 
 .expertise-header {
   display: grid;
@@ -59,7 +61,7 @@
 
 .expertise-intro-label {
   color: var(--color-primary);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.14em;
   direction: ltr;
@@ -72,7 +74,9 @@
   line-height: 2.2;
 }
 
-/* Section heading */
+/* =========================================================
+   SECTION HEADING
+   ========================================================= */
 
 .expertise-section-heading {
   display: flex;
@@ -92,10 +96,12 @@
 
 .expertise-section-heading > span {
   color: var(--color-muted);
-  font-size: 11px;
+  font-size: 12px;
 }
 
-/* Expertise grid */
+/* =========================================================
+   EXPERTISE GRID
+   ========================================================= */
 
 .expertise-grid {
   display: grid;
@@ -179,7 +185,7 @@
 
 .expertise-card-english {
   color: var(--color-muted);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.11em;
   text-align: left;
@@ -204,7 +210,7 @@
   max-width: 420px;
   margin: 0;
   color: var(--color-ink-soft);
-  font-size: clamp(11px, 0.9vw, 13px);
+  font-size: clamp(13px, 0.9vw, 14px);
   line-height: 2;
 }
 
@@ -222,7 +228,7 @@
   border: 1px solid rgba(79, 102, 156, 0.17);
   border-radius: 999px;
   color: var(--color-primary-dark);
-  font-size: 8px;
+  font-size: 10px;
   line-height: 1.5;
   direction: ltr;
 }
@@ -240,7 +246,9 @@
   pointer-events: none;
 }
 
-/* Footer */
+/* =========================================================
+   FOOTER
+   ========================================================= */
 
 .expertise-footer {
   display: flex;
@@ -301,7 +309,9 @@
   direction: ltr;
 }
 
-/* Tablet */
+/* =========================================================
+   TABLET
+   ========================================================= */
 
 @media (max-width: 900px) {
   .expertise-header {
@@ -315,7 +325,7 @@
 
   .expertise-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 11px;
+    gap: 14px;
   }
 
   .expertise-card,
@@ -330,27 +340,37 @@
   }
 }
 
-/* Mobile */
+/* =========================================================
+   MOBILE
+   ========================================================= */
 
-@media (max-width: 600px) {
+@media (max-width: 760px) {
   .expertise-slide {
     gap: 22px;
     padding-bottom: 20px;
   }
 
   .expertise-eyebrow {
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .expertise-title {
     margin-top: 14px;
-    font-size: clamp(32px, 9vw, 43px);
+    font-size: clamp(32px, 8vw, 43px);
     line-height: 1.55;
+  }
+
+  .expertise-intro {
+    padding-bottom: 0;
+  }
+
+  .expertise-intro-label {
+    font-size: 10px;
   }
 
   .expertise-intro p {
     margin-top: 8px;
-    font-size: 12px;
+    font-size: 13px;
     line-height: 2;
   }
 
@@ -362,16 +382,16 @@
   }
 
   .expertise-section-heading h2 {
-    font-size: 17px;
+    font-size: 18px;
   }
 
   .expertise-section-heading > span {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .expertise-grid {
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 12px;
   }
 
   .expertise-card,
@@ -380,32 +400,36 @@
   .expertise-card:last-child {
     grid-column: auto;
     min-height: 0;
-    padding: 19px;
+    padding: 21px;
     border-radius: var(--radius-lg);
   }
 
   .expertise-card-body {
-    margin-top: 19px;
+    margin-top: 18px;
   }
 
   .expertise-card-body h3 {
-    margin-bottom: 7px;
+    margin-bottom: 8px;
     font-size: 20px;
   }
 
   .expertise-card-body p {
-    font-size: 12px;
+    font-size: 13px;
     line-height: 2;
   }
 
   .expertise-card-keywords {
-    gap: 6px;
+    gap: 7px;
     margin-top: 14px;
   }
 
   .expertise-card-keywords span {
-    padding: 5px 8px;
-    font-size: 8px;
+    padding: 5px 9px;
+    font-size: 10px;
+  }
+
+  .expertise-card-english {
+    font-size: 9px;
   }
 
   .expertise-card-watermark {
@@ -424,23 +448,42 @@
   }
 
   .expertise-footer p strong {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .expertise-footer p span {
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.8;
   }
 
   .expertise-footer-index {
-    font-size: 9px;
+    font-size: 10px;
   }
 }
 
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
 @media (max-width: 360px) {
+  .expertise-card {
+    padding: 17px;
+  }
+
   .expertise-card-english {
-    font-size: 7px;
-    letter-spacing: 0.08em;
+    font-size: 8px;
+  }
+
+  .expertise-card-body h3 {
+    font-size: 19px;
+  }
+
+  .expertise-card-body p {
+    font-size: 12px;
+  }
+
+  .expertise-card-keywords span {
+    font-size: 9px;
   }
 
   .expertise-footer-index {

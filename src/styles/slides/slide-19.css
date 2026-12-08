@@ -1,14 +1,20 @@
+/* =========================================================
+   SLIDE 19 — SELECTED PROJECTS
+   Layout only — shared card styles live in unification.css
+   ========================================================= */
+
 .selected-projects {
-  --portfolio-accent: #4f669c;
+  --portfolio-accent: var(--color-primary);
 
   width: 100%;
-  min-height: 100%;
-  padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
-  overflow: hidden;
-  background: #f7f8fa;
-  color: var(--color-ink, #20242b);
+  min-width: 0;
+  padding-inline: clamp(20px, 5vw, 80px);
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  box-sizing: border-box;
 }
 
+.selected-projects,
 .selected-projects *,
 .selected-projects *::before,
 .selected-projects *::after {
@@ -16,12 +22,14 @@
 }
 
 .selected-projects__container {
-  width: 100%;
-  max-width: 1240px;
-  margin-inline: auto;
   display: flex;
   flex-direction: column;
   gap: clamp(28px, 4vw, 48px);
+
+  width: 100%;
+  max-width: 1240px;
+  min-width: 0;
+  margin-inline: auto;
 }
 
 .selected-projects__header {
@@ -29,142 +37,53 @@
   align-items: flex-end;
   justify-content: space-between;
   gap: 20px;
+  min-width: 0;
+}
+
+.selected-projects__header > div {
+  min-width: 0;
 }
 
 .selected-projects__eyebrow {
   color: var(--portfolio-accent);
-  font-size: 10px;
-  font-weight: 850;
-  letter-spacing: 0.12em;
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: 0.1em;
 }
 
 .selected-projects__title {
   margin: 10px 0 8px;
-  font-size: clamp(26px, 3vw, 40px);
-  line-height: 1.5;
-  font-weight: 850;
-  letter-spacing: -0.04em;
 }
 
 .selected-projects__description {
   max-width: 700px;
   margin: 0;
-  color: #777d89;
-  font-size: clamp(13px, 1.1vw, 15px);
-  line-height: 2;
+  color: var(--color-muted);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
 }
 
 .selected-projects__index {
   flex: 0 0 auto;
-  color: #969ba5;
-  font-size: 12px;
-  font-weight: 750;
+  color: var(--color-muted);
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-bold);
   direction: ltr;
 }
 
 .selected-projects__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
   gap: clamp(18px, 2.5vw, 30px);
-}
-
-.selected-projects__card {
   min-width: 0;
-  padding: clamp(14px, 1.8vw, 20px);
-  border: 1px solid #e7e9ee;
-  border-radius: var(--radius-xl, 24px);
-  background: #fff;
-  box-shadow: 0 14px 38px rgba(30, 40, 60, 0.045);
-}
-
-.selected-projects__card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 2px 2px 14px;
-}
-
-.selected-projects__number {
-  color: var(--portfolio-accent);
-  font-size: 12px;
-  font-weight: 900;
-  direction: ltr;
-}
-
-.selected-projects__category {
-  color: #9298a5;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  direction: ltr;
-}
-
-.selected-projects__image {
-  width: 100%;
-  height: clamp(230px, 26vw, 340px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  border-radius: var(--radius-lg, 16px);
-  background: #f0f2f6;
-}
-
-.selected-projects__image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
-}
-
-.selected-projects__image--insurance {
-  background: #f4f2f0;
-}
-
-.selected-projects__image--municipality {
-  background: #eef1f5;
-}
-
-.selected-projects__card-info {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 18px 3px 3px;
-}
-
-.selected-projects__project-label {
-  color: #9a9eaa;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-}
-
-.selected-projects__card-info h3 {
-  margin: 6px 0 0;
-  font-size: clamp(19px, 2vw, 25px);
-  font-weight: 850;
-}
-
-.selected-projects__arrow {
-  display: grid;
-  place-items: center;
-  width: 38px;
-  height: 38px;
-  flex: 0 0 38px;
-  border: 1px solid #e7e9ee;
-  border-radius: 50%;
-  color: var(--portfolio-accent);
-  font-size: 17px;
-  direction: ltr;
 }
 
 .selected-projects__bottom {
   display: flex;
   align-items: center;
   gap: 12px;
+  min-width: 0;
 }
 
 .selected-projects__bottom-line {
@@ -176,45 +95,46 @@
 
 .selected-projects__bottom p {
   margin: 0;
-  color: #777d89;
-  font-size: 12px;
-  line-height: 1.9;
+  color: var(--color-muted);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-body);
 }
 
 .selected-projects__footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 12px 16px;
   padding-top: 13px;
-  border-top: 1px solid #e7e9ee;
-  color: #969ba5;
-  font-size: 10px;
-  font-weight: 750;
-  letter-spacing: 0.08em;
+  border-top: var(--border-standard);
+  color: var(--color-muted);
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-bold);
+  letter-spacing: 0.06em;
 }
 
-/* Tablet */
+/* TABLET */
 
 @media (max-width: 900px) {
   .selected-projects {
-    padding: 30px 24px;
+    padding-inline: 24px;
+  }
+
+  .selected-projects__container {
+    gap: 30px;
   }
 
   .selected-projects__grid {
     gap: 16px;
   }
-
-  .selected-projects__image {
-    height: 250px;
-  }
 }
 
-/* Mobile */
+/* MOBILE & COMPACT TABLET */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .selected-projects {
-    padding: 24px 16px 28px;
+    padding-inline: 16px;
   }
 
   .selected-projects__container {
@@ -227,41 +147,56 @@
     gap: 10px;
   }
 
+  .selected-projects__eyebrow {
+    font-size: 10px;
+  }
+
   .selected-projects__title {
-    font-size: 25px;
+    font-size: clamp(25px, 6vw, 32px);
+  }
+
+  .selected-projects__description {
+    font-size: 13px;
+    line-height: 2;
   }
 
   .selected-projects__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 16px;
   }
 
-  .selected-projects__card {
-    padding: 12px;
-    border-radius: 18px;
+  .selected-projects__bottom {
+    align-items: flex-start;
+    gap: 10px;
   }
 
-  .selected-projects__image {
-    height: 230px;
-    border-radius: 12px;
-  }
-
-  .selected-projects__card-info {
-    padding-top: 14px;
-  }
-
-  .selected-projects__card-info h3 {
-    font-size: 20px;
+  .selected-projects__bottom p {
+    font-size: 12px;
   }
 
   .selected-projects__footer {
-    flex-wrap: wrap;
-    font-size: 9px;
+    align-items: flex-start;
+    gap: 10px 16px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
   }
 }
 
 @media (max-width: 380px) {
-  .selected-projects__image {
-    height: 190px;
+  .selected-projects__container {
+    gap: 20px;
+  }
+
+  .selected-projects__grid {
+    gap: 14px;
+  }
+
+  .selected-projects__bottom-line {
+    width: 22px;
+    flex-basis: 22px;
+  }
+
+  .selected-projects__bottom p {
+    font-size: 11px;
   }
 }

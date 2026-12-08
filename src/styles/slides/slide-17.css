@@ -293,22 +293,30 @@
   }
 
   .hamrah-hushmand__visual {
-    min-height: 360px;
+    min-height: 390px;
+  }
+
+  .hamrah-hushmand__screen {
+    width: clamp(125px, 17vw, 175px);
+    height: auto;
   }
 
   .hamrah-hushmand__screen--front {
-    height: 290px;
+    left: 17%;
+    top: 8%;
+    transform: rotate(-5deg);
   }
 
   .hamrah-hushmand__screen--back {
-    height: 240px;
-    transform: translateX(95px) translateY(24px) rotate(5deg);
+    left: 47%;
+    top: 17%;
+    transform: rotate(6deg) scale(0.9);
   }
 }
 
-/* Mobile */
+/* Mobile & Compact Tablet */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .hamrah-hushmand {
     padding: 24px 16px 28px;
   }
@@ -323,12 +331,21 @@
     gap: 10px;
   }
 
+  .hamrah-hushmand__eyebrow,
+  .hamrah-hushmand__section-label {
+    font-size: 10px;
+  }
+
   .hamrah-hushmand__title {
-    font-size: 25px;
+    font-size: clamp(25px, 6vw, 32px);
+  }
+
+  .hamrah-hushmand__description {
+    font-size: 13px;
   }
 
   .hamrah-hushmand__main {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 22px;
   }
 
@@ -337,57 +354,55 @@
   }
 
   .hamrah-hushmand__problem h3 {
-    font-size: 26px;
+    font-size: clamp(25px, 6vw, 30px);
+  }
+
+  .hamrah-hushmand__problem p {
+    font-size: 13px;
+  }
+
+  .hamrah-hushmand__services {
+    gap: 13px;
+  }
+
+  .hamrah-hushmand__service {
+    gap: 12px;
+    padding-bottom: 12px;
+  }
+
+  .hamrah-hushmand__service-number {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+    font-size: 11px;
+  }
+
+  .hamrah-hushmand__service strong {
+    font-size: 14px;
+  }
+
+  .hamrah-hushmand__service div span {
+    font-size: 12px;
+  }
+
+  .hamrah-hushmand__role {
+    max-width: none;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .hamrah-hushmand__role span {
+    font-size: 10px;
+  }
+
+  .hamrah-hushmand__role strong {
+    font-size: 13px;
   }
 
   .hamrah-hushmand__visual {
-    min-height: 330px;
-    margin-top: 4px;
-  }
-
-  .hamrah-hushmand__screen--front {
-    width: 45%;
-    max-width: 190px;
-    height: 280px;
-    transform: translateX(-12px);
-  }
-
-  .hamrah-hushmand__screen--back {
-    width: 40%;
-    max-width: 170px;
-    height: 230px;
-    transform: translateX(90px) translateY(22px) rotate(5deg);
-  }
-
-  .hamrah-hushmand__visual-caption {
-    right: 0;
-    bottom: 0;
-  }
-
-  .hamrah-hushmand__footer {
-    flex-wrap: wrap;
-    font-size: 9px;
-  }
-}
-
-@media (max-width: 380px) {
-  .hamrah-hushmand__visual {
-    min-height: 290px;
-  }
-
-  .hamrah-hushmand__screen--front {
-    height: 245px;
-  }
-
-  .hamrah-hushmand__screen--back {
-    height: 205px;
-    transform: translateX(75px) translateY(18px) rotate(5deg);
-  }
-}
-@media (max-width: 640px) {
-  .hamrah-hushmand__visual {
-    min-height: 340px;
     width: 100%;
+    min-height: 340px;
+    margin-top: 0;
     overflow: hidden;
   }
 
@@ -396,21 +411,83 @@
     height: auto;
   }
 
-  .hamrah-hushmand__screen img {
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-  }
-
   .hamrah-hushmand__screen--front {
-    left: 18%;
-    top: 8%;
+    left: 16%;
+    top: 6%;
     transform: rotate(-4deg);
   }
 
   .hamrah-hushmand__screen--back {
-    left: 48%;
-    top: 18%;
+    left: 49%;
+    top: 17%;
     transform: rotate(5deg) scale(0.92);
+  }
+
+  .hamrah-hushmand__visual-caption {
+    right: 0;
+    bottom: 0;
+    gap: 9px;
+    padding: 10px 12px;
+  }
+
+  .hamrah-hushmand__visual-caption strong {
+    font-size: 12px;
+  }
+
+  .hamrah-hushmand__visual-caption small {
+    font-size: 10px;
+  }
+
+  .hamrah-hushmand__footer {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
+  }
+}
+
+@media (max-width: 480px) {
+  .hamrah-hushmand__visual {
+    min-height: 320px;
+  }
+
+  .hamrah-hushmand__screen {
+    width: clamp(120px, 36vw, 145px);
+  }
+
+  .hamrah-hushmand__screen--front {
+    left: 12%;
+    top: 5%;
+  }
+
+  .hamrah-hushmand__screen--back {
+    left: 48%;
+    top: 16%;
+  }
+}
+
+@media (max-width: 380px) {
+  .hamrah-hushmand__visual {
+    min-height: 290px;
+  }
+
+  .hamrah-hushmand__screen {
+    width: 125px;
+  }
+
+  .hamrah-hushmand__screen--front {
+    left: 10%;
+  }
+
+  .hamrah-hushmand__screen--back {
+    left: 47%;
+  }
+
+  .hamrah-hushmand__visual-caption {
+    padding: 9px 10px;
+  }
+
+  .hamrah-hushmand__visual-caption strong {
+    font-size: 11px;
   }
 }

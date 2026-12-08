@@ -256,13 +256,13 @@
   }
 
   .itsaaz-platforms__project-type {
-    font-size: 7px;
+    font-size: 9px;
   }
 }
 
-/* Mobile */
+/* Mobile & Compact Tablet */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .itsaaz-platforms {
     padding: 24px 16px 28px;
   }
@@ -277,17 +277,25 @@
     gap: 10px;
   }
 
+  .itsaaz-platforms__eyebrow {
+    font-size: 10px;
+  }
+
   .itsaaz-platforms__title {
-    font-size: 25px;
+    font-size: clamp(25px, 6vw, 32px);
+  }
+
+  .itsaaz-platforms__description {
+    font-size: 13px;
   }
 
   .itsaaz-platforms__projects {
-    grid-template-columns: 1fr;
-    gap: 14px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
   }
 
   .itsaaz-platforms__project {
-    padding: 16px;
+    padding: 18px;
     border-radius: 18px;
   }
 
@@ -295,34 +303,95 @@
     min-height: auto;
   }
 
+  .itsaaz-platforms__project-number {
+    font-size: 10px;
+  }
+
   .itsaaz-platforms__project-header h3 {
     font-size: 22px;
   }
 
+  .itsaaz-platforms__project-header p {
+    font-size: 12px;
+  }
+
+  .itsaaz-platforms__project-type {
+    font-size: 9px;
+    padding: 7px 9px;
+  }
+
   .itsaaz-platforms__project-visual {
-    height: 200px;
+    height: clamp(180px, 42vw, 230px);
+    margin-top: 16px;
+    padding: 12px;
+  }
+
+  .itsaaz-platforms__project-description {
     margin-top: 14px;
   }
 
   .itsaaz-platforms__project-description p {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .itsaaz-platforms__metric {
-    margin-top: 14px;
+    margin-top: 16px;
+    padding: 13px 14px;
+  }
+
+  .itsaaz-platforms__metric-value {
+    font-size: clamp(30px, 7vw, 38px);
+  }
+
+  .itsaaz-platforms__metric strong {
+    font-size: 12px;
+  }
+
+  .itsaaz-platforms__metric div span {
+    font-size: 11px;
+  }
+
+  .itsaaz-platforms__bottom-note {
+    align-items: flex-start;
+    gap: 10px;
   }
 
   .itsaaz-platforms__bottom-note p {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .itsaaz-platforms__footer {
     flex-wrap: wrap;
-    font-size: 9px;
+    gap: 10px 16px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
+  }
+}
+
+@media (max-width: 480px) {
+  .itsaaz-platforms__project {
+    padding: 16px;
+  }
+
+  .itsaaz-platforms__project-header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .itsaaz-platforms__project-type {
+    align-self: flex-start;
+  }
+
+  .itsaaz-platforms__project-visual {
+    height: 190px;
   }
 }
 
 @media (max-width: 380px) {
+  .itsaaz-platforms__project {
+    padding: 14px;
+  }
+
   .itsaaz-platforms__project-header {
     flex-direction: column;
   }
@@ -331,7 +400,20 @@
     align-self: flex-start;
   }
 
+  .itsaaz-platforms__project-visual {
+    height: 175px;
+  }
+
+  .itsaaz-platforms__metric {
+    gap: 10px;
+    padding: 12px;
+  }
+
   .itsaaz-platforms__metric-value {
-    font-size: 30px;
+    font-size: 29px;
+  }
+
+  .itsaaz-platforms__metric strong {
+    font-size: 11px;
   }
 }

@@ -346,3 +346,10 @@
     gap: 10px;
   }
 }
+
+@media (max-width: 640px) {
+  .ewano-impact__footer {
+    font-size: 10px;
+    letter-spacing: 0.05em;
+  }
+}
