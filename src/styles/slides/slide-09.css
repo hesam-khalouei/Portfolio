@@ -8,7 +8,7 @@
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
   background: #f7fafc;
-  color: var(--color-ink, #20242b);
+  color: var(--color-ink);
 }
 
 .postex-intro *,
@@ -32,7 +32,7 @@
   justify-content: space-between;
   gap: 20px;
   padding-bottom: 18px;
-  border-bottom: 1px solid #e3eaf0;
+  border-bottom: var(--border-standard);
 }
 
 .postex-intro__eyebrow {
@@ -43,7 +43,7 @@
 }
 
 .postex-intro__period {
-  color: #7c8792;
+  color: var(--color-muted);
   font-size: 12px;
   font-weight: 600;
 }
@@ -94,7 +94,7 @@
 .postex-intro__description {
   max-width: 450px;
   margin: 20px 0 0;
-  color: #687684;
+  color: var(--color-ink-soft);
   font-size: clamp(14px, 1.25vw, 17px);
   line-height: 2.1;
 }
@@ -109,13 +109,13 @@
 }
 
 .postex-intro__role-label {
-  color: #89939e;
+  color: var(--color-muted);
   font-size: 11px;
   font-weight: 650;
 }
 
 .postex-intro__role strong {
-  color: #27333d;
+  color: var(--color-ink);
   font-size: 16px;
   font-weight: 800;
   direction: ltr;
@@ -132,9 +132,9 @@
 .postex-intro__tags span {
   padding: 8px 12px;
   border: 1px solid #dceaf1;
-  border-radius: 999px;
-  background: #fff;
-  color: #61717d;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-ink-soft);
   font-size: 11px;
   font-weight: 650;
   white-space: nowrap;
@@ -168,8 +168,8 @@
   position: absolute;
   overflow: hidden;
   border: 1px solid rgba(215, 228, 236, 0.9);
-  border-radius: 20px;
-  background: #fff;
+  border-radius: var(--radius-media);
+  background: var(--color-surface);
   box-shadow: 0 24px 65px rgba(24, 61, 82, 0.12);
 }
 
@@ -214,7 +214,7 @@
   top: 9px;
   right: 12px;
   padding: 5px 8px;
-  border-radius: 6px;
+  border-radius: var(--radius-xs);
   background: rgba(255, 255, 255, 0.9);
   color: var(--postex-accent-dark);
   font-size: 8px;
@@ -239,8 +239,8 @@
   align-items: center;
   gap: 16px;
   padding-top: 16px;
-  border-top: 1px solid #e3eaf0;
-  color: #929da7;
+  border-top: var(--border-standard);
+  color: var(--color-muted);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.08em;
@@ -249,7 +249,7 @@
 .postex-intro__bottom-line {
   width: 28px;
   height: 3px;
-  border-radius: 10px;
+  border-radius: var(--radius-pill);
   background: var(--postex-accent);
 }
 
@@ -274,7 +274,7 @@
   }
 
   .postex-intro__image {
-    border-radius: 16px;
+    border-radius: var(--radius-media);
   }
 
   .postex-intro__title {

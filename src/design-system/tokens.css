@@ -32,6 +32,15 @@
   --color-overlay: rgba(15, 20, 32, 0.62);
 
   /* -------------------------------------------------------
+     TEXT HIERARCHY
+  ------------------------------------------------------- */
+
+  --color-text-primary: var(--color-ink);
+  --color-text-secondary: #747987;
+  --color-text-tertiary: #929da7;
+  --color-text-disabled: #aab0bb;
+
+  /* -------------------------------------------------------
      PROJECT BRAND COLORS
   ------------------------------------------------------- */
 
@@ -44,6 +53,14 @@
   --brand-postex-soft: #e7f5fb;
   --brand-vardast-soft: #fff0e9;
   --brand-itsaaz-soft: #eceefe;
+
+  /* -------------------------------------------------------
+     PROJECT SURFACES
+  ------------------------------------------------------- */
+
+  --color-project-postex-bg: #f7fafc;
+  --color-project-vardast-bg: #fcf9f7;
+  --color-project-itsaaz-bg: #f8f9fd;
 
   /* -------------------------------------------------------
      TYPOGRAPHY
@@ -135,11 +152,8 @@
   ------------------------------------------------------- */
 
   --shadow-none: none;
-
   --shadow-card: 0 12px 36px rgba(32, 35, 43, 0.055);
-
   --shadow-panel: 0 20px 56px rgba(32, 35, 43, 0.09);
-
   --shadow-floating: 0 24px 70px rgba(32, 35, 43, 0.16);
 
   /* -------------------------------------------------------

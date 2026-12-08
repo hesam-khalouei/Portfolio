@@ -1,13 +1,13 @@
 .postex-shipito {
-  --postex-accent: #01a0e1;
+  --postex-accent: var(--brand-postex);
   --postex-accent-dark: #087eae;
 
   width: 100%;
   min-height: 100%;
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
-  background: #f7fafc;
-  color: var(--color-ink, #20242b);
+  background: var(--color-project-postex-bg);
+  color: var(--color-text-primary);
 }
 
 .postex-shipito *,
@@ -31,7 +31,7 @@
   align-items: flex-end;
   gap: 20px;
   padding-bottom: 22px;
-  border-bottom: 1px solid #e3eaf0;
+  border-bottom: var(--border-standard);
 }
 
 .postex-shipito__eyebrow,
@@ -52,7 +52,7 @@
 
 .postex-shipito__number {
   flex: 0 0 auto;
-  color: #9aa7b1;
+  color: var(--color-text-tertiary);
   font-size: 12px;
   font-weight: 750;
   direction: ltr;
@@ -111,7 +111,7 @@
 }
 
 .postex-shipito__visual-label span {
-  color: #8496a3;
+  color: var(--color-muted);
   font-size: 8px;
   font-weight: 750;
   letter-spacing: 0.12em;
@@ -120,9 +120,9 @@
 .postex-shipito__screen {
   position: absolute;
   overflow: hidden;
-  border: 1px solid #dce8ee;
-  border-radius: 18px;
-  background: #fff;
+  border: var(--border-standard);
+  border-radius: var(--radius-media);
+  background: var(--color-surface);
   box-shadow: 0 24px 65px rgba(28, 66, 88, 0.14);
 }
 
@@ -177,6 +177,7 @@
 
 .postex-shipito__context h3 {
   margin: 8px 0 8px;
+  color: var(--color-text-primary);
   font-size: clamp(18px, 1.8vw, 24px);
   font-weight: 850;
   line-height: 1.6;
@@ -185,7 +186,7 @@
 .postex-shipito__context p {
   max-width: 420px;
   margin: 0;
-  color: #74818c;
+  color: var(--color-text-secondary);
   font-size: clamp(13px, 1.1vw, 15px);
   line-height: 2.1;
 }
@@ -193,7 +194,7 @@
 .postex-shipito__separator {
   width: 100%;
   height: 1px;
-  background: #e2eaf0;
+  background: var(--color-border);
 }
 
 .postex-shipito__outcome {
@@ -202,7 +203,7 @@
   gap: 14px;
   padding: 18px;
   border: 1px solid rgba(1, 160, 225, 0.2);
-  border-radius: 16px;
+  border-radius: var(--radius-media);
   background: #edf8fc;
 }
 
@@ -212,9 +213,9 @@
   height: 40px;
   display: grid;
   place-items: center;
-  border-radius: 12px;
+  border-radius: var(--radius-control);
   background: var(--postex-accent);
-  color: #fff;
+  color: var(--color-surface);
   font-size: 22px;
   font-weight: 800;
 }
@@ -233,6 +234,7 @@
 }
 
 .postex-shipito__outcome strong {
+  color: var(--color-text-primary);
   font-size: 14px;
   font-weight: 800;
   line-height: 1.8;
@@ -243,8 +245,8 @@
   justify-content: space-between;
   gap: 16px;
   padding-top: 15px;
-  border-top: 1px solid #e3eaf0;
-  color: #929da7;
+  border-top: var(--border-standard);
+  color: var(--color-text-tertiary);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.08em;

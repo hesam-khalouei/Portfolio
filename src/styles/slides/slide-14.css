@@ -8,7 +8,7 @@
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
   background: #fcf9f7;
-  color: var(--color-ink, #20242b);
+  color: var(--color-ink);
 }
 
 .vardast-research *,
@@ -52,14 +52,14 @@
 .vardast-research__description {
   max-width: 720px;
   margin: 0;
-  color: #796f69;
+  color: var(--color-ink-soft);
   font-size: clamp(13px, 1.1vw, 15px);
   line-height: 2;
 }
 
 .vardast-research__index {
   flex: 0 0 auto;
-  color: #a09690;
+  color: var(--color-muted);
   font-size: 12px;
   font-weight: 750;
   direction: ltr;
@@ -87,7 +87,7 @@
   padding: 12px;
   border: 1px solid #eee2da;
   border-radius: var(--radius-xl, 24px);
-  background: #fff;
+  background: var(--color-surface);
   box-shadow: 0 16px 42px rgba(85, 47, 27, 0.06);
 }
 
@@ -108,7 +108,7 @@
 }
 
 .vardast-research__visual-heading span:last-child {
-  color: #b7aaa2;
+  color: var(--color-muted);
 }
 
 .vardast-research__image {
@@ -129,7 +129,7 @@
 
 .vardast-research__visual figcaption {
   padding: 12px 3px 3px;
-  color: #786e68;
+  color: var(--color-ink-soft);
   font-size: 11px;
   font-weight: 650;
   line-height: 1.8;
@@ -142,7 +142,7 @@
   padding: clamp(18px, 2.2vw, 28px);
   border: 1px solid #eee2da;
   border-radius: var(--radius-xl, 24px);
-  background: #fff;
+  background: var(--color-surface);
 }
 
 .vardast-research__section-label {
@@ -177,7 +177,7 @@
 
 .vardast-research__step p {
   margin: 0;
-  color: #81766f;
+  color: var(--color-ink-soft);
   font-size: clamp(12px, 1vw, 13px);
   line-height: 2;
 }
@@ -196,7 +196,7 @@
   gap: 16px;
   padding-top: 14px;
   border-top: 1px solid #eee5df;
-  color: #a09690;
+  color: var(--color-muted);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.08em;

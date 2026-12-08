@@ -1,14 +1,14 @@
 .postex-ds {
-  --postex-accent: #01a0e1;
+  --postex-accent: var(--brand-postex);
   --postex-dark: #087eae;
-  --postex-soft: #eaf7fc;
+  --postex-soft: var(--brand-postex-soft);
 
   width: 100%;
   min-height: 100%;
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
-  background: #f7fafc;
-  color: var(--color-ink, #20242b);
+  background: var(--color-project-postex-bg);
+  color: var(--color-text-primary);
 }
 
 .postex-ds *,
@@ -52,14 +52,14 @@
 .postex-ds__description {
   max-width: 720px;
   margin: 0;
-  color: #71808c;
+  color: var(--color-text-secondary);
   font-size: clamp(13px, 1.1vw, 15px);
   line-height: 2;
 }
 
 .postex-ds__index {
   flex: 0 0 auto;
-  color: #9aa7b1;
+  color: var(--color-text-tertiary);
   font-size: 12px;
   font-weight: 750;
   direction: ltr;
@@ -76,9 +76,9 @@
 .postex-ds__visual {
   min-width: 0;
   padding: clamp(12px, 1.5vw, 18px);
-  border: 1px solid #dceaf1;
+  border: var(--border-standard);
   border-radius: var(--radius-xl, 24px);
-  background: #fff;
+  background: var(--color-surface);
   box-shadow: 0 18px 50px rgba(24, 65, 87, 0.07);
 }
 
@@ -88,7 +88,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  color: #8796a1;
+  color: var(--color-text-tertiary);
   font-size: 9px;
   font-weight: 850;
   letter-spacing: 0.1em;
@@ -111,7 +111,7 @@
   height: clamp(240px, 27vw, 360px);
   overflow: hidden;
   border-radius: var(--radius-lg, 16px);
-  background: #f3f8fa;
+  background: var(--brand-postex-soft);
 }
 
 .postex-ds__image img {
@@ -144,7 +144,7 @@
   place-items: center;
   width: 38px;
   height: 38px;
-  border-radius: 12px;
+  border-radius: var(--radius-control);
   background: var(--postex-soft);
   color: var(--postex-dark);
   font-size: 12px;
@@ -153,6 +153,7 @@
 
 .postex-ds__role h3 {
   margin: 7px 0;
+  color: var(--color-text-primary);
   font-size: clamp(19px, 1.8vw, 24px);
   font-weight: 850;
   direction: ltr;
@@ -161,14 +162,14 @@
 
 .postex-ds__role p {
   margin: 0;
-  color: #74818c;
+  color: var(--color-text-secondary);
   font-size: 13px;
   line-height: 2;
 }
 
 .postex-ds__divider {
   height: 1px;
-  background: #e2eaf0;
+  background: var(--color-border);
 }
 
 .postex-ds__focus {
@@ -198,6 +199,7 @@
 .postex-ds__focus-item strong {
   display: block;
   margin-bottom: 4px;
+  color: var(--color-text-primary);
   font-size: 14px;
   font-weight: 800;
   line-height: 1.8;
@@ -205,7 +207,7 @@
 
 .postex-ds__focus-item p {
   margin: 0;
-  color: #788590;
+  color: var(--color-text-secondary);
   font-size: 12px;
   line-height: 1.9;
 }
@@ -216,8 +218,8 @@
   justify-content: space-between;
   gap: 16px;
   padding-top: 14px;
-  border-top: 1px solid #e3eaf0;
-  color: #929da7;
+  border-top: var(--border-standard);
+  color: var(--color-text-tertiary);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.08em;

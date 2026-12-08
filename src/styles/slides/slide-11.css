@@ -1,14 +1,14 @@
 .postex-services {
-  --postex-accent: #01a0e1;
+  --postex-accent: var(--brand-postex);
   --postex-dark: #087eae;
-  --postex-soft: #eaf7fc;
+  --postex-soft: var(--brand-postex-soft);
 
   width: 100%;
   min-height: 100%;
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
-  background: #f7fafc;
-  color: var(--color-ink, #20242b);
+  background: var(--color-project-postex-bg);
+  color: var(--color-text-primary);
 }
 
 .postex-services *,
@@ -50,14 +50,14 @@
 
 .postex-services__description {
   margin: 0;
-  color: #71808c;
+  color: var(--color-text-secondary);
   font-size: clamp(13px, 1.1vw, 15px);
   line-height: 2;
 }
 
 .postex-services__index {
   flex: 0 0 auto;
-  color: #9aa7b1;
+  color: var(--color-text-tertiary);
   font-size: 12px;
   font-weight: 750;
   direction: ltr;
@@ -73,9 +73,9 @@
 .postex-services__project {
   min-width: 0;
   padding: clamp(18px, 2vw, 26px);
-  border: 1px solid #e1eaf0;
+  border: var(--border-standard);
   border-radius: var(--radius-xl, 24px);
-  background: #fff;
+  background: var(--color-surface);
   display: flex;
   flex-direction: column;
   gap: 15px;
@@ -96,7 +96,7 @@
 }
 
 .postex-services__type {
-  color: #8997a2;
+  color: var(--color-text-tertiary);
   font-size: 9px;
   font-weight: 850;
   letter-spacing: 0.1em;
@@ -111,14 +111,14 @@
 
 .postex-services__project-heading h3 {
   margin: 0;
-  color: #202d38;
+  color: var(--color-text-primary);
   font-size: clamp(22px, 2.2vw, 29px);
   font-weight: 900;
   direction: ltr;
 }
 
 .postex-services__project-subtitle {
-  color: #83909b;
+  color: var(--color-text-secondary);
   font-size: 12px;
   font-weight: 600;
 }
@@ -126,7 +126,7 @@
 .postex-services__project-description {
   min-height: 54px;
   margin: 0;
-  color: #6f7d88;
+  color: var(--color-text-secondary);
   font-size: clamp(12px, 1vw, 14px);
   line-height: 2;
 }
@@ -136,7 +136,7 @@
   height: clamp(150px, 17vw, 210px);
   overflow: hidden;
   border-radius: var(--radius-lg, 16px);
-  background: #f1f7fa;
+  background: var(--brand-postex-soft);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -156,8 +156,8 @@
   justify-content: space-between;
   gap: 12px;
   padding-top: 12px;
-  border-top: 1px solid #edf0f3;
-  color: #73818d;
+  border-top: var(--border-standard);
+  color: var(--color-text-secondary);
   font-size: 11px;
   font-weight: 700;
 }
@@ -193,7 +193,7 @@
 }
 
 .postex-services__impact-number span {
-  color: #5f7785;
+  color: var(--color-text-secondary);
   font-size: 12px;
   font-weight: 750;
 }
@@ -218,7 +218,7 @@
 .postex-services__impact-text p {
   max-width: 620px;
   margin: 6px 0 0;
-  color: #526b79;
+  color: var(--color-text-secondary);
   font-size: clamp(12px, 1.1vw, 14px);
   font-weight: 600;
   line-height: 2;
@@ -230,8 +230,8 @@
   justify-content: space-between;
   gap: 16px;
   padding-top: 14px;
-  border-top: 1px solid #e3eaf0;
-  color: #929da7;
+  border-top: var(--border-standard);
+  color: var(--color-text-tertiary);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.08em;

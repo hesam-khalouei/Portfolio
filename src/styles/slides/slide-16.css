@@ -7,8 +7,8 @@
   min-height: 100%;
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
-  background: #f8f9fd;
-  color: var(--color-ink, #20242b);
+  background: var(--color-project-itsaaz-bg, #f8f9fd);
+  color: var(--color-text-primary);
 }
 
 .itsaaz-intro *,
@@ -51,14 +51,14 @@
 .itsaaz-intro__description {
   max-width: 720px;
   margin: 0;
-  color: #747987;
+  color: var(--color-text-secondary);
   font-size: clamp(13px, 1.1vw, 15px);
   line-height: 2;
 }
 
 .itsaaz-intro__index {
   flex: 0 0 auto;
-  color: #969bad;
+  color: var(--color-text-tertiary);
   font-size: 12px;
   font-weight: 750;
   direction: ltr;
@@ -71,15 +71,15 @@
   gap: clamp(28px, 5vw, 64px);
   padding: clamp(24px, 3vw, 40px);
   overflow: hidden;
-  border: 1px solid #e5e8f6;
-  border-radius: var(--radius-xl, 24px);
+  border: var(--border-standard);
+  border-radius: var(--radius-card);
   background:
     radial-gradient(
       circle at 80% 30%,
       rgba(103, 119, 220, 0.13),
       transparent 40%
     ),
-    #fff;
+    var(--color-surface);
 }
 
 .itsaaz-intro__hero-copy {
@@ -115,7 +115,7 @@
 .itsaaz-intro__hero-copy > p {
   max-width: 440px;
   margin: 0;
-  color: #747987;
+  color: var(--color-text-secondary);
   font-size: clamp(13px, 1.05vw, 14px);
   line-height: 2.2;
 }
@@ -126,16 +126,16 @@
   gap: 6px;
   margin-top: 28px;
   padding-top: 18px;
-  border-top: 1px solid #e9eaf2;
+  border-top: var(--border-standard);
 }
 
 .itsaaz-intro__period span {
-  color: #9297a8;
+  color: var(--color-text-tertiary);
   font-size: 11px;
 }
 
 .itsaaz-intro__period strong {
-  color: #373d50;
+  color: var(--color-text-primary);
   font-size: 13px;
   font-weight: 800;
 }
@@ -155,7 +155,7 @@
   justify-content: center;
   align-items: center;
   overflow: hidden;
-  border-radius: var(--radius-xl, 24px);
+  border-radius: var(--radius-card);
   background: #f0f2ff;
 }
 
@@ -193,7 +193,7 @@
 }
 
 .itsaaz-intro__visual-caption small {
-  color: #9297a8;
+  color: var(--color-text-tertiary);
   font-size: 10px;
   direction: ltr;
 }
@@ -219,7 +219,7 @@
 }
 
 .itsaaz-intro__products-heading span:last-child {
-  color: #777d8e;
+  color: var(--color-text-secondary);
   font-size: 12px;
   font-weight: 700;
 }
@@ -233,9 +233,9 @@
 .itsaaz-intro__product {
   min-width: 0;
   overflow: hidden;
-  border: 1px solid #e6e8f2;
-  border-radius: var(--radius-lg, 18px);
-  background: #fff;
+  border: var(--border-standard);
+  border-radius: var(--radius-media);
+  background: var(--color-surface);
 }
 
 .itsaaz-intro__product-image {
@@ -254,7 +254,7 @@
   height: 100%;
   object-fit: contain;
   object-position: center;
-  border-radius: 8px;
+  border-radius: var(--radius-xs);
 }
 
 .itsaaz-intro__product-info {
@@ -276,7 +276,7 @@
 
 .itsaaz-intro__product-info p {
   margin: 0;
-  color: #858a9a;
+  color: var(--color-text-secondary);
   font-size: 11px;
   line-height: 1.9;
 }
@@ -287,8 +287,8 @@
   justify-content: space-between;
   gap: 16px;
   padding-top: 12px;
-  border-top: 1px solid #e8eaf2;
-  color: #969bad;
+  border-top: var(--border-standard);
+  color: var(--color-text-tertiary);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.08em;

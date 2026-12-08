@@ -7,8 +7,8 @@
   min-height: 100%;
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
   overflow: hidden;
-  background: #fcf9f7;
-  color: var(--color-ink, #20242b);
+  background: var(--color-project-vardast-bg, #fcf9f7);
+  color: var(--color-ink);
 }
 
 .vardast-intro *,
@@ -32,7 +32,7 @@
   justify-content: space-between;
   gap: 20px;
   padding-bottom: 18px;
-  border-bottom: 1px solid #eee5df;
+  border-bottom: var(--border-standard);
 }
 
 .vardast-intro__eyebrow {
@@ -43,7 +43,7 @@
 }
 
 .vardast-intro__period {
-  color: #8e827c;
+  color: var(--color-muted);
   font-size: 12px;
   font-weight: 600;
 }
@@ -94,7 +94,7 @@
 .vardast-intro__description {
   max-width: 450px;
   margin: 20px 0 0;
-  color: #796f69;
+  color: var(--color-ink-soft);
   font-size: clamp(14px, 1.25vw, 17px);
   line-height: 2.1;
 }
@@ -109,13 +109,13 @@
 }
 
 .vardast-intro__role-label {
-  color: #a09690;
+  color: var(--color-muted);
   font-size: 11px;
   font-weight: 650;
 }
 
 .vardast-intro__role strong {
-  color: #302a27;
+  color: var(--color-ink);
   font-size: 16px;
   font-weight: 800;
   direction: ltr;
@@ -132,9 +132,9 @@
 .vardast-intro__tags span {
   padding: 8px 12px;
   border: 1px solid #f0e1d9;
-  border-radius: 999px;
-  background: #fff;
-  color: #766b65;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-ink-soft);
   font-size: 11px;
   font-weight: 650;
   white-space: nowrap;
@@ -168,8 +168,8 @@
   position: absolute;
   overflow: hidden;
   border: 1px solid rgba(235, 220, 211, 0.95);
-  border-radius: 18px;
-  background: #fff;
+  border-radius: var(--radius-media);
+  background: var(--color-surface);
   box-shadow: 0 24px 65px rgba(85, 47, 27, 0.12);
 }
 
@@ -187,7 +187,7 @@
   top: 9px;
   right: 12px;
   padding: 5px 8px;
-  border-radius: 6px;
+  border-radius: var(--radius-xs);
   background: rgba(255, 255, 255, 0.94);
   color: var(--vardast-dark);
   font-size: 8px;
@@ -240,8 +240,8 @@
   justify-content: space-between;
   gap: 16px;
   padding-top: 16px;
-  border-top: 1px solid #eee5df;
-  color: #a09690;
+  border-top: var(--border-standard);
+  color: var(--color-muted);
   font-size: 10px;
   font-weight: 750;
   letter-spacing: 0.08em;
