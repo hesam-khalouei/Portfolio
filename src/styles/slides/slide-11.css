@@ -259,9 +259,13 @@
 
 /* Mobile */
 
-@media (max-width: 640px) {
+@media (max-width: 700px) {
   .postex-services {
     padding: 24px 16px 28px;
+  }
+
+  .postex-services__container {
+    gap: 22px;
   }
 
   .postex-services__header {
@@ -270,8 +274,16 @@
     gap: 10px;
   }
 
+  .postex-services__eyebrow {
+    font-size: 10px;
+  }
+
   .postex-services__title {
-    font-size: 25px;
+    font-size: clamp(25px, 6vw, 32px);
+  }
+
+  .postex-services__description {
+    font-size: 13px;
   }
 
   .postex-services__projects {
@@ -284,12 +296,29 @@
     gap: 13px;
   }
 
+  .postex-services__type {
+    font-size: 10px;
+  }
+
+  .postex-services__project-heading h3 {
+    font-size: 24px;
+  }
+
+  .postex-services__project-subtitle {
+    font-size: 12px;
+  }
+
   .postex-services__project-description {
     min-height: 0;
+    font-size: 13px;
   }
 
   .postex-services__image {
     height: 190px;
+  }
+
+  .postex-services__project-footer {
+    font-size: 11px;
   }
 
   .postex-services__impact {
@@ -314,9 +343,23 @@
     font-size: 42px;
   }
 
+  .postex-services__impact-number span {
+    font-size: 12px;
+  }
+
+  .postex-services__impact-label {
+    font-size: 10px;
+  }
+
+  .postex-services__impact-text p {
+    font-size: 13px;
+  }
+
   .postex-services__footer {
     flex-wrap: wrap;
-    font-size: 9px;
+    gap: 10px 16px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
   }
 }
 
@@ -329,5 +372,9 @@
     align-items: flex-start;
     flex-direction: column;
     gap: 4px;
+  }
+
+  .postex-services__impact-number strong {
+    font-size: 38px;
   }
 }

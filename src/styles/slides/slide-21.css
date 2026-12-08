@@ -1,12 +1,17 @@
+/* =========================================================
+   SLIDE 21 — FINAL / CONTACT
+   Independent visual identity — shared design tokens
+   ========================================================= */
+
 .final-page {
   --final-accent: #4f669c;
 
   width: 100%;
   min-height: 100%;
   padding: clamp(28px, 4vw, 64px) clamp(20px, 5vw, 80px);
-  overflow: hidden;
   background: #202a3b;
   color: #fff;
+  box-sizing: border-box;
 }
 
 .final-page *,
@@ -20,6 +25,7 @@
   max-width: 1240px;
   min-height: inherit;
   margin-inline: auto;
+
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -32,13 +38,14 @@
   justify-content: space-between;
   align-items: center;
   gap: 16px;
+  min-width: 0;
 }
 
 .final-page__header {
-  color: rgba(255, 255, 255, 0.48);
-  font-size: 10px;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
 }
 
 .final-page__main {
@@ -48,20 +55,22 @@
   align-items: center;
   gap: clamp(30px, 6vw, 90px);
   padding-block: 40px;
+  min-width: 0;
 }
 
 .final-page__statement {
   position: relative;
   z-index: 2;
+  min-width: 0;
 }
 
 .final-page__eyebrow {
   display: inline-block;
   margin-bottom: 24px;
   color: #aab9dd;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 850;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
 }
 
 .final-page__statement h1 {
@@ -79,7 +88,7 @@
 .final-page__statement > p {
   max-width: 480px;
   margin: 22px 0 34px;
-  color: rgba(255, 255, 255, 0.62);
+  color: rgba(255, 255, 255, 0.72);
   font-size: clamp(14px, 1.2vw, 17px);
   line-height: 2.2;
 }
@@ -92,18 +101,20 @@
 }
 
 .final-page__contact > span {
-  color: rgba(255, 255, 255, 0.42);
-  font-size: 10px;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
 }
 
 .final-page__contact a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 18px;
+  max-width: 100%;
   padding: 13px 20px;
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: 40px;
   color: #fff;
   font-size: 14px;
@@ -121,17 +132,19 @@
 }
 
 .final-page__contact a span {
+  flex: 0 0 auto;
   color: #aab9dd;
   font-size: 18px;
 }
 
-/* Abstract visual */
+/* ABSTRACT VISUAL */
 
 .final-page__visual {
   position: relative;
   width: min(100%, 480px);
   aspect-ratio: 1;
   margin-inline: auto;
+
   display: grid;
   place-items: center;
 }
@@ -157,11 +170,13 @@
 .final-page__circle--inner {
   width: 43%;
   aspect-ratio: 1;
+
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 4px;
+
   border: none;
   border-radius: 50%;
   background: var(--final-accent);
@@ -175,7 +190,7 @@
 }
 
 .final-page__circle--inner span:last-child {
-  font-size: 58px;
+  font-size: clamp(42px, 4vw, 58px);
   font-weight: 300;
   line-height: 1;
 }
@@ -184,10 +199,10 @@
   position: absolute;
   top: 10%;
   left: 4%;
-  color: rgba(255, 255, 255, 0.48);
-  font-size: 9px;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 10px;
   font-weight: 800;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   direction: ltr;
 }
 
@@ -204,11 +219,11 @@
 
 .final-page__footer {
   padding-top: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.13);
-  color: rgba(255, 255, 255, 0.42);
-  font-size: 9px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 10px;
   font-weight: 800;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   direction: ltr;
 }
 
@@ -218,7 +233,7 @@
   }
 }
 
-/* Tablet */
+/* TABLET */
 
 @media (max-width: 850px) {
   .final-page {
@@ -232,9 +247,13 @@
   .final-page__statement h1 {
     font-size: clamp(38px, 6vw, 58px);
   }
+
+  .final-page__visual {
+    width: min(100%, 380px);
+  }
 }
 
-/* Mobile */
+/* MOBILE */
 
 @media (max-width: 640px) {
   .final-page {
@@ -246,17 +265,20 @@
   }
 
   .final-page__header {
-    font-size: 8px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    font-size: 9px;
+    line-height: 1.8;
   }
 
   .final-page__main {
-    grid-template-columns: 1fr;
-    gap: 10px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
     padding-block: 10px;
   }
 
   .final-page__visual {
-    width: min(65%, 250px);
+    width: clamp(190px, 62vw, 250px);
     grid-row: 1;
   }
 
@@ -267,41 +289,82 @@
 
   .final-page__eyebrow {
     margin-bottom: 14px;
+    font-size: 11px;
   }
 
   .final-page__statement h1 {
-    font-size: clamp(36px, 9vw, 52px);
+    font-size: clamp(34px, 8.5vw, 46px);
+    line-height: 1.5;
   }
 
   .final-page__statement > p {
+    max-width: 420px;
     margin: 14px auto 24px;
     font-size: 13px;
+    line-height: 2;
   }
 
   .final-page__contact {
     align-items: center;
   }
 
+  .final-page__contact > span {
+    font-size: 10px;
+  }
+
+  .final-page__contact a {
+    gap: 12px;
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+
   .final-page__footer {
     flex-wrap: wrap;
     justify-content: center;
-    font-size: 8px;
+    gap: 8px 14px;
+    font-size: 9px;
     line-height: 1.8;
+    text-align: center;
   }
 }
 
+/* SMALL MOBILE */
+
 @media (max-width: 380px) {
+  .final-page {
+    padding-inline: 16px;
+  }
+
+  .final-page__container {
+    gap: 16px;
+  }
+
   .final-page__visual {
-    width: 55%;
+    width: clamp(170px, 55vw, 210px);
   }
 
   .final-page__statement h1 {
     font-size: 34px;
   }
+
+  .final-page__statement > p {
+    font-size: 12px;
+  }
+
+  .final-page__contact a {
+    padding: 11px 15px;
+    font-size: 12px;
+  }
 }
+
+/* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
   .final-page__circle--middle {
     animation: none;
+  }
+
+  .final-page__contact a {
+    transition: none;
   }
 }

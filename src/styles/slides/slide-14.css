@@ -230,9 +230,9 @@
   }
 }
 
-/* Mobile */
+/* Mobile & Compact Tablet */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .vardast-research {
     padding: 24px 16px 28px;
   }
@@ -247,17 +247,26 @@
     gap: 10px;
   }
 
+  .vardast-research__eyebrow,
+  .vardast-research__section-label {
+    font-size: 10px;
+  }
+
   .vardast-research__title {
-    font-size: 25px;
+    font-size: clamp(25px, 6vw, 32px);
+  }
+
+  .vardast-research__description {
+    font-size: 13px;
   }
 
   .vardast-research__main {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 22px;
   }
 
   .vardast-research__visuals {
-    gap: 10px;
+    gap: 12px;
   }
 
   .vardast-research__visual--testing {
@@ -265,17 +274,21 @@
   }
 
   .vardast-research__visual {
-    padding: 8px;
+    padding: 9px;
     border-radius: 16px;
   }
 
+  .vardast-research__visual-heading {
+    font-size: 10px;
+  }
+
   .vardast-research__image {
-    height: 155px;
+    height: clamp(160px, 35vw, 220px);
     border-radius: 11px;
   }
 
   .vardast-research__visual figcaption {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .vardast-research__process {
@@ -283,30 +296,62 @@
     padding: 18px;
   }
 
+  .vardast-research__step {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 12px;
+  }
+
   .vardast-research__step h3 {
     font-size: 16px;
   }
 
   .vardast-research__step p {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .vardast-research__footer {
     flex-wrap: wrap;
-    font-size: 9px;
+    gap: 10px 16px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
   }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 480px) {
   .vardast-research__visuals {
     grid-template-columns: 1fr;
+    gap: 14px;
   }
 
   .vardast-research__visual--testing {
     margin-top: 0;
   }
 
+  .vardast-research__visual {
+    padding: 10px;
+  }
+
   .vardast-research__image {
     height: 190px;
+  }
+}
+
+@media (max-width: 380px) {
+  .vardast-research__image {
+    height: 175px;
+  }
+
+  .vardast-research__process {
+    padding: 15px;
+  }
+
+  .vardast-research__step {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .vardast-research__step-number {
+    width: 32px;
+    height: 32px;
   }
 }

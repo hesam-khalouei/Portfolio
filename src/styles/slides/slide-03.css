@@ -228,7 +228,7 @@
 
 .timeline-period {
   color: var(--color-muted);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.8;
 }
 
@@ -238,7 +238,7 @@
   border-radius: 999px;
   background: var(--color-primary-light);
   color: var(--color-primary);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.08em;
   direction: ltr;
@@ -286,8 +286,8 @@
 .timeline-description {
   margin: 9px 0 0;
   color: var(--color-ink-soft);
-  font-size: 12px;
-  line-height: 1.9;
+  font-size: 13px;
+  line-height: 2;
 }
 
 /* Current role emphasis */
@@ -328,7 +328,7 @@
   gap: 12px;
   padding-top: 17px;
   color: var(--color-muted);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.12em;
   direction: ltr;
@@ -374,7 +374,7 @@
   }
 
   .experience-eyebrow {
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .experience-title {
@@ -426,12 +426,12 @@
   }
 
   .timeline-period {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .timeline-current {
     padding: 4px 7px;
-    font-size: 8px;
+    font-size: 9px;
   }
 
   .timeline-main h3 {
@@ -443,12 +443,12 @@
   }
 
   .timeline-role {
-    font-size: 11px;
+    font-size: 12px;
   }
 
   .timeline-description {
-    font-size: 11px;
-    line-height: 1.9;
+    font-size: 12px;
+    line-height: 2;
   }
 
   .timeline-index {
@@ -456,8 +456,8 @@
   }
 
   .experience-footer {
-    font-size: 8px;
-    letter-spacing: 0.08em;
+    font-size: 9px;
+    letter-spacing: 0.06em;
   }
 }
 
@@ -471,7 +471,7 @@
   }
 
   .timeline-current {
-    font-size: 7px;
+    font-size: 8px;
   }
 
   .timeline-index {

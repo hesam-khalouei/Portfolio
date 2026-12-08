@@ -271,9 +271,9 @@
   }
 }
 
-/* Mobile */
+/* Mobile & Compact Tablet */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .postex-shipito {
     padding: 24px 16px 28px;
   }
@@ -285,7 +285,7 @@
   }
 
   .postex-shipito__title {
-    font-size: 25px;
+    font-size: clamp(25px, 5vw, 34px);
   }
 
   .postex-shipito__story {
@@ -297,7 +297,16 @@
   }
 
   .postex-shipito__visual {
+    width: 100%;
     min-height: 310px;
+  }
+
+  .postex-shipito__visual-label {
+    font-size: 14px;
+  }
+
+  .postex-shipito__visual-label span {
+    font-size: 9px;
   }
 
   .postex-shipito__screen {
@@ -318,17 +327,38 @@
     gap: 20px;
   }
 
+  .postex-shipito__context {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 12px;
+  }
+
   .postex-shipito__context h3 {
     font-size: 18px;
   }
 
   .postex-shipito__context p {
     font-size: 13px;
+    line-height: 2;
+  }
+
+  .postex-shipito__outcome {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .postex-shipito__outcome div span {
+    font-size: 10px;
+  }
+
+  .postex-shipito__outcome strong {
+    font-size: 14px;
   }
 
   .postex-shipito__footer {
     flex-wrap: wrap;
-    font-size: 9px;
+    gap: 10px 16px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
   }
 }
 

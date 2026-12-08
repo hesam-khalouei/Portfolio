@@ -271,9 +271,9 @@
   }
 }
 
-/* Mobile */
+/* Mobile & Compact Tablet */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .vardast-impact {
     padding: 24px 16px 28px;
   }
@@ -288,14 +288,23 @@
     gap: 10px;
   }
 
+  .vardast-impact__eyebrow,
+  .vardast-impact__label {
+    font-size: 10px;
+  }
+
   .vardast-impact__title {
-    font-size: 25px;
+    font-size: clamp(25px, 6vw, 32px);
+  }
+
+  .vardast-impact__description {
+    font-size: 13px;
   }
 
   .vardast-impact__auction {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 22px;
-    padding: 16px;
+    padding: 18px;
     border-radius: 18px;
   }
 
@@ -308,21 +317,38 @@
   }
 
   .vardast-impact__auction-result {
+    gap: 14px;
     margin-top: 18px;
     padding-top: 16px;
   }
 
   .vardast-impact__result-number {
-    font-size: 46px;
+    font-size: clamp(42px, 10vw, 50px);
+  }
+
+  .vardast-impact__auction-result strong {
+    font-size: 14px;
+  }
+
+  .vardast-impact__auction-result div span {
+    font-size: 11px;
   }
 
   .vardast-impact__auction-visual img {
     max-height: 220px;
   }
 
+  .vardast-impact__visual-top {
+    font-size: 10px;
+  }
+
+  .vardast-impact__visual-caption {
+    font-size: 10px;
+  }
+
   .vardast-impact__growth {
-    grid-template-columns: 1fr;
-    gap: 20px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
     padding: 20px 16px;
     border-radius: 18px;
   }
@@ -334,37 +360,68 @@
   .vardast-impact__metrics {
     justify-content: space-between;
     gap: 12px;
+    flex-wrap: nowrap;
+  }
+
+  .vardast-impact__metric {
+    min-width: 0;
   }
 
   .vardast-impact__metric-value {
-    font-size: 37px;
+    font-size: clamp(30px, 7vw, 40px);
   }
 
   .vardast-impact__metric-title {
     font-size: 12px;
   }
 
+  .vardast-impact__metric-note {
+    font-size: 10px;
+  }
+
   .vardast-impact__metric-divider {
+    width: 1px;
     height: 55px;
+    flex: 0 0 1px;
   }
 
   .vardast-impact__growth-note {
     grid-column: 1;
-    margin: -10px 0 0;
+    margin: -8px 0 0;
+    font-size: 11px;
+    line-height: 1.9;
   }
 
   .vardast-impact__footer {
     flex-wrap: wrap;
-    font-size: 9px;
+    gap: 10px 16px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
   }
 }
 
 @media (max-width: 380px) {
+  .vardast-impact__auction {
+    padding: 15px;
+  }
+
   .vardast-impact__metrics {
-    flex-wrap: wrap;
+    gap: 8px;
   }
 
   .vardast-impact__metric-value {
-    font-size: 32px;
+    font-size: 30px;
+  }
+
+  .vardast-impact__metric-title {
+    font-size: 11px;
+  }
+
+  .vardast-impact__metric-divider {
+    height: 48px;
+  }
+
+  .vardast-impact__growth {
+    padding: 18px 14px;
   }
 }

@@ -272,9 +272,9 @@
   }
 }
 
-/* Mobile */
+/* Mobile & Compact Tablet */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .vardast-intro {
     padding: 24px 16px 28px;
   }
@@ -283,6 +283,14 @@
     align-items: flex-start;
     flex-direction: column;
     gap: 8px;
+  }
+
+  .vardast-intro__eyebrow {
+    font-size: 10px;
+  }
+
+  .vardast-intro__period {
+    font-size: 12px;
   }
 
   .vardast-intro__main {
@@ -299,19 +307,30 @@
 
   .vardast-intro__brand {
     margin-bottom: 18px;
+    font-size: 13px;
   }
 
   .vardast-intro__title {
-    font-size: clamp(30px, 8vw, 40px);
+    font-size: clamp(30px, 7vw, 40px);
+    line-height: 1.5;
   }
 
   .vardast-intro__description {
     margin-top: 12px;
     font-size: 13px;
+    line-height: 2;
   }
 
   .vardast-intro__role {
     margin-top: 20px;
+  }
+
+  .vardast-intro__role-label {
+    font-size: 11px;
+  }
+
+  .vardast-intro__role strong {
+    font-size: 15px;
   }
 
   .vardast-intro__tags {
@@ -321,12 +340,20 @@
 
   .vardast-intro__tags span {
     padding: 7px 10px;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .vardast-intro__visual {
     width: 100%;
     min-height: 330px;
+  }
+
+  .vardast-intro__panel {
+    border-radius: 14px;
+  }
+
+  .vardast-intro__panel-label {
+    font-size: 9px;
   }
 
   .vardast-intro__panel--client {
@@ -350,7 +377,8 @@
   .vardast-intro__bottom {
     flex-wrap: wrap;
     gap: 10px;
-    font-size: 9px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
   }
 }
 
@@ -361,5 +389,9 @@
 
   .vardast-intro__panel {
     border-radius: 12px;
+  }
+
+  .vardast-intro__panel-label {
+    font-size: 8px;
   }
 }

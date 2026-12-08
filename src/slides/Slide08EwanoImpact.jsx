@@ -1,5 +1,4 @@
 import React from 'react';
-import '../../src/styles/slides/slide-08.css';
 
 export default function Slide08EwanoImpact() {
   return (

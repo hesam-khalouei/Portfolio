@@ -282,9 +282,9 @@
   }
 }
 
-/* Mobile */
+/* Mobile & Compact Tablet */
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .postex-intro {
     padding: 24px 16px 28px;
   }
@@ -293,6 +293,14 @@
     align-items: flex-start;
     flex-direction: column;
     gap: 8px;
+  }
+
+  .postex-intro__eyebrow {
+    font-size: 10px;
+  }
+
+  .postex-intro__period {
+    font-size: 12px;
   }
 
   .postex-intro__main {
@@ -309,19 +317,30 @@
 
   .postex-intro__brand {
     margin-bottom: 18px;
+    font-size: 13px;
   }
 
   .postex-intro__title {
-    font-size: clamp(30px, 8vw, 40px);
+    font-size: clamp(30px, 7vw, 40px);
+    line-height: 1.5;
   }
 
   .postex-intro__description {
     margin-top: 12px;
     font-size: 13px;
+    line-height: 2;
   }
 
   .postex-intro__role {
     margin-top: 20px;
+  }
+
+  .postex-intro__role-label {
+    font-size: 11px;
+  }
+
+  .postex-intro__role strong {
+    font-size: 15px;
   }
 
   .postex-intro__tags {
@@ -331,7 +350,7 @@
 
   .postex-intro__tags span {
     padding: 7px 10px;
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .postex-intro__visual {
@@ -357,10 +376,15 @@
     height: 34%;
   }
 
+  .postex-intro__image-caption {
+    font-size: 9px;
+  }
+
   .postex-intro__bottom {
     flex-wrap: wrap;
     gap: 10px;
-    font-size: 9px;
+    font-size: 10px;
+    letter-spacing: 0.05em;
   }
 }
 

@@ -416,6 +416,8 @@
 
 /* Mobile */
 
+/* Mobile */
+
 @media (max-width: 600px) {
   .ewano-solution {
     gap: 20px;
@@ -427,7 +429,7 @@
   }
 
   .ewano-solution-eyebrow {
-    font-size: 8px;
+    font-size: 9px;
   }
 
   .ewano-solution-header h1 {
@@ -445,7 +447,7 @@
   }
 
   .ewano-solution-counter span {
-    font-size: 7px;
+    font-size: 8px;
   }
 
   .ewano-solution-main {
@@ -466,6 +468,10 @@
     margin: 16px 0 13px;
   }
 
+  .ewano-solution-focus-heading span:first-child {
+    font-size: 9px;
+  }
+
   .ewano-solution-focus-item {
     grid-template-columns: 27px minmax(0, 1fr);
     gap: 10px;
@@ -482,7 +488,7 @@
   }
 
   .ewano-solution-focus-item p {
-    font-size: 10px;
+    font-size: 11px;
   }
 
   .ewano-solution-visual {
@@ -493,7 +499,7 @@
   .ewano-solution-visual-heading,
   .ewano-solution-visual-foot {
     padding: 14px;
-    font-size: 7px;
+    font-size: 9px;
   }
 
   .ewano-solution-screens {
@@ -512,6 +518,7 @@
     background: transparent;
     box-shadow: none;
   }
+
   .ewano-solution-screen img {
     display: block;
     width: 100%;
@@ -538,6 +545,10 @@
     font-size: 8px;
   }
 
+  .ewano-solution-screen figcaption span {
+    font-size: 9px;
+  }
+
   .ewano-solution-result {
     grid-template-columns: 1fr auto;
     gap: 12px;
@@ -546,7 +557,7 @@
   }
 
   .ewano-solution-result-label {
-    font-size: 8px;
+    font-size: 9px;
   }
 
   .ewano-solution-result-value {
@@ -572,7 +583,7 @@
   .ewano-solution-result-note {
     grid-column: 1 / -1;
     justify-self: start;
-    font-size: 7px;
+    font-size: 8px;
   }
 }
 
@@ -601,6 +612,20 @@
   .ewano-solution-screen--front {
     left: 48%;
     top: 3%;
+  }
+
+  .ewano-solution-visual-heading,
+  .ewano-solution-visual-foot {
+    font-size: 8px;
+    gap: 6px;
+  }
+
+  .ewano-solution-screen figcaption {
+    font-size: 7px;
+  }
+
+  .ewano-solution-result-note {
+    font-size: 8px;
   }
 }
 
