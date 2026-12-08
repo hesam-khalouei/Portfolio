@@ -1,7 +1,8 @@
 import React from 'react';
+
 export default function Slide21Closing() {
   return (
-    <section className="slide-21 final-page" dir="rtl">
+    <section className="slide-22 final-page" dir="rtl">
       <div className="final-page__container">
         <header className="final-page__header">
           <span>AMIRHOSSEIN KHALOUEI</span>
@@ -28,7 +29,8 @@ export default function Slide21Closing() {
               <a
                 href="https://hesamkhalouei.ir"
                 target="_blank"
-                rel="noreferrer">
+                rel="noreferrer"
+              >
                 hesamkhalouei.ir
                 <span aria-hidden="true">↗</span>
               </a>

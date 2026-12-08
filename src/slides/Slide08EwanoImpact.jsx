@@ -5,19 +5,20 @@ export default function Slide08EwanoImpact() {
     <section className="slide-08 ewano-impact" dir="rtl">
       <div className="ewano-impact__container">
         <header className="ewano-impact__header">
-          <span className="ewano-impact__eyebrow">EWANO / OUTCOMES</span>
+          <span className="ewano-impact__eyebrow">EWANO / PRODUCT IMPACT</span>
 
           <h2 className="ewano-impact__title">
-            نتیجه طراحی، در تجربه و عملکرد محصول
+            طراحی محصول، از بهبود تجربه تا خلق سرویس جدید
           </h2>
 
           <p className="ewano-impact__description">
-            اثرگذاری در اوانو فقط به بهبود مسیرهای کاربری محدود نبود؛ در عملکرد
-            محصولات اعتباری و تجربه بازپرداخت هم خودش را نشان داد.
+            از بهینه‌سازی تجربه محصولات اعتباری و بهبود عملکرد کمپین‌ها تا طراحی
+            یک تجربه اعتباری جدید از ابتدا تا انتها.
           </p>
         </header>
 
         <div className="ewano-impact__content">
+          {/* 01 — CREDIT PRODUCT */}
           <article className="ewano-impact__result ewano-impact__result--credit">
             <div className="ewano-impact__result-heading">
               <div>
@@ -64,6 +65,7 @@ export default function Slide08EwanoImpact() {
             </p>
           </article>
 
+          {/* 02 — CREDIT CAMPAIGN */}
           <article className="ewano-impact__result ewano-impact__result--campaign">
             <div className="ewano-impact__result-heading">
               <div>
@@ -77,8 +79,7 @@ export default function Slide08EwanoImpact() {
             <div className="ewano-impact__metrics">
               <div className="ewano-impact__metric">
                 <span className="ewano-impact__metric-value">
-                  ۱۰
-                  <small>همت</small>
+                  ۱۰<small>همت</small>
                 </span>
                 <span className="ewano-impact__metric-label">
                   اعتبار تخصیص‌یافته
@@ -109,25 +110,46 @@ export default function Slide08EwanoImpact() {
               عملکرد کمپین از هدف تعیین‌شده فراتر رفت.
             </p>
           </article>
-        </div>
 
-        <div className="ewano-impact__repayment">
-          <div className="ewano-impact__repayment-icon">
-            <span>↗</span>
-          </div>
+          {/* 03 — PRESTIGE CREDIT */}
+          <article className="ewano-impact__result ewano-impact__result--prestige">
+            <div className="ewano-impact__result-heading">
+              <div>
+                <span className="ewano-impact__label">
+                  NEW CREDIT EXPERIENCE
+                </span>
+                <h3>اعتبار پرستیژ</h3>
+              </div>
 
-          <div className="ewano-impact__repayment-content">
-            <span className="ewano-impact__label">REPAYMENT EXPERIENCE</span>
+              <span className="ewano-impact__index">۰۳</span>
+            </div>
 
-            <h3>بهبود تجربه بازپرداخت</h3>
+            <div className="ewano-impact__prestige-status">
+              <span className="ewano-impact__status-dot" />
+              در حال توسعه
+            </div>
 
-            <p>
-              بهبود تجربه و مسیرهای بازپرداخت، به کاهش تأخیر در تسویه اقساط کمک
-              کرد.
-            </p>
-          </div>
+            <div className="ewano-impact__image-frame ewano-impact__image-frame--prestige">
+              <img
+                src="/images/ewano/prestige1.png"
+                alt="نمایی از طراحی تجربه اعتبار پرستیژ"
+                loading="lazy"
+              />
+            </div>
 
-          <span className="ewano-impact__repayment-tag">اثرگذاری تجربه‌ای</span>
+            <div className="ewano-impact__prestige-copy">
+              <p>
+                طراحی تجربه اعتبار پرستیژ از صفر تا صد؛ از معرفی سرویس و طراحی
+                لندینگ پیج تا فلو کامل فعال‌سازی اعتبار.
+              </p>
+
+              <div className="ewano-impact__prestige-tags">
+                <span>Landing Page</span>
+                <span>Activation Flow</span>
+                <span>End-to-End Design</span>
+              </div>
+            </div>
+          </article>
         </div>
 
         <footer className="ewano-impact__footer">

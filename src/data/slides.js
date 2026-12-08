@@ -117,10 +117,16 @@ const slideDefinitions = [
     file: 'Slide20MoreProjects',
   },
   {
-    id: 'closing',
+    id: 'selected-experiences',
     number: '21',
+    title: 'تجربه‌های منتخب دیجیتال',
+    file: 'Slide21SelectedExperiences',
+  },
+  {
+    id: 'closing',
+    number: '22',
     title: 'جمع‌بندی و راه ارتباطی',
-    file: 'Slide21Closing',
+    file: 'Slide22Closing',
   },
 ];
 

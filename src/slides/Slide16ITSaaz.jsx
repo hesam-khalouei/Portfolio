@@ -76,7 +76,7 @@ export default function Slide16ITSaaz() {
             <article className="itsaaz-intro__product">
               <div className="itsaaz-intro__product-image">
                 <img
-                  src="/images/itsaaz/hamrahehushmand.png"
+                  src="/images/itsaaz/home-page.png"
                   alt="نمای اپلیکیشن همراه هوشمند"
                   loading="lazy"
                 />
