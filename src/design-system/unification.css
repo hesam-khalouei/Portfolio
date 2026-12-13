@@ -313,7 +313,39 @@
 }
 
 /* =========================================================
-   06. ACCESSIBILITY
+   06. MOBILE OUTER GUTTER
+   Horizontal spacing is owned by .slide-content only.
+   Slide roots must not add a second horizontal gutter.
+   ========================================================= */
+
+@media (max-width: 640px) {
+  .slide-content > .cover-slide,
+  .slide-content > .about-slide,
+  .slide-content > .experience-slide,
+  .slide-content > .expertise-slide,
+  .slide-content > .ewano-slide,
+  .slide-content > .ewano-challenge,
+  .slide-content > .ewano-solution,
+  .slide-content > .ewano-impact,
+  .slide-content > .postex-intro,
+  .slide-content > .postex-shipito,
+  .slide-content > .postex-services,
+  .slide-content > .postex-ds,
+  .slide-content > .vardast-intro,
+  .slide-content > .vardast-research,
+  .slide-content > .vardast-impact,
+  .slide-content > .itsaaz-intro,
+  .slide-content > .hamrah-hushmand,
+  .slide-content > .itsaaz-platforms,
+  .slide-content > .selected-projects,
+  .slide-content > .more-projects,
+  .slide-content > .final-page {
+    padding-inline: 0;
+  }
+}
+
+/* =========================================================
+   07. ACCESSIBILITY
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
