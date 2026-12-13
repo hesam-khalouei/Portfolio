@@ -26,7 +26,7 @@ export default function Slide10PostexShipito() {
 
             <div className="postex-shipito__screen postex-shipito__screen--back">
               <img
-                src="/images/postex/shipit.png"
+                src="/images/postex/shipito-mobile.png"
                 alt="نمایی از محصول شیپیتو"
                 loading="lazy"
               />
@@ -34,7 +34,7 @@ export default function Slide10PostexShipito() {
 
             <div className="postex-shipito__screen postex-shipito__screen--front">
               <img
-                src="/images/postex/shipito2.png"
+                src="/images/postex/shipito-desktop.png"
                 alt="نمای دوم از محصول بازطراحی‌شده شیپیتو"
                 loading="lazy"
               />

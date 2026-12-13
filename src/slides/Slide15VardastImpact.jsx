@@ -50,7 +50,7 @@ export default function Slide15VardastImpact() {
             </div>
 
             <img
-              src="/images/vardast/tender.png"
+              src="/public/images/vardast/tender-service.png"
               alt="نمای واقعی پنل مشتری وردست"
               loading="lazy"
             />

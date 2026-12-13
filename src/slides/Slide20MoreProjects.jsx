@@ -23,7 +23,7 @@ export default function Slide20MoreProjects() {
           <ProjectCard
             number="01"
             category="DIGITAL LEGAL SERVICES"
-            image="/images/other/bonyad.png"
+            image="/images/other/bonyad-vokala.png"
             imageAlt="نمایی از وب‌سایت بنیاد وکلا"
             title="بنیاد وکلا"
             description="تجربه‌ای دیجیتال در حوزه خدمات حقوقی و مشاوره آنلاین."

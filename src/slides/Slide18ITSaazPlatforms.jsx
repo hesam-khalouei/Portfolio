@@ -41,7 +41,7 @@ export default function Slide18ITSaazPlatforms() {
 
             <div className="itsaaz-platforms__project-visual itsaaz-platforms__project-visual--ithub">
               <img
-                src="/images/itsaaz/ithub01.png"
+                src="/images/itsaaz/ithub-website.png"
                 alt="نمای پنل IT Hub"
                 loading="lazy"
               />
@@ -73,7 +73,7 @@ export default function Slide18ITSaazPlatforms() {
 
             <div className="itsaaz-platforms__project-visual itsaaz-platforms__project-visual--pishkhan">
               <img
-                src="/images/itsaaz/dashboard.png"
+                src="/images/itsaaz/pishkhan-dashboard.png"
                 alt="نمای پنل دفاتر پیشخوان"
                 loading="lazy"
               />

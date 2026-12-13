@@ -49,7 +49,7 @@ export default function Slide09Postex() {
 
             <div className="postex-intro__image postex-intro__image--main">
               <img
-                src="/images/postex/admin.png"
+                src="/images/postex/admin-panel.png"
                 alt="نمایی از محصول پستکس"
                 loading="lazy"
               />
@@ -60,7 +60,7 @@ export default function Slide09Postex() {
                 SHIP BY SELLER
               </span>
               <img
-                src="/images/postex/digi.png"
+                src="/images/postex/digikala.png"
                 alt="نمای سرویس Ship by Seller"
                 loading="lazy"
               />

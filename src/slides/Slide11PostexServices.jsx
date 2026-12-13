@@ -42,7 +42,7 @@ export default function Slide11PostexServices() {
 
             <div className="postex-services__image postex-services__image--seller">
               <img
-                src="/images/postex/sbs.png"
+                src="/public/images/postex/ship-by-seller.png"
                 alt="نمای سرویس Ship by Seller"
                 loading="lazy"
               />
@@ -74,7 +74,7 @@ export default function Slide11PostexServices() {
 
             <div className="postex-services__image postex-services__image--bulk">
               <img
-                src="/images/postex/bulk.png"
+                src="/images/postex/bulk-service.png"
                 alt="نمای سرویس ثبت گروهی مرسوله Bulk"
                 loading="lazy"
               />
