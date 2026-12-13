@@ -10,25 +10,32 @@ export default function ImageLightbox() {
 
       if (!(target instanceof Element)) return;
 
-      // فقط تصاویر و موکاپ‌های داخل پورتفولیو
-      const portfolioElement = target.closest('.portfolio-app');
-      if (!portfolioElement) return;
-
-      // جلوگیری از باز شدن مجدد مودال
+      if (!target.closest('.portfolio-app')) return;
       if (target.closest('.image-lightbox')) return;
-
-      // امکان مستثنا کردن تصاویر خاص
       if (target.closest('[data-no-lightbox]')) return;
 
-      // تشخیص موکاپ مک‌بوک قبل از تشخیص تصویر داخلی
+      // اگر کلیک داخل موکاپ مک‌بوک بود، هر دو تصویر را بردار
       const macbook = target.closest('.ewano-impact__macbook');
 
       if (macbook) {
+        const landingImage = macbook.querySelector(
+          '.ewano-impact__landing-scroll img',
+        );
+
+        const frameImage = macbook.querySelector(
+          '.ewano-impact__macbook-frame',
+        );
+
+        if (!landingImage || !frameImage) return;
+
         event.preventDefault();
         event.stopPropagation();
 
         setActiveImage({
           type: 'macbook',
+          landingSrc: landingImage.currentSrc || landingImage.src,
+          landingAlt: landingImage.alt || 'Portfolio preview',
+          frameSrc: frameImage.currentSrc || frameImage.src,
         });
 
         return;
@@ -117,16 +124,17 @@ export default function ImageLightbox() {
               <div className="ewano-impact__macbook-screen">
                 <div className="ewano-impact__landing-scroll">
                   <img
-                    src="/images/ewano/prestige-landing.png"
-                    alt="لندینگ اعتبار پرستیژ"
+                    src={activeImage.landingSrc}
+                    alt={activeImage.landingAlt}
                   />
                 </div>
               </div>
 
               <img
                 className="ewano-impact__macbook-frame"
-                src="/images/ewano/macbook-mockup.png"
+                src={activeImage.frameSrc}
                 alt=""
+                aria-hidden="true"
               />
             </div>
           </div>

@@ -1,5 +1,28 @@
 import React from 'react';
 
+function MacbookPreview({ image, alt }) {
+  return (
+    <div
+      className="ewano-impact__macbook"
+      aria-label={`پیش‌نمایش اسکرول‌پذیر ${alt}`}
+    >
+      <div className="ewano-impact__macbook-screen">
+        <div className="ewano-impact__landing-scroll">
+          <img src={image} alt={alt} loading="lazy" />
+        </div>
+      </div>
+
+      <img
+        className="ewano-impact__macbook-frame"
+        src="/images/ewano/macbook-mockup.png"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+      />
+    </div>
+  );
+}
+
 export default function Slide08EwanoImpact() {
   return (
     <section className="slide-08 ewano-impact" dir="rtl">
@@ -46,18 +69,15 @@ export default function Slide08EwanoImpact() {
                   ۳<small>همت</small>
                 </span>
                 <span className="ewano-impact__metric-label">
-                  اعتبار مصرف‌شده
+                  اعتبار مصرف‌ شده
                 </span>
               </div>
             </div>
 
-            <div className="ewano-impact__image-frame">
-              <img
-                src="/images/ewano/6pay2.png"
-                alt="نمای محصول اعتبار ۶ قسطه اوانو"
-                loading="lazy"
-              />
-            </div>
+            <MacbookPreview
+              image="/images/ewano/6pay2.png"
+              alt="نمای لندینگ کمپین اعتباری اوانو"
+            />
 
             <p className="ewano-impact__result-note">
               بهبود مسیر فعال‌سازی این محصول، با رشد ۲۷ درصدی تخصیص اعتبار همراه
@@ -98,13 +118,10 @@ export default function Slide08EwanoImpact() {
               </div>
             </div>
 
-            <div className="ewano-impact__image-frame ewano-impact__image-frame--campaign">
-              <img
-                src="/images/ewano/10bilion.png"
-                alt="تصویر کمپین اعتباری اوانو"
-                loading="lazy"
-              />
-            </div>
+            <MacbookPreview
+              image="/images/ewano/10biliard.png"
+              alt="نمای لندینگ کمپین اعتباری اوانو"
+            />
 
             <p className="ewano-impact__result-note">
               عملکرد کمپین از هدف تعیین‌شده فراتر رفت.
@@ -129,28 +146,10 @@ export default function Slide08EwanoImpact() {
               در حال توسعه
             </div>
 
-            <div
-              className="ewano-impact__macbook"
-              aria-label="پیش‌نمایش اسکرول‌پذیر لندینگ اعتبار پرستیژ"
-            >
-              <div className="ewano-impact__macbook-screen">
-                <div className="ewano-impact__landing-scroll">
-                  <img
-                    src="/images/ewano/prestige-landing.png"
-                    alt="تصویر کامل لندینگ اعتبار پرستیژ"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-
-              <img
-                className="ewano-impact__macbook-frame"
-                src="/images/ewano/macbook-mockup.png"
-                alt=""
-                aria-hidden="true"
-                loading="lazy"
-              />
-            </div>
+            <MacbookPreview
+              image="/images/ewano/prestige-landing.png"
+              alt="لندینگ اعتبار پرستیژ"
+            />
 
             <div className="ewano-impact__prestige-copy">
               <p>

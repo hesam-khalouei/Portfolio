@@ -147,7 +147,26 @@
   background: var(--color-border, #e7e9ed);
 }
 
-/* IMAGE FRAMES */
+/* CREDIT PRODUCT IMAGE */
+
+.ewano-impact__credit-preview {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--radius-media, 16px);
+  background: #f1f5f4;
+}
+
+.ewano-impact__credit-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* LEGACY IMAGE FRAMES */
 
 .ewano-impact__image-frame {
   width: 100%;
@@ -208,14 +227,15 @@
 /* MACBOOK MOCKUP */
 
 .ewano-impact__macbook {
-  --screen-top: 5%;
-  --screen-left: 15%;
+  --screen-top: 5.5%;
+  --screen-left: 10%;
   --screen-width: 80%;
   --screen-height: 82%;
 
   position: relative;
   width: 100%;
   min-width: 0;
+  flex-shrink: 0;
   line-height: 0;
   isolation: isolate;
 }
@@ -228,27 +248,35 @@
   height: auto;
   pointer-events: none;
   user-select: none;
+  -webkit-user-drag: none;
 }
 
 .ewano-impact__macbook-screen {
   position: absolute;
   z-index: 1;
-  top: 5.5%;
-  left: 10%;
+  top: var(--screen-top);
+  left: var(--screen-left);
   width: var(--screen-width);
   height: var(--screen-height);
+  min-width: 0;
+  min-height: 0;
   overflow: hidden;
   background: #fff;
 }
 
 .ewano-impact__landing-scroll {
+  display: block;
   width: 100%;
   height: 100%;
-  overflow-y: auto;
+  min-width: 0;
+  min-height: 0;
   overflow-x: hidden;
-  overscroll-behavior: contain;
-  scrollbar-width: none;
-  scrollbar-color: rgba(0, 0, 0, 0.35) transparent;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.3) transparent;
   direction: ltr;
   line-height: normal;
   cursor: ns-resize;
@@ -271,9 +299,13 @@
   display: block;
   width: 100%;
   height: auto;
+  min-width: 0;
   max-width: none;
-  object-fit: contain;
-  object-position: top center;
+  object-fit: initial;
+  object-position: top left;
+  cursor: ns-resize;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
 /* PRESTIGE COPY */
