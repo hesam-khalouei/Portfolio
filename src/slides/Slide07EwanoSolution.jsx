@@ -82,7 +82,7 @@ export default function Slide07EwanoSolution() {
           <div className="ewano-solution-screens">
             <figure className="ewano-solution-screen ewano-solution-screen--back">
               <img
-                src="/images/ewano/card.png"
+                src="/images/ewano/ewanocard.png"
                 alt="اسکرین‌شات واقعی از مسیر فعال‌سازی اعتبار در اوانو"
               />
               <figcaption>
@@ -93,7 +93,7 @@ export default function Slide07EwanoSolution() {
 
             <figure className="ewano-solution-screen ewano-solution-screen--front">
               <img
-                src="/images/ewano/aaa.png"
+                src="/images/ewano/done.png"
                 alt="اسکرین‌شات واقعی از تجربه اعتبار فعال‌شده در اوانو"
               />
               <figcaption>
