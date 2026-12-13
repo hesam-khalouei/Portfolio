@@ -53,6 +53,10 @@
 
 .more-projects__title {
   margin: 10px 0 8px;
+  font-size: clamp(26px, 3vw, 40px);
+  line-height: 1.5;
+  font-weight: 850;
+  letter-spacing: -0.04em;
 }
 
 .more-projects__description {

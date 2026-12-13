@@ -495,3 +495,103 @@
     font-size: 9px;
   }
 }
+
+/* SCROLL CUE — CARD PREVIEWS */
+
+.ewano-impact__preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  gap: 5px;
+}
+
+.ewano-impact__macbook-screen {
+  isolation: isolate;
+}
+
+.ewano-impact__macbook-screen::after {
+  content: '';
+  position: absolute;
+  z-index: 3;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 15%;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0),
+    rgba(255, 255, 255, 0.62)
+  );
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 350ms ease;
+}
+.ewano-impact__macbook-screen--has-more::after {
+  opacity: 1;
+}
+
+.ewano-impact__scroll-cue {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 24px;
+  color: var(--color-muted, #737b87);
+  font-size: 10px;
+  font-weight: 650;
+  line-height: 1.5;
+  direction: rtl;
+  pointer-events: none;
+}
+
+.ewano-impact__scroll-cue-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  width: 14px;
+  height: 19px;
+  overflow: hidden;
+  color: var(--ewano-accent);
+}
+
+.ewano-impact__scroll-cue-icon i {
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-right: 1.7px solid currentColor;
+  border-bottom: 1.7px solid currentColor;
+  transform: rotate(45deg);
+  animation: ewano-scroll-arrow 1.4s ease-in-out infinite;
+}
+
+.ewano-impact__scroll-cue-icon i + i {
+  margin-top: -4px;
+  animation-delay: 160ms;
+}
+
+@keyframes ewano-scroll-arrow {
+  0% {
+    opacity: 0;
+    transform: translateY(-4px) rotate(45deg);
+  }
+
+  45% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(4px) rotate(45deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ewano-impact__scroll-cue-icon i {
+    animation: none;
+    opacity: 1;
+  }
+}

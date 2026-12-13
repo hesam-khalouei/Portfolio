@@ -3,18 +3,17 @@ import { createPortal } from 'react-dom';
 
 export default function ImageLightbox() {
   const [activeImage, setActiveImage] = useState(null);
+  const [showScrollHint, setShowScrollHint] = useState(false);
 
   useEffect(() => {
     const handleImageClick = (event) => {
       const target = event.target;
 
       if (!(target instanceof Element)) return;
-
       if (!target.closest('.portfolio-app')) return;
       if (target.closest('.image-lightbox')) return;
       if (target.closest('[data-no-lightbox]')) return;
 
-      // اگر کلیک داخل موکاپ مک‌بوک بود، هر دو تصویر را بردار
       const macbook = target.closest('.ewano-impact__macbook');
 
       if (macbook) {
@@ -30,6 +29,8 @@ export default function ImageLightbox() {
 
         event.preventDefault();
         event.stopPropagation();
+
+        setShowScrollHint(true);
 
         setActiveImage({
           type: 'macbook',
@@ -47,6 +48,8 @@ export default function ImageLightbox() {
 
       event.preventDefault();
       event.stopPropagation();
+
+      setShowScrollHint(false);
 
       setActiveImage({
         type: 'image',
@@ -68,6 +71,7 @@ export default function ImageLightbox() {
     const handleKeyDown = (event) => {
       if (event.key === 'Escape') {
         setActiveImage(null);
+        setShowScrollHint(false);
       }
     };
 
@@ -78,6 +82,11 @@ export default function ImageLightbox() {
     };
   }, [activeImage]);
 
+  const closeLightbox = () => {
+    setActiveImage(null);
+    setShowScrollHint(false);
+  };
+
   if (!activeImage) return null;
 
   return createPortal(
@@ -86,7 +95,7 @@ export default function ImageLightbox() {
       role="dialog"
       aria-modal="true"
       aria-label="نمایش تصویر بزرگ"
-      onClick={() => setActiveImage(null)}
+      onClick={closeLightbox}
     >
       <div
         className={`image-lightbox__content ${
@@ -100,7 +109,7 @@ export default function ImageLightbox() {
           type="button"
           className="image-lightbox__close"
           aria-label="بستن تصویر"
-          onClick={() => setActiveImage(null)}
+          onClick={closeLightbox}
         >
           <svg
             viewBox="0 0 24 24"
@@ -122,7 +131,10 @@ export default function ImageLightbox() {
           <div className="image-lightbox__macbook">
             <div className="ewano-impact__macbook">
               <div className="ewano-impact__macbook-screen">
-                <div className="ewano-impact__landing-scroll">
+                <div
+                  className="ewano-impact__landing-scroll"
+                  onScroll={() => setShowScrollHint(false)}
+                >
                   <img
                     src={activeImage.landingSrc}
                     alt={activeImage.landingAlt}
@@ -137,6 +149,20 @@ export default function ImageLightbox() {
                 aria-hidden="true"
               />
             </div>
+
+            {showScrollHint && (
+              <div className="image-lightbox__scroll-hint">
+                <span className="image-lightbox__scroll-arrows">
+                  <i />
+                  <i />
+                </span>
+
+                <span className="image-lightbox__scroll-copy">
+                  <strong>برای مشاهده ادامه صفحه اسکرول کنید</strong>
+                  <small>SCROLL TO EXPLORE</small>
+                </span>
+              </div>
+            )}
           </div>
         ) : (
           <img

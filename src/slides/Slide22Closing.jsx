@@ -5,7 +5,7 @@ export default function Slide21Closing() {
     <section className="slide-22 final-page" dir="rtl">
       <div className="final-page__container">
         <header className="final-page__header">
-          <span>AMIRHOSSEIN KHALOUEI</span>
+          <span>َAMIRHESAM KHALOUEI</span>
           <span>PRODUCT DESIGN PORTFOLIO · 2026</span>
         </header>
 

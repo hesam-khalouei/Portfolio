@@ -27,7 +27,9 @@ export default function Slide20MoreProjects() {
             imageAlt="نمایی از وب‌سایت بنیاد وکلا"
             title="بنیاد وکلا"
             description="تجربه‌ای دیجیتال در حوزه خدمات حقوقی و مشاوره آنلاین."
+            scrollableImage
           />
+
           <ProjectCard
             number="02"
             category="TRAVEL & TOURISM"
@@ -35,6 +37,7 @@ export default function Slide20MoreProjects() {
             imageAlt="نمایی از وب‌سایت هدهد"
             title="هدهد"
             description="وب‌سایت خدمات گردشگری، تور و پرواز."
+            scrollableImage
           />
         </div>
 
@@ -44,6 +47,7 @@ export default function Slide20MoreProjects() {
             تجربه طراحی در محصولات و سرویس‌هایی با نیازها و زمینه‌های متفاوت.
           </p>
         </div>
+
         <footer className="more-projects__footer">
           <span>SELECTED PROJECTS</span>
           <span>PRODUCT DESIGN PORTFOLIO</span>

@@ -1,24 +1,74 @@
-import React from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 
 function MacbookPreview({ image, alt }) {
+  const scrollRef = useRef(null);
+  const [hasMoreContent, setHasMoreContent] = useState(true);
+
+  const updateScrollState = useCallback(() => {
+    const element = scrollRef.current;
+    if (!element) return;
+
+    const canScroll = element.scrollHeight > element.clientHeight + 2;
+
+    const isAtBottom =
+      element.scrollTop + element.clientHeight >= element.scrollHeight - 2;
+
+    setHasMoreContent(canScroll && !isAtBottom);
+  }, []);
+
+  useEffect(() => {
+    updateScrollState();
+
+    const element = scrollRef.current;
+    if (!element) return;
+
+    const resizeObserver = new ResizeObserver(updateScrollState);
+    resizeObserver.observe(element);
+
+    return () => resizeObserver.disconnect();
+  }, [updateScrollState]);
+
   return (
-    <div
-      className="ewano-impact__macbook"
-      aria-label={`پیش‌نمایش اسکرول‌پذیر ${alt}`}
-    >
-      <div className="ewano-impact__macbook-screen">
-        <div className="ewano-impact__landing-scroll">
-          <img src={image} alt={alt} loading="lazy" />
+    <div className="ewano-impact__preview">
+      <div
+        className="ewano-impact__macbook"
+        aria-label={`پیش‌نمایش اسکرول‌پذیر ${alt}`}
+      >
+        <div
+          className={`ewano-impact__macbook-screen ${
+            hasMoreContent ? 'ewano-impact__macbook-screen--has-more' : ''
+          }`}
+        >
+          <div
+            ref={scrollRef}
+            className="ewano-impact__landing-scroll"
+            onScroll={updateScrollState}
+          >
+            <img
+              src={image}
+              alt={alt}
+              loading="lazy"
+              onLoad={updateScrollState}
+            />
+          </div>
         </div>
+
+        <img
+          className="ewano-impact__macbook-frame"
+          src="/images/ewano/macbook-mockup.png"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
       </div>
 
-      <img
-        className="ewano-impact__macbook-frame"
-        src="/images/ewano/macbook-mockup.png"
-        alt=""
-        aria-hidden="true"
-        loading="lazy"
-      />
+      <div className="ewano-impact__scroll-cue" aria-hidden="true">
+        <span className="ewano-impact__scroll-cue-icon">
+          <i />
+          <i />
+        </span>
+        <span>برای مشاهده ادامه، اسکرول کنید</span>
+      </div>
     </div>
   );
 }
@@ -48,7 +98,6 @@ export default function Slide08EwanoImpact() {
                 <span className="ewano-impact__label">CREDIT PRODUCT</span>
                 <h3>اعتبار ۶ قسطه</h3>
               </div>
-
               <span className="ewano-impact__index">۰۱</span>
             </div>
 
@@ -69,19 +118,18 @@ export default function Slide08EwanoImpact() {
                   ۳<small>همت</small>
                 </span>
                 <span className="ewano-impact__metric-label">
-                  اعتبار مصرف‌ شده
+                  اعتبار مصرف‌شده
                 </span>
               </div>
             </div>
 
             <MacbookPreview
-              image="/images/ewano/6pay2.png"
+              image="/images/ewano/6pay.png"
               alt="نمای لندینگ کمپین اعتباری اوانو"
             />
 
             <p className="ewano-impact__result-note">
-              بهبود مسیر فعال‌سازی این محصول، با رشد ۲۷ درصدی تخصیص اعتبار همراه
-              بود.
+              عملکرد کمپین از هدف تعیین‌شده فراتر رفت.
             </p>
           </article>
 
@@ -92,7 +140,6 @@ export default function Slide08EwanoImpact() {
                 <span className="ewano-impact__label">CREDIT CAMPAIGN</span>
                 <h3>کمپین اعتباری</h3>
               </div>
-
               <span className="ewano-impact__index">۰۲</span>
             </div>
 
@@ -137,7 +184,6 @@ export default function Slide08EwanoImpact() {
                 </span>
                 <h3>اعتبار پرستیژ</h3>
               </div>
-
               <span className="ewano-impact__index">۰۳</span>
             </div>
 

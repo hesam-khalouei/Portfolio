@@ -200,3 +200,132 @@
     transition: none;
   }
 }
+
+/* MACBOOK LIGHTBOX SCROLL HINT */
+
+.image-lightbox__macbook {
+  position: relative;
+  width: 100%;
+  max-height: 100%;
+}
+
+.image-lightbox__scroll-hint {
+  position: absolute;
+  z-index: 10;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  background: rgba(18, 29, 30, 0.84);
+  color: #fff;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  pointer-events: none;
+  animation: lightbox-hint-enter 350ms ease both;
+}
+
+.image-lightbox__scroll-arrows {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 26px;
+  overflow: hidden;
+  color: #00c6aa;
+}
+
+.image-lightbox__scroll-arrows i {
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  animation: lightbox-scroll-arrow 1.25s ease-in-out infinite;
+}
+
+.image-lightbox__scroll-arrows i + i {
+  margin-top: -4px;
+  animation-delay: 150ms;
+}
+
+.image-lightbox__scroll-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  direction: rtl;
+}
+
+.image-lightbox__scroll-copy strong {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.image-lightbox__scroll-copy small {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  direction: ltr;
+  text-align: right;
+}
+
+@keyframes lightbox-scroll-arrow {
+  0% {
+    opacity: 0;
+    transform: translateY(-5px) rotate(45deg);
+  }
+
+  45% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(5px) rotate(45deg);
+  }
+}
+
+@keyframes lightbox-hint-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 640px) {
+  .image-lightbox__scroll-hint {
+    right: 8px;
+    bottom: 8px;
+    gap: 8px;
+    padding: 8px 11px;
+    border-radius: 11px;
+  }
+
+  .image-lightbox__scroll-copy strong {
+    font-size: 10px;
+  }
+
+  .image-lightbox__scroll-copy small {
+    font-size: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image-lightbox__scroll-arrows i,
+  .image-lightbox__scroll-hint {
+    animation: none;
+  }
+}
