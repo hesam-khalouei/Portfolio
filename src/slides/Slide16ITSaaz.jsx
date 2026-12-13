@@ -108,7 +108,7 @@ export default function Slide16ITSaaz() {
             <article className="itsaaz-intro__product">
               <div className="itsaaz-intro__product-image">
                 <img
-                  src="/public/images/itsaaz/pishkhan-dashboard.png"
+                  src="/images/itsaaz/pishkhan-dashboard.png"
                   alt="نمای پنل دفاتر پیشخوان"
                   loading="lazy"
                 />

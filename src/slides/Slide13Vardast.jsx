@@ -50,7 +50,7 @@ export default function Slide13Vardast() {
             <div className="vardast-intro__panel vardast-intro__panel--client">
               <span className="vardast-intro__panel-label">CLIENT PANEL</span>
               <img
-                src="/public/images/vardast/home-page.png"
+                src="/images/vardast/home-page.png"
                 alt="پنل مشتری وردست"
                 loading="lazy"
               />
@@ -59,7 +59,7 @@ export default function Slide13Vardast() {
             <div className="vardast-intro__panel vardast-intro__panel--seller">
               <span className="vardast-intro__panel-label">SELLER PANEL</span>
               <img
-                src="/public/images/vardast/seller-panel.png"
+                src="/images/vardast/seller-panel.png"
                 alt="پنل فروشنده وردست"
                 loading="lazy"
               />

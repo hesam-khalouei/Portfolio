@@ -42,7 +42,7 @@ export default function Slide11PostexServices() {
 
             <div className="postex-services__image postex-services__image--seller">
               <img
-                src="/public/images/postex/ship-by-seller.png"
+                src="/images/postex/ship-by-seller.png"
                 alt="نمای سرویس Ship by Seller"
                 loading="lazy"
               />
