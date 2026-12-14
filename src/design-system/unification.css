@@ -16,10 +16,6 @@
 
 /* =========================================================
    01. SHARED SLIDE FOUNDATION
-
-   Cover and closing slides are intentionally excluded.
-   Typography and individual component styling remain
-   controlled by their own slide stylesheets.
    ========================================================= */
 
 .slide-content > .about-slide,
@@ -54,7 +50,55 @@
 }
 
 /* =========================================================
-   02. SHARED METRIC SURFACES
+   02. SHARED PRIMARY CONTENT WIDTH
+   ========================================================= */
+
+.ewano-impact__container,
+.postex-intro__container,
+.postex-shipito__container,
+.postex-services__container,
+.postex-ds__container,
+.vardast-intro__container,
+.vardast-research__container,
+.vardast-impact__container,
+.itsaaz-intro__container,
+.hamrah-hushmand__container,
+.itsaaz-platforms__container,
+.selected-projects__container,
+.more-projects__container {
+  width: 100%;
+  max-width: var(--container-width);
+  min-width: 0;
+  margin-inline: auto;
+}
+
+/* =========================================================
+   03. UNIFIED HORIZONTAL GUTTER
+   Horizontal spacing is owned only by .slide-content.
+   Applies to slides 08–21, including slide 21's shared
+   more-projects layout.
+   ========================================================= */
+
+.slide-content > .ewano-impact,
+.slide-content > .postex-intro,
+.slide-content > .postex-shipito,
+.slide-content > .postex-services,
+.slide-content > .postex-ds,
+.slide-content > .vardast-intro,
+.slide-content > .vardast-research,
+.slide-content > .vardast-impact,
+.slide-content > .itsaaz-intro,
+.slide-content > .hamrah-hushmand,
+.slide-content > .itsaaz-platforms,
+.slide-content > .selected-projects,
+.slide-content > .more-projects {
+  padding-inline: 0;
+}
+
+/* Closing slide keeps its independent horizontal padding. */
+
+/* =========================================================
+   04. SHARED METRIC SURFACES
    ========================================================= */
 
 .ewano-impact__metric,
@@ -64,10 +108,7 @@
 }
 
 /* =========================================================
-   03. SHARED MEDIA FRAMES
-
-   Visual composition, image sizing and image fitting
-   remain controlled by the individual slide styles.
+   05. SHARED MEDIA FRAMES
    ========================================================= */
 
 .ewano-challenge-image-frame,
@@ -87,8 +128,7 @@
 }
 
 /* =========================================================
-   04. SHARED PROJECT CARD
-   Used by slides 19 and 20 through ProjectCard.jsx.
+   06. SHARED PROJECT CARD
    ========================================================= */
 
 .ds-project-card {
@@ -255,7 +295,7 @@
 }
 
 /* =========================================================
-   05. RESPONSIVE PROJECT CARD
+   07. RESPONSIVE PROJECT CARD
    ========================================================= */
 
 @media (max-width: 900px) {
@@ -313,9 +353,8 @@
 }
 
 /* =========================================================
-   06. MOBILE OUTER GUTTER
-   Horizontal spacing is owned by .slide-content only.
-   Slide roots must not add a second horizontal gutter.
+   08. MOBILE OUTER GUTTER
+   Horizontal spacing belongs to .slide-content.
    ========================================================= */
 
 @media (max-width: 640px) {
@@ -345,7 +384,7 @@
 }
 
 /* =========================================================
-   07. ACCESSIBILITY
+   09. ACCESSIBILITY
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
